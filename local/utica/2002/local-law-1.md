@@ -1,144 +1,4828 @@
-# City of Utica Local Law No. 1 of 2002: Utica 2001 1
+# City of Utica Local Law No. 1 of 2002: Utica 2002 1
 
-T'^^^J r y^iuj 77r77tr%rr NEW YORK STAIE DEPARTMENT OF STATE 
-IJOCU'L JL/UW Jr umg 4i STATE STREET, ALBANY, NY 12231 
-(Use this form to file a local law with the Secretary of State.) 
-Ibxt of law should be given as amended. Dp not include matter being eliminated and ^o^^^JQI^^^^fiJ^JI^ 
-italics or underlining, to indicate new matter, P f I C T\ 
-County Oneida 1 I L C U 
-City Utica JAN 15 292 
-Tbwn 
-ViUage MISCELLANEOUS 
-Local Law No 1. of the year 20.Q-1:- ^ STATE RECORDS 
-A local law ..-Xa.^Xfiyide„tlia£.^t33fi-j. Pres 
-(Insert litle) 
-CatmnoB Cot^BgiI Preside^^t pr if_ said seat is fefused,^ the 
-Maypx . sh^ll appoint a'successor imtil the next eleQtion. 
-Be it enacted by the —-—pepple. , . ^„ „„ of tfae 
-(Noma of LegUUtive Body) 
+Locdl Ldw Filing NEW YORK STATE DER^RTME: 41 STATE STREET. ALB 
+(Use this form to file a local law with the Secretary of State.) micoF 
+Text of law should be; given as amended. Do not include matter being eliminated and 
+italics or underlining to indicate new matter. 
+County Oneida 8Ef»23 2fB? City Utica 
+Town °^-- - ^'SCELUNEOUS 
+& STATE REcS^ 
+Local Law No L of the year ZO^iA.. 
+A local law M!^-^Jl^Ana..3:nd__Conf 
+(InaertTide) 
+Joj?__the__Citx„of__ytic^ 
+Be it enacted by the S251i5?.P„.5P.l^.PC..^^^^ .-.„_ . ofthe 
+(Name ofLegislative Body) 
 County Oneida 
-S!^ of- -Utica. - . „ asfoUows: 
-Town Village 
-LOCAL LAW NO. 1 OF 2001 
-A LOCAL LAW TO AMEND SECOND CLASS CITIES LAW IN ITS 
-APPLICATION TO THE CITY OF UTICA AND AMEND SECTION 
-2.023 (c) OF THE UTICA CITY CHARTER AND ANY OTHER LAWS 
-INCONSISTENT THEREWITH. 
-BE IT ENACTED BY THE PEOPLE OF THE CITY OF UTICA, 
-NEW YORK AS FOLLOWS: 
-SECTION 1 
-The Utica city Charter, Section 2.023 (c) is hereby amended to 
-read as follows: 
-(c) Any vacancy in an elected office occurring before October 15^ 
-in any year shall be filled for the unexpired term at the city 
-election held next thereafter unless otherwise provided by law or 
-unless previously filled at a special election. . 
+of---.—utica _ _ 
+Village 
+LOCALLAWNO. 1 OF 2002 
+INTRODUCTORY LOCAL LAW NO. 1 
+OF 2002 
+Presented and read September 4, 2002 
+Adopted by the Common Council by a vote of Yeas 8, Nays 0, on September 
+4, 2002, upon Certificate of Necessity for Immediate Passage from the Mayor . 
+Became a Local Law with the approval of the Mayor on September 18,2002, after a 
+public hearing on September 18, 2002. 
 DOS-239 (Rev. 11/99) 
+(If additional space is needed, attach pages the same size as this sheet, and number each.) 
+(1) 
 
-(1) Common Council President: The Common Council may at any 
-regular meeting, elect one of its members President Pro Tempore to act 
-during the temporary absence or disability ofthe President. In such 
-case, the President Pro Tempore is entitled to vote as a member ofthe 
-Common CouncU. In the event the office ofthe Common Council 
-President becomes permanently vacant, the President Pro Tempore 
-may fill such vacancy until the first day of January next succeeding the 
-election at which the Common Council President's successor shall be 
-chosen. 
-(2) The President Pro Tempore has seven days from the date of such 
-vacancy to accept or refuse the office of President ofthe Common 
-Council. Should the President Pro Tempore refuse to fill such 
-permanent vacancy, then the Mayor shall appoint any elector of Utica, 
-and who is ofthe same political party as the previous President of the 
-Common Council to fill such vacancy until the first day of January next 
-succeeding the election at which the Common Council president's 
-successor shall be chosen. Until such appointment is made, the City 
-Clerk shall preside at all meetings ofthe Common CounciL 
-(3) Should the President Pro Tempore accept the office ofthe President 
-of the Common Council, the members of the Common Council shall, by 
-majority vote, fill the vacant Common Council seat by appointing any 
-elector from the same district and same political party as the outgoing 
-council member to serve until the first day of January next succeeding 
-the election at which the council member's successor shall be chosen. 
-SECTION 2 
-This Local Law, if approved by the voters at the General Election held 
-on November 6,2001, shall take effect on January 1,2002 and shall 
-supercede Section 31 of Second Class Cities Law to the extent 
-inconsistent herewith and any other laws inconsistent herewith. 
+A LOCAL LAW AMENDING AND CONFIRMING 
+THE EMPIRE ZONE FOR THE CITY OF UTICA 
+BE IT ENACTED By the Common Council ofthe City of Utica: 
+SEC. 1. Article III of Chapter 1-2 ofthe Code of Local Laws ofthe City of Utica 
+is hereby amended by adding thereto a new section to be knov^n as Section 1-2-67 to 
+read as follows: 
+SEC. 1-2-67 Empire Zone. 
+(a) . The Common Council does hereby authorize and direct the Mayor of the 
+City of Utica to submit an application to the New York State Department of Economic 
+Development to amend and confirm an Empire Zone, and to make such other action 
+as may be necessary in support of said application upon its approval through the 
+Department of Urban and Economic Development; 
+(b) . The Zone Administration Board shall be comprised of thirteen (13) 
+members ofthe business community and varied economic development organizations. 
+The Board is to be comprised ofthe following representatives: one member from the 
+Utica Industrial Development Corporation (UIDC); one representative from the Utica 
+Industrial Development Agency; one representative from the Mohawk Valley 
+Economic Development District; one representative from the Private Industry Council; 
+one representative from the Industry Labor Education Council; one representative 
+from the Chamber of Commerce; one representative from the Mohawk Valley Region 
+Empire Zone Development Corp. (ESDC); one member from a local social agency to 
+be selected by the board; two (2) at large members from businesses within the zone, to 
+be selected by the Mayor; and the Commissioner for the Department of Urban and 
+Economic Development, who will serve as Chair; 
+(c) . That the Common Council supports the designation of the Department of 
+Urban and Economic Development as the office to assist in the administration, 
+marketing and delivery of all services and technical activities for said program; 
+(d) . That the Common Council supports the designation of a Zone Certification 
+Officer pursuant to said legislation creating the Empire Zone Program, and that the 
+Director of Planning shall be designated Zone Certincation Officer; 
+(e) . That the following shall constitute boundaries ofthe proposed 
+Zone as established on the tax parcel list attached hereto; 
+SEC 2. Pursuant to General Municipal Law Sec. 969 (c), the Common Council 
+hereby submits a request to the Commissioner to approve the revisions to the 
+boundaries of the Zone. 
+SEC 3. This local law shall become effective upon filing with the Secretary of 
+State pursuant to the Municipal Home Rule Law. 
+lA 
 
-(Compiete the certification in the paragraph that applies to the filing of this local law and 
-strike out that which is not appiicable.) 
+(Complete the certification in the paragraph that applies to the filing of this local law and 
+strike out that which is not applicable.) 
 1. (Final adoption by local legislative body only.) 
-I hereby certify that the local law annexed hereto, designated as local law No - of 20 
-of the (County)(City)(Town)(\^llage) of — - was duly passed by the 
-— — - on- — 20-—, in accordance with the applicable provisions of law. 
-(Name of LegUlative Body) 
-2. (Passage by local legisiative body with approval, no disapproval or repassage after disapproval 
-by the Elective Chief Executive Officer*.) 
-I hereby certify that the local law annexed hereto, designated as local law No. — of 20 
-of the (County)(City)(To\yn)(VilIage) of was duly passed by the 
-- - on 20 — , and was (approved)(not approved)(repassed after 
-(Namt of LegUlative Body) 
-disapproval) by the— and was deemed duly adopted on 20-—, 
-(Elective ChiefExeculive OffUer*) 
+I hereby certify that the local law annexed hereto, designated as local law No of 20 
+of the (County)(City)(Town)(Village) of - was duly passed by the 
+- on 20—-, in accordance with the applicable provisions of law. 
+(Name ofLegislative Body) 
+2. (Passage by local legislative body with approval, no disapproval or repassage afier disapproval 
+by the Elective ChiefExecutive Officer*.) 
+I hereby certify that the local law annexed hereto, designated as local law No. -1- of 20fi2-
+of the ^Q(iziti^)(CityXTQ^(WlM^ of —U-tijaa..- was duly passed by the 
+CQinniaa..CaaacjLL on —S£p-t.l5-,200^ , and was (approvedXrib<iF^pi-cfvfejdX/e;^>i^s6«y/^t6/ 
+(Name ofLegislative Body) 
+&^dip^c/v&]^ by the M^DX and was deemed duly adopted on 5.ep.t^..ia.. 200.2 , 
+(Elective ChiefExecutive Officer*) 
 in accordance with the applicable provisions of law. 
-3, (Final adoption by referendum.) 
-I hereby certify that the local law annexed hereto, designated as local law No. — — of 20 
-ofthe (County)(City)(Town)(Village) of - - was duly passed by the 
-- - — on - 20-— , and was (approved)(not approved)(repassed after 
-(Name of LegUlative Body) 
-disapproval) by the on 20 Such local law was submitted 
-(Elective ChiefExeculive OffUer*) 
-to the people by reason of a (manda tory)(permissive) referendum, and received the affirmative vote ofa majority of 
-the qualified electors voting thereon at the (general)(special)(annual) election held on 20-— , in 
+3. (Final adoption by referendum.) 
+I hereby certify that the local law annexed hereto, designated as local law No. - of 20 
+ofthe (County)(City)(Town)(Village) of was duly passed by the 
+— - on 20— , and was (approved)(not approved)(repassed after 
+(Name of Legislative Body) 
+disapproval) by the on — 20-— . Such local law was submitted 
+(Elective Chief Executive Officer*} 
+to the people by reason of a (mandatory)(permissive) referendum, and received the affirmative vote of a majority of 
+the qualified electors voting thereon at the (general)(special)(annual) election held on- 20— , in 
 accordance with the applicable provisions of law. 
 4. (Subject to permissive referendum and final adoption because no valid petition was filed requesting 
 referendum.) 
-I hereby certify that the local law annexed hereto, designated as local law No of 20 
-of the (County)(City)(Town)(\illage) of was duly passed by the 
-on — 20— , and was (approved)(not approved)(repassed after 
-(Name of LegUlative Body) 
-disapproval) by the on 20—. Such local law was subject to 
-(Elective Chief Executive Officer*) 
-permissive referendum and no valid petition requesting such referendum was filed as of — -— 20—. , in 
+I hereby certify that the local law annexed hereto, designated as local law No of 20-
+ofthe (County)(City)(Town)(Village) of was duly passed by the 
+— on - 20— , and was (approved)(not approved)(repassed after 
+(Name of Legislative Body) 
+disapproval) by the on 20 — . Such local law was subject to 
+(Elective Chief Executive Officer*} 
+permissive referendum and no valid petition requesting such referendum was filed as of— 20— , in 
 accordance with the applicable provisions of law. 
-* Elective Chief Executive Officer means or includes the chief executive ofRcer ofa county elected on a county-
-wide basis or, if there be none, the chairperson ofthe county legislative body, the mayor ofa city or village, or 
-the supervisor ofa town where such ofRcer is vested with the power to approve or veto local laws or ordTnances. 
-(2)-
+* Elective Chief Executive Officer means or includes the chief executive officer of a county elected on a county-
+wide basis or, if there be none, the chairperson of the county legislative body, the mayor of a city or village, or 
+the supervisor of a town where such officer is vested with the power to approve or veto local laws or ordinances. 
+(2) 
 
-5. (City local law conceming Charter revision proposed by petition.) 
-I hereby certify that the local law annexed hereto, designated as local law No - X. of 20Q1-
-of the City of - Utica - having been submitted to referendum pursuant to the provisions of 
+5. (City local law concerning Charter revision proposed by petition.) 
+I hereby certify that the local law annexed hereto, designated as local law No. - of 20 
+ofthe City of having been submitted to referendum pursuant to the provisions of 
 section (36)(37) of the Municipal Home Rule Law, and having received the affirmative vote of a majority of the 
-qualified electors of such city voting thereon at the (special)(general) election heid on-Nov.—B 2001, 
+qualified electors of such city voting thereon at the (special)(general) election held on 20—, 
 became operative. 
-6. (County local law concerning adoption of Charter.) 
-I hereby certify that the local law annexed hereto, designated as local law No — of 20 
-ofthe County of - State ofNew York, having been submitted to the electors 
-at the General Election of November 20—, pursuant to subdivisions 5 and 7 of section 33 of the 
-Municipal Home Rule Law, and having received the affirmative vote of a majority of the qualified electors of the cit­
-ies ofsaid county as a unit and a majority ofthe qualified electors of the towns ofsaid county considered as a unit 
+6, (County local law conceming adoption of Charter.) 
+I hereby certify that the local law annexed hereto, designated as local law No of 20 
+of the County of State of New York, having been submitted to the electors 
+at the General Election of November 20—-, pursuant to subdivisions 5 and 7 of section 33 of the 
+Municipal Home Rule Law, and having received the affirmative vote of a majority ofthe qualified electors ofthe cit­
+ies of said county as a unit and a majority of the qualified electors of the towns of said county considered as a unit 
 voting at said general election, became operative. 
-(If any other authorized form of final adoption has been followed, please provide an appropriate certification.) 
-I further certify that I have compared the preceding lpeatlaw~^th the original oij^^lej in this office and that the same 
-is a correct transcript therefrom and of the whol^^such ori^al local law, ^jra was/imally adopted in the manner in­
+(If any other authorized form of finai adoption has been followed, please provide an appropriate certification.) 
+I further certify that I have compared the preceding local law with the original on file in this office and that the same 
+is a correct transcript therefrom and of the whole of such original local law, and was finally adopted in the manner in­
 dicated in paragraph , above. 
-Clerkofthe County legislative body, City, Town or Village^Qef^^ 
-or officer designated by loc^ legislative body 
-Robert D. Sullivan Jr., City Clerk 
-(Seal) Date: January 11, 2002 
-(Certification to be executed by County Attorney, Corporation Counsel, Town Attorney, Village Attorney or 
-other authorized attomey of locality.) 
-STATEOFNEWYORK 
-COUNTY OF • Oneida 
-I, the undersigned, hereby certify that the foregoing local law contains the correct text and tfaat all proper proceedings 
-have been had or taken for the enactment of the local law annexed hereto. 
-Signature Qharles N- Brown 
-1st Assistant Corporation Counsel 
-Title 
+Clerk?x>Onc County legislative body, City, Town or Village Qerk Joan M. Brenon 
+or o^jdt desigoated by locai legislative ixxiy ' n\ ir 
+City CJ-BITJ^. 
+(Seal) Date: September 18, 2002 
+(Certification to be exe<!Uf:ed by County Attoraey, Corporation Counsel, Town Attomey, Village Attorney or 
+other authorized attoraey of locality.) 
+STATE OF NEW YORK 
+COUNTYOF Oneida 
+I, the undersigned, hereby certify that the foregoing local law contains the correct text and that all proper proceedings 
+have been had or taken for the enactment ofthe local law annexed hereto. 
+i^:^^^ x€—^ 
+Signature Charles N, Brown 
+Titi^ First Assistant Corporation counsel 
 County 
-City Utica 
+City Utica, New York 
 Town 
 Village 
-Date: January 11, 2002 
-(3)
+Date- September 18, 2002 
+(3) 
+
+HxhibitA City of Utica Empire Zone 
+Existing Properties 
+Pin Propnum Street Pin Propnum Street 
+318.049-2-34 409 411 AIKEN ST 330.025-1-68 241 JAMES ST 
+319.053-2-55 535 ALBANY ST 330.025-3-2 202 204 JAMES ST 
+319.053-4-11 600 604 ALBANY ST 330.025-1-70 227 231 JAMES ST 
+319.062-5-1 703 709 ALBANY ST 330.025-3-3 206 208 JAMES ST 
+319.062-5-68 711 ALBANY ST 330.025-1-69 233 JAMES ST 
+319.062-5-55 815 ALBANY ST 330.025-3-4 210 212 JAMES ST 
+319.062-5-54 817 ALBANY ST 330.025-3-5 214 JAMES ST 
+319.062-5-53 819 ALBANY ST 330.025-3-7.2 230 234 JAMES ST 
+319.062-5-52 821 ALBANY ST 330.025-3-7.1 242 244 JAMES ST 
+319.062-5-51 823 ALBANY ST 330.025-2-47 301 303 JAMES ST 
+319.062-5-32 914 916 ALBANY ST 330.025-2-45 309 311 JAMES ST 
+319.070-5-30 1028 ALBANY ST 330.025-2-46 305 307 JAMES ST 
+319.078-1-9 1038 ALBANY ST 330.025-2-43 300 306 JAMES ST 
+331.010-1-15 1251 ALBANY ST 330.025-2-44 308 314 JAMES ST 
+331.009-4-12 1256 ALBANY ST 330.026-2-35 333 335 JAMES ST 
+331.010-1-14 1253 ALBANY ST 330.025-2-16 324 326 JAMES ST 
+330.021-1-17.1 14 ARNOLD AVE 330.026-2-32 355 JAMES ST 
+330.021-1-16.1 ARNOLD AVE 330.026-2-31 357 JAMES ST 
+319.063-3-22 505 BACON ST 330.034-3-76 401 407 JAMES ST 
+319,015-1-32 1930 BEECHGROVE PL 330.034-3-74 411 JAMES ST 
+319.015-2-29 2005 BEEeftGROVE PL 330.034-3-75 409 JAMES ST 
+319.019-1-2.2 2100 BEECHGROVE PL 330.034-3-57 601 603 JAMES ST 
+319.019-1-2.1 2118 BEECHGROVE PL 330.034-3-53 613 615 JAMES ST 
+319.020-1-21 2175 BEECHGROVE PL 330.034-3-52 617 619 JAMES ST 
+319.019-1-3 BEECHGROVE PL 330.025-2-18.-1 334 JAMES ST 
+319.020-1-20.1 BEECHGROVE PL 318.051-1-18 246 JAY ST 
+319.019-1-4 2130 BEECHGROVE PL 319.009-1-52 658 JAY ST 
+319.019-1-5 BEECHGROVE PL 318.051-1-60 602 JOHN ST 
+319.019-1-1.-1 2007 BEECHGROVE PL 318.052-1-33 507 KENT ST 
+318.050-2-25.-1 BLANDINA ST 319.055-1-4 205 KOSSUTH AVE 
+319.053-4-38 703 BLANDINA ST 319.055-1-8 215 KOSSUTH AVE 
+319.053-4-37 705 BLANDINA ST 319.054-1-6 300 306 KOSSUTH AVE 
+319.062-5-56 BLANDINA ST 319,054-1-10 316 KOSSUTH AVE 
+318.051-1-14.2 BLEECKER ST 319.054-2-46 317 319 KOSSUTH AVE 
+318.051-1-17.1 201 BLEECKER ST 319.054-1-15 400 402 KOSSUTH AVE 
+318.051-1-10 108 116 BLEECKER ST 319.054-1-16 404 KOSSUTH AVE 
+318.052-1-1 301 311 BLEECKER ST 319.054-2-45 KOSSUTH AVE 
+318.051-1-42 200 204 BLEECKER ST 319.054-1-18 408 410 KOSSUTH AVE 
+318.051-1-25 243 245 BLEECKER ST 319.062-5-33 910 912 KOSSUTH AVE 
+318.051-1-41 208 214 BLEECKER ST 318.033-2-34 745 LA FAYETTE ST 
+318.052-1-2 325 BLEECKER ST 318.033-2-4 732 734 LA FAYETTE ST 
+318.051-1-26 237 239 BLEECKER ST 318.033-3-23 605 607 LA FAYETTE ST 
+318.051-1-24 249 BLEECKER ST 318.033-3-22 601 LA FAYETTE ST 
+318.051-1-23 251 255 BLEECKER ST 318.034-1-39 450 454 LA FAYETTE ST 
+318.051-1-45.1 216 BLEECKER ST 318.034-1-38 446 LA FAYETTE ST 
+318.052-1-3 327 333 BLEECKER ST 318.034-1-30 432 LA FAYETTE ST 
+318.051-1-21 259 263 BLEECKER ST 318.034-1-25 418 LA FAYETTE ST 
+318.051-1-40 218 222 BLEECKER ST 318.034-1-22 400 406 LA FAYETTE ST 
+318.051-1-47.-2 224 BLEECKER ST 318.034-1-24 414 416 LA FAYETTE ST 
+318.051-1-39 226 228 BLEECKER ST 318.034-1-28 430 LA FAYETTE ST 
+318.051-1-38 230 238 BLEECKER ST 318.034-1-27 424 428 LA FAYETTE ST 
+318.052-1-6 339 341 BLEECKER ST 318.034-1-26 420 422 LA FAYETTE ST 
+318.052-1-5 335 337 BLEECKER ST 318.041-2-1 441 447 LA FAYETTE ST 
+318.052-1-7 343 345 BLEECKER ST 318.041-2-4 437 LA FAYETTE ST 
+
+318.052-1-8 349 BLEECKER ST 318.041-2-5 433 435 LA FAYETTE ST 
+3,18.052-,1-16 501 BLEECKER ST 318.041-2-6 431 LA FAYETTE ST 
+34^.052-1-32 418 420 BLEECKER ST 318.042-1-6 300 306 LA FAYETTE ST 
+318.052-1-29 430 BLEECKER ST 318.042-1-9 316 LA FAYETTE ST 
+318.052-1-28 432 BLEECKER ST 318.042-1-7 308 310 LA FAYETTE ST 
+318.052-1-27 434 438 BLEECKER ST 318.042-1-15 333 LA FAYETTE ST 
+319.009-1-58 BLEECKER ST 318.042-1-16 327 331 LA FAYETTE ST 
+319.009-1-59 643 BLEECKER ST 318.042-2-15 102 LA FAYETTE ST 
+319.009-1-60 647 BLEECKER ST 318.042-1-17 319 325 LA FAYETTE ST 
+319.009-1-61 649 653 BLEECKER ST 318.042-2-5 220 224 LAFAYbl lb ST 
+319.009-1-62 655 BLEECKER ST 318.042-1-18 317 LA FAYETTE ST 
+319.009-1-63 657 BLEECKER ST 318.042-1-19.-1 313 LA FAYETTE ST 
+319.009-1-64 659 BLEECKER ST 318.042-1-23 303 309 LA FAYETTE ST 
+319.009-1-65 663 665 BLEECKER ST 318.042-2-7 204 208 LA FAYETTE ST 
+319.009-1-66 667 669 BLEECKER ST 318.042-2-8 200 202 LA FAYETTE ST 
+319.009-1-67 671 673 BLEECKER ST 318.042-2-24.-1 217 231 LA FAYETTE ST 
+319.009-1-68 675 BLEECKER ST 318.042-2-25 209 215 LA FAYETTE ST 
+319.009-1-69 677 679 BLEECKER ST 318.042-2-26 201 207 LA FAYETTE ST 
+319.009-1-70 683 685 BLEECKER ST 318.042-2-35 111 113 LA FAYETTE ST 
+319.009-1-71 687 689 BLEECKER ST 318.042-1-10 318 LA FAYETTE ST 
+319.053-1-11 702 704 BLEECKER ST 319.062-5-27 783 LANSING ST 
+319.053-1-12 706 BLEECKER ST 319.062-5-26 785 LANSING ST 
+319-053-2-67 728 BLEECKER ST 319.062-5-25 787 LANSING ST 
+319.054-1-38 805 BLEECKER ST 318.008-1-11.1 LEE ST 
+319.053-2-38 744 746 BLEECKER ST 318.008-1-35 LEE ST 
+319.054-1-39 801 803 BLEECKER ST 318.00a-1-37.2 9 LEE ST 
+319.054-1-32 843 BLEECKER ST 319.005-1-31 LELAND AVE 
+319.053-2-45 776 BLEECKER ST 319.005-1-37 LELAND AVE 
+319.054-1-31 847 BLEECKER ST 318.043-1-25 120 136 LIBERTY ST 
+319.054-3-1 804 BLEECKER ST 318.043-1-51 204 206 LIBERTY ST 
+319.054-1-30 849 853 BLEECKER ST 318.043-1-50 200 LIBERTY ST 
+319.054-1-29 855 BLEECKER ST 318.043-1-27 142 146 LIBERTY ST 
+319.054-1-28 857 BLEECKER ST 318.043-1-28 150 LIBERTY ST 
+319.054-1-27 859 BLEECKER ST 318.043-1-26 138 140 LIBERTY ST 
+319.054-1-26 867 BLEECKER ST 318.043-2-56 108 118 LIBERTY ST 
+319.054-1-24 873 BLEECKER ST 318.043-2-55 100 106 LIBERTY ST 
+319.054-1-22 881 883 BLEECKER ST 318.043-2-27 10 12 LIBERTY ST 
+319.054-1-21 885 BLEECKER ST 318.043-2-29 16 LIBERTY ST 
+319.054-3-14 850 BLEECKER ST 318.043-2-28 14 LIBERTY ST 
+319.054-1-20 BLEECKER ST 318.043-1-54 222 228 LIBERTY ST 
+319.054-3-15 852 BLEECKER ST 318.049-1-10 LINCOLN AVE 
+319.054-3-16 864 BLEECKER ST 318.048-3-6 1144 LINCOLN AVE 
+319.054-1-19 893 895 BLEECKER ST 318.048-3-5 1146 LINCOLN AVE 
+319.054-3-17 866 BLEECKER ST 318.048-3-4 1150 LINCOLN AVE 
+319.054-3-18 868 BLEECKER ST 318.056-3-4 1310 LINCOLN AVE 
+319.054-3-19 868 1/2 BLEECKER ST 318.056-3-5 1314 LINCOLN AVE 
+319.054-2-37 913 BLEECKER ST 318.055-1-21 1316 LINCOLN AVE 
+319.054-3-20 876 878 BLEECKER ST 318.055-1-22 LINCOLN AVE 
+319.054-2-36 915 BLEECKER ST 318.055-1-23 1320 LINCOLN AVE 
+319.054-3-21 884 BLEECKER ST 318.055-2-16 1410 LINCOLN AVE 
+319.054-3-22 BLEECKER ST 318.055-2-11.2 1420 LINCOLN AVE 
+319.054-3-23 886 BLEECKER ST 318.063-1-68 LINCOLN AVE 
+319.054-3-24 888 BLEECKER ST 318.063-1-76 1520 LINCOLN AVE 
+319.054-2-29 929 BLEECKER ST 318.063-1-69 1526 LINCOLN AVE 
+319.055-1-76 977 BLEECKER ST 318.063-1-70 1528 LINCOLN AVE 
+319.055-1-83 BLEECKER ST 318.062-2-24 1552 LINCOLN AVE 
+319.055-1-82 957 BLEECKER ST 318.062-2-25 1554 LINCOLN AVE 
+319.055-1-81 959 BLEECKER ST 318.062-2-26 1556 LINCOLN AVE 
+319.055-1-80 963 BLEECKER ST 318.062-2-15 1602 LINCOLN AVE 
+
+319.055-1-79 965 BLEECKER ST 318.062-2-27 1558 LINCOLN AVE 
+319.063T1-7.-1 1001 BLEECKER ST 318.062-2-28 1560 LINCOLN AVE 
+3^i9.063-n-9 1011 BLEECKER ST 318.062-2-14 1612 LINCOLN AVE 
+319.062-2-11 942 BLEECKER ST 318.062-2-11.1 LINCOLN AVE 
+319.063-1-8 1007 BLEECKER ST 318.062-2-13 1616 LINCOLN AVE 
+319.063-1-10 1015 BLEECKER ST 318.062-2-12.-1 LINCOLN AVE 
+319.063-1-11.-1 1017 BLEECKER ST 318.062-2-12.-2 LINCOLN AVE 
+319,063-1-23 1101 BLEECKER ST 318.062-2-10.1-- 1634 LINCOLN AVE 
+319.063-4-1 1004 BLEECKER ST 318.062-2-9 1644 LINCOLN AVE 
+319.063-1-24 1105 BLEECKER ST 318.062-2-8 1646 LINCOLN AVE 
+319.063-1-25 1115 BLEECKER ST 318.062-2-7 1648 LINCOLN AVE 
+319.063-4-4 1014 BLEECKER ST 318.062-2-6.-1 1652 LINCOLN AVE 
+319.063-4-7 1030 BLEECKER ST 318.062-2-5 1656 LINCOLN AVE 
+319.063-1-26 1129 BLEECKER ST 318.062-2-4 1658 LINCOLN AVE 
+319.063-1-45 1205 BLEECKER ST 318.062-2-3 LINCOLN AVE 
+319.063-1-46 1207 BLEECKER ST 318.062-2-2 1662 LINCOLN AVE 
+319.063-1-47 1213 BLEECKER ST 318.061-1-2 1676 LINCOLN AVE 
+319.063-2-19 1303 BLEECKER ST 318.066-1-46 1127 LINWOOD PL 
+319.063-2-18 1307 BLEECKER ST 329.006-2-13 LOMOND PL 
+319.063-2-17 1309 BLEECKER ST 329.006-2-15 425 LOMOND PL 
+319.063-3-4 1214 BLEECKER ST 329.006-2-16 LOMOND PL 
+319,064-3-33 1401 BLEECKER ST 318.044-1-2 311 315 MAIN ST 
+319.064-3-32 1407 BLEECKER ST 318.044-1-22 310 312 MAIN ST 
+319.064-3-31 1419 BLEECKER ST 318.044-1-4 401 405 MAIN ST 
+319.064-3-30 1415 BLEECKER ST 318.044-1-8 413 415 MAIN ST 
+319.063-3-6 1304 BLEECKER ST 318.044-1-9 417 421 MAIN ST 
+319.063-3-7 1306 BLEECKER ST 318.044-1-12 423 439 MAIN ST 
+319.064-2-36 1601 BLEECKER ST 318.044-1-20 330 334 MAIN ST 
+319.064-2-35 1615 BLEECKER ST 318.044-1-19 400 MAIN ST 
+319.071-1-5 1420 BLEECKER ST 318.044-1-18 MAIN ST 
+319.072-1-1 1500 BLEECKER ST 318.044-1-17 412 MAIN ST 
+319.064-2-19 1711 BLEECKER ST 318.044-1-15.1 422 426 MAIN ST 
+319.064-2-16 BLEECKER ST 318.044-1-14 428 MAIN ST 
+319.064-2-17 1717 BLEECKER ST 319.009-1-2.-1 501 MAIN ST 
+319,015-1-16 BLEECKER ST 319.009-1-1.2 MAIN ST 
+319.072-1-8 1618 BLEECKER ST 319.009-1-3 531 MAIN ST 
+319.072-2-10 BLEECKER ST 319.009-1-4 533 MAIN ST 
+319.072-2-9 BLEECKER ST 319.009-1-5 MAIN ST 
+319.072-3-1 1712 BLEECKER ST 319.009-1-9 508 510 MAIN ST 
+319.072-3-2 1714 BLEECKER ST 319.009-1-8 512 MAIN ST 
+319.072-3-3 1724 BLEECKER ST 319.009-1-7.1 514 MAIN ST 
+319.072-3-4 BLEECKER ST 318.049-1-21 504 MANDEVILLE ST 
+319.019-1-21.1 2003 BLEECKER ST 318.049-1-45.-1 515 MANDEVILLE ST 
+319.019-1-23 2001 BLEECKER ST 318.049-2-30.-1 406 MANDEVILLE ST 
+319.019-1-15 2000 BLEECKER ST 318.057-2-5 MANDEVILLE ST 
+319.019-1-16 BLEECKER ST 318.057-2-6 MANDEVILLE ST 
+319.019-1-20 2029 BLEECKER ST 318.057-2-7 415 MANDEVILLE ST 
+319.019-1-6.2 BLEECKER ST 318.057-2-9 405 MANDEVILLE ST 
+319.019-1-6.1 BLEECKER ST 318.060-4-25 605 MARY ST 
+319.053-2-38 744 746 BLEECKER ST 318-060-4-24 607 MARY ST 
+319.015-1-14 BLEECKER ST (REAR) 318.060-4-23 609 MARY ST 
+330.034-3-72 1582 BRINCKERHOFF AVE 318.060-4-22 MARY ST 
+330,034-3-73 1584 BRINCKERHOFF AVE 318.060-4-21 615 MARY ST 
+330.034-2-2 1600 BRINCKERHOFF AVE 318.060-4-20 621 MARY ST 
+318.044-1-45.-1 306 BROAD ST 318.060-4-26 604 MARY ST 
+318.044-1-45.2 308 BROAD ST 319.053-5-15 638 MARY ST 
+318.044-1-13 421 423 BROAD ST 319.062-5-2 758 MARY ST 
+318,044-1-27 405 BROAD ST 319.072-4-9 MARY ST 
+318.044-1-29 409 BROAD ST 319.071-3-1 1020 MARY ST 
+
+318.044-1-44 310 BROAD ST 318.084-1-65 1150 MC QUADE AVE 
+3.18.044-1-32 415 BROAD ST 318.084-1-66 1t60 MC QUADE AVE 
+3*^.009-1-10 503 BROAD ST 318.084-1-67 1166 MC QUADE AVE 
+318.044-1-33 419 BROAD ST 318.084-1-68 1168 MC QUADE AVE 
+318.044-1-41 326 BROAD ST 318,084-1-69 MC QUADE AVE 
+319.009-1-11 515 BROAD ST 319.055-1-39 312 MILGATE ST 
+318-044-1-38 410 BROAD ST 319.063-1-27 422 MILGATE ST 
+318.044-1-37 416 BROAD ST 318.067-1-4 1021 MILLER ST 
+318.044-1-36 420 BROAD ST 318.067-1-3 1023 MILLER ST 
+318.044-1-35 424 BROAD ST 318.066-3-7 1100 MILLER ST 
+318.044-1-34 426 BROAD ST 330.025-3-10 1601 MILLER ST 
+319.009-1-15 500 BROAD ST 318.007-1-3 MOHAWK FLATS 
+319.009-1-14.-1 502 BROAD ST 318-008-1-54 MOHAWK FUTS 
+319.009-1-14.3 508 BROAD ST 318,008-1-3 MOHAWK FLATS 
+319.009-1-13 510 BROAD ST 318.008-1-4 MOHAWK FLATS 
+319.009-1-12 514 BROAD ST 319.009-2-1 MOHAWK ST 
+319.009-1-6 617 BROAD ST 319.009-2-45 307 309 MOHAWK ST 
+319.009-2-16.-1 701 BROAD ST 319.009-2-46 311 313 MOHAWK ST 
+319.009-2-15 729 BROAD ST 319.009-1-72 410 MOHAWK ST 
+319.009-2-14 741 BROAD ST 319.053-1-10 507 MOHAWK ST 
+319.009-2-13 801 BROAD ST 319.053-1-9 509 MOHAWK ST 
+319.009-2-17.-1 700 720 BROAD ST 319.053-1-31 511 MOHAWK ST 
+319.009-2-12 811 BROAD ST 319.053-1-35 522 MOHAWK ST 
+319.009-2-5 821 837 BROAD ST 319.053-5-7 600 MOHAWK ST 
+319.009-2-28.-1 724 BROAD ST 319.053-5-18 708 MOHAWK ST 
+319.009-2-29 740 BROAD ST 319.053-4-40 709 MOHAWK ST 
+319.014-1-1 821 BROAD ST 319.053-4-39 MOHAWK ST 
+319.014-1-6 871 883 BROAD ST 319-061-2-3.-2 MOHAWK ST 
+319,009-2-11 800 BROAD ST 319.061-2-4 804 MOHAWK ST 
+319.009-2-8 817 BROAD ST 319.061-2-5 806 MOHAWK ST 
+319.009-2-9 818 820 BROAD ST 319.061-2-71 808 MOHAWK ST 
+319.009-2-7 825 827 BROAD ST 319.061-2-73 814 816 MOHAWK ST 
+319.014-1-9 BROAD ST 319.061-2-68 813 MOHAWK ST 
+319.014-1-5 859 867 BROAD ST 319.061-3-70 908 MOHAWK ST 
+319.009-2-6 839 843 BROAD ST 319.061-3-71 910 916 MOHAWK ST 
+319.014-1-3 847 851 BROAD ST 319.061-3-67 913 MOHAWK ST 
+319.014-1-7 BROAD ST 319-061-4-45 1021 MOHAWK ST 
+319.014-1-2 845 BROAD ST 318.076-1-5 1022 MOHAWK ST 
+319.054-1-2 846 848 BROAD ST 318.076-2-58 1035 MOHAWK ST 
+319-014-1-12 BROAD ST 318.076-1-10 1032 MOHAWK ST 
+319.055-1-1 900 BROAD ST 318.076-1-11 1034 MOHAWK ST 
+319.055-1-2 902 BROAD ST 318.076-2-53 1101 MOHAWK ST 
+319.014-1-8 BROAD ST 318.076-2-49 1125 MOHAWK ST 
+319.055-1-26 BROAD ST 318.076-2-46.1 1135 MOHAWK ST 
+319.014-1-21 BROAD ST 318.084-1-8 1139 MOHAWK ST 
+319.055-1-29 1000 BROAD ST 318.084-1-10.-1 1153 MOHAWK ST 
+319.014-1-13 1301 BROAD ST 318.084-1-7 1141 MOHAWK ST 
+319.014-1-14 1501 BROAD ST 318.084-1-78 1155 MOHAWK ST 
+319-055-1-30 BROAD ST 318.084-1-79 1160 MOHAWK ST 
+319.055-1-34 1100 BROAD ST 318.068-1-12 906 MORRIS ST 
+319.015-1-1.-1 BROAD ST 318.068-1-13 910 MORRIS ST 
+319.064-1-1 1300 BROAD ST 318.068-1-14 912 MORRIS ST 
+319.064-1-55.-1 1700 BROAD ST 318.076-1-37 611 MORTIMER ST 
+319.015-1-2 BROAD ST 306.020-1-11 N GENESEE ST 
+319.015-1-3 1820 BROAD ST 306.020-1-10 N GENESEE ST 
+319.020-1-25.1 BROAD ST 306.020-1-4.-2 175 N GENESEE ST 
+319.020-1-3 2160 BROAD ST 306.020-1-8 N GENESEE ST 
+319.020-1-5 BROAD ST 306.020-1-4.-1 185 N GENESEE ST 
+319.020-1-6 BROAD ST 306.020-1-7 N GENESEE ST 
+
+,319.009-2-2 BROAD ST 319.005-1-4 188 N GENESEE ST 
+318.04471-40./1 400 BROAD ST 319.005-1-5 18.6 N GENESEE ST 
+^19.009-'2-4 BROAD ST (REAR) 306.020-1-4.3 N GENESEE ST 
+319.014-1-16 BROAD ST (REAR) 306,020-1-5 171 N GENESEE ST 
+319.014-1-4 BROAD ST (REAR) 319.005-1-6 184 N GENESEE ST 
+318.042-2-3 405 BROADWAY 318.008-1-25 N GENESEE ST 
+318.042-2-4 407 413 BROADWAY 319.005-1-7.-1 180 N GENESEE ST 
+318.042-1-35 608 BROADWAY 318.008-1-28.2 N GENESEE ST 
+318.043-1-60 109 BROADWAY 319.005-1-8 172 N GENESEE ST 
+318.043-1-59 113 BROADWAY 318.008-1-28.1 151 N GENESEE ST 
+318.043-1-58 115117 BROADWAY 318.008-1-29 147 149 N GENESEE ST 
+318.043-1-57 119 BROADWAY 319.005-1-9 166 N GENESEE ST 
+318.043-2-42 BURCHARD ST 319.005-1-11 150 N GENESEE ST 
+318.043-2-41 BURCHARD ST 318.008-1-24 131 135 N GENESEE ST 
+318.043-2-40 BURCHARD ST 318.008-1-21 119 125 N GENESEE ST 
+318.043-2-31 BURCHARD ST 319.005-1-12 148 N GENESEE ST 
+318.051-1-37 502 504 BURNETT ST 318.008-1-22 129 N GENESEE ST 
+318.051-1-34 512 514 BURNETT ST 318.008-1-19 113 N GENESEE ST 
+318.078-1-28 7 BURRSTONE RD 318.008-1-20 117 N GENESEE ST 
+317.019-1-16 133 BUSINESS PARK DR 319.005-1-14 138 N GENESEE ST 
+317,019-1-10 130 BUSINESS PARK DR 318.008-1-18 105 109 N GENESEE ST 
+317.019-1-20 6 BUSINESS PARK DR 319.005-1-15 136 N GENESEE ST 
+317.019-1-17 131 BUSINESS PARK DR 319.005-1-16 112 N GENESEE ST 
+317.019-1-18 129 BUSINESS PARK DR 318.008-1-16 N GENESEE ST 
+317.019-1-11 126 BUSINESS PARK DR 318.008-1-15 71 N GENESEE ST 
+317.019-1-2 125 BUSINESS PARK DR 318.008-1-14 65 69 N GENESEE ST 
+317.019-1-12 122 BUSINESS PARK DR 318.008-1-13 63 N GENESEE ST 
+317.019-1-13 118 BUSINESS PARK DR 318.008-1-11.2 51 N GENESEE ST 
+317.019-1-15.2 117 BUSINESS PARK DR 318.008-1-31.2 110 N GENESEE ST 
+317.019-1-14 116 BUSINESS PARK DR 318.008^1-33 58 60 N GENESEE ST 
+317.019-1-7 114 BUSINESS PARK DR 318.008-1-34 56 N GENESEE ST 
+317.019-1-9 110 BUSINESS PARK DR 318.008-1-17 N GENESEE ST 
+317.019-1-15 111 BUSINESS PARK DR 306.020-1-9 N GENESEE ST (REAR) 
+318.034-1-29 CARTON AVE 318.008-1-27 N GENESEE ST (REAR) 
+318.044-1-43.-1 333 CATHERINE ST 318.008-1-23 N GENESEE ST (REAR) 
+318.044-1-42 335 CATHERINE ST 330.026-2-36 1579 NEILSON ST 
+318.043-3-2 34 36 CATHERINE ST 319.064-1-56 NIAGARA ST 
+318.044-1-49 325 327 CATHERINE ST 319.064-1-57 NIAGARA ST 
+318.044-1-51 411 CATHERINE ST 319.064-1-58 NIAGARA ST 
+318.044-1-59 300 CATHERINE ST 319.064-1-59 NIAGARA ST 
+318.044-1-58 326 CATHERINE ST 319.064-2-29 402 NIAGARA ST 
+318.044-1-53 425 CATHERINE ST 319.064-2-30 408 NIAGARA ST 
+318.044-1-56 410 CATHERINE ST 319.064-2-33 414 NIAGARA ST 
+318.044-1-55 430 CATHERINE ST 319.055-1-28 213 NICHOLS ST 
+319.009-2-38 726 CATHERINE ST 319.055-1-61 NICHOLS ST 
+319.009-2-37 728 730 CATHERINE ST 319.055-1-60 301 NICHOLS ST 
+319.054-1-1 895 CATHERINE ST 319.055-1-56 313 315 NICHOLS ST 
+319.063-1-58 1212 CATHERINE ST 319.062-2-18 506 NICHOLS ST 
+319.064-1-50 1705 CATHERINE ST 318.055-1-20 824 NOYES ST 
+319.015-1-33 CATHERINE ST 318.055-1-39 904 NOYES ST 
+319.015-2-30 CATHERINE ST 318.055-2-17 NOYES ST 
+319.015-1-11 1934 CATHERINE ST 318.055-2-18 813 815 NOYES ST 
+319.015-1-10 CATHERINE ST 318.065-2-47 1301 ONEIDA ST 
+319.019-1-24 CATHERINE ST 318.065-2-46 1307 ONEIDA ST 
+318.051-1-44.-1 509 511 CHARLOTTE ST 318.065-2-45 1315 ONEIDA ST 
+318.051-1-43 513 515 CHARLOTTE ST 318.065-2-44 1319 ONEIDA ST 
+318.051-1-53 517 CHARLOTTE ST 318.065-2-43 1323 ONEIDA ST 
+318.050-3-11 614 616 CHARLOTTE ST 318.065-3-11 1316 1/2 ONEIDA ST 
+318,050-3-10 618 620 CHARLOTTE ST 318.065-2-42 1339 ONEIDA ST 
+
+318.050-3-9 622 CHARLOTTE ST 318.080-1-25 1627 ONEIDA ST 
+318.050-2-26 804 810 CHARLOTTE ST 318-080-1-24 1629 ONEIDA ST 
+3^8.050-2-27 812 814 CHARLOTTE ST 330.023-2-1 1633 ONEIDA ST 
+318.050-2-28 816 818 CHARLOTTE ST 330.023-2-44 1637 ONEIDA ST 
+318.050-2-29 820 826 CHARLOTTE ST 330.023-2-43 1639 ONEIDA ST 
+318.050-3-13 610 CHARLOTTE ST 330.023-2-42 1643 ONEIDA ST 
+318.050-3-12 612 CHARLOTTE ST 330.023-2-41 1645 ONEIDA ST 
+329.006-2-5 CHENANGO ST 330.023-2-40 1647 ONEIDA ST 
+329.006-1-11 2426 CHENANGO ST 330.023-2-39 1651 ONEIDA ST 
+329.006-2-4-1 2427 CHENANGO ST 330.023-2-38 1655 ONEIDA ST 
+329.006-1-8 2428 CHENANGO ST 330-023-2-37 1657 ONEIDA ST 
+329.006-1-5.-1 2438 CHENANGO ST 330.023-1-3 1664 ONEIDA ST 
+329.006-2-4.2 2429 CHENANGO ST 330.023-1-4 1668 ONEIDA ST 
+329.006-1-7 2432 CHENANGO ST 319.064-1-54.-1 ONTARIO ST 
+329.006-1'.4 2448 CHENANGO ST 306.017-1-1 2222 ORISKANY ST 
+329.006-1-6 2434 CHENANGO ST 306.017-1-3 2150 ORISKANY ST 
+329.006-1-5.-2 2440 CHENANGO ST 306.017-1-2 2220 ORISKANY ST 
+329.006-2-3 2431 CHENANGO ST 306.017-1-6 2116 ORISKANY ST 
+329.006-2-2 2433 CHENANGO ST 306.017-1-4 2122 ORISKANY ST 
+329.006-2-1.2 CHENANGO ST 306.017-1-7 ORISKANY ST 
+329.006-1-2 CHENANGO ST (REAR) 306.017-1-8 ORISKANY ST 
+319.009-2-3 1 CLAY ST 306.017-1-9 2006 ORISKANY ST 
+318-031-2-1 1039 COLUMBIA ST 306.017-1-10 ORISKANY ST 
+318.032-2-1 1012 COLUMBIA ST 306.017-1-11 1930 ORISKANY ST 
+318.032-2-4 1000 COLUMBIA ST 306.017-1-12 1906 ORISKANY ST 
+318.031-2-6 1021 COLUMBIA ST 306.017-1-13 1910 ORISKANY ST 
+318.033-2-41 720 COLUMBIA ST 306.017-1-14 1904 ORISKANY ST 
+318.033-2-38 734 740 COLUMBIA ST 306.017-1-15 1728 ORISKANY ST 
+318.033-3-2 618 COLUMBIA ST 306.018-1-8 1706 ORISKANY ST 
+318.033-3-1 620 COLUMBIA ST 306.018-1-7 ORISKANY ST 
+318.033-3-5 610 COLUMBIA ST 318.032-1-38 ORISKANY ST 
+318.033-3-4 612 COLUMBIA ST 318.034-1-20 300 ORISKANY ST 
+318.033-3-3 614 616 COLUMBIA ST 318.034-1-23.-1 527 ORISKANY ST 
+318.033-3-6 604 COLUMBIA ST 318-034-1-21 ORISKANY ST 
+318.033-3-7 600 602 COLUMBIA ST 318.042-2-10 139 141 ORISKANY ST 
+318.041-2-33 458 COLUMBIA ST 318.023-2-3 1311 ORISKANY ST W 
+318.041-2-32 456 COLUMBIA ST 318.023-2-5.-3 ORISKANY STW 
+318.041-2-36 466 470 COLUMBIA ST 318.023-2-5.-2 ORISKANY ST W 
+318.041-2-31 452 454 COLUMBIA ST 318.023-2-6 ORISKANY ST W 
+318.041-2-35 460 464 COLUMBIA ST 318.023-2-7 ORISKANY STW 
+318.041-2-30 450 COLUMBIA ST 318.023-2-8 ORISKANY ST W 
+318.041-2-29 446 448 COLUMBIA ST 318.023-2-9.1 1111 ORISKANY ST W 
+318.041-2-28 444 COLUMBIA ST 318.023-2-9.2 ORISKANY ST W 
+318-041-2-25 430 432 COLUMBIA ST 318.034-1-36 529 ORISKANY ST W 
+318.041-2-26 436 438 COLUMBIA ST 318.042-2-1 227 ORISKANY ST W 
+318.041-2-37 COLUMBIA ST 318.042-2-2 221 ORISKANY ST W 
+318.041-2-22 420 422 COLUMBIA ST 318.024-2-21.-1 1021 ORISKANY ST W 
+318.041-2-38 411 COLUMBIA ST 319.015-1-25 405 OSCAR ST 
+318.042-1-31 338 358 COLUMBIA ST 319.072-3-17 522 OSCAR ST 
+318.042-1-32 360 362 COLUMBIA ST 319.072-3-18 OSCAR ST 
+318.041-2-39 409 COLUMBIA ST 319.072-3-19 OSCAR ST 
+318.042-1-29 326 334 COLUMBIA ST 318.055-2-1 1002 OSWEGO ST 
+318.042-1-30 336 COLUMBIA ST 318.055-2-3 900 OSWEGO ST 
+318.041-2-40 401 407 COLUMBIA ST 318.063-1-74 909 OSWEGO ST 
+318.042-1-26 312 316 COLUMBIA ST 318.063-1-73 OSWEGO ST 
+318.042-1-28 322 324 COLUMBIA ST 319.009-1-17.-1 204 PARK AVE 
+318.042-1-27 318 320 COLUMBIA ST 319.014-1-10 PARK AVE 
+318.042-1-25 308 310 COLUMBIA ST 319.014-1-11 PARK AVE 
+318.042-1-24 300 306 COLUMBIA ST 318.058-1-12 1100 PARK AVE 
+
+318.042-2-23 234 COLUMBIA ST 318.058-1-13 1102 PARK AVE 
+318.042r2-28 200 218 COLUMBIA ST 318.057-2-51 1^12 PARK AVE 
+3^18.042^2-21 228 230 COLUMBIA ST 318.065-2-56 1205 PARK AVE 
+318.042-2-20 222 224 COLUMBIA ST 318.065-2-55 1207 PARK AVE 
+318.042-1-33.2 COLUMBIA ST 318.065-2-54 1211 PARK AVE 
+318.042-1-34 301 COLUMBIA ST 318.065-2-52 PARK AVE 
+318.068-2-21 1001 CONKLING AVE 318.065-2-51 1219 PARK AVE 
+318.068-2-22 CONKLING AVE 318.065-2-50 1223 PARK AVE 
+318.068-2-23 1007 CONKLING AVE 318.065-2-49 1225 PARK AVE 
+318.068-2-29 1029 CONKLING AVE 318.065-2-48 1233 PARK AVE 
+318.049-2-33 1002 CORNELIA ST 330.022-1-2 1 PARKSIDE CT 
+318.049-2-32 1004 CORNELIA ST 319.055-1-20 202 . PELLETTIERI AVE 
+318.049-2-31 1008 CORNELIA ST 330.023-1-1 PLEASANT ST 
+318.031-1-1 1232 COURT ST 330-023-1-5 PLEASANT ST 
+318.040-1-28 1000 COURT ST 318.051-1-52.-1 POST ST 
+318.031-2-25 1020 COURT ST 318.007-1-7 514 POTTER AVE 
+318.040-1-27 914 COURT ST 317.019-1-19 16 RHOADES DR 
+318.040-1-24 904 COURT ST 317.019-1-8 12 RHOADES DR 
+318.040-1-5.2 828 COURT ST 317.019-1-22.1 6 RHOADES DR 
+318.040-4-1 913 915 COURT ST 317.019-1-22.2 RHOADES DR (REAR) 
+318.040-4-4 901 COURT ST 317.019-1-22.2 RHOADES DR (REAR) 
+318.040-4-7 805 807 COURT ST 329.008-2-7 901 ROOSEVELT DR 
+318.041-2-42 430 COURT ST 329.008-2-3 230 238 ROOSEVELT DR 
+318.041-2-44 520 COURT ST 329.008-2-2 244 ROOSEVELT DR 
+318.040-4-19 809 COURT ST 329.00&-2-1 ROOSEVELT DR 
+318.041-2-44 520 COURT ST 318.067-1-16 4 RUTGER PK 
+318.049-1-7 505 COURT ST 318.067-1-17 5 RUTGER PK 
+318,049-2-10 425 COURT ST 318.059-5-1 310 RUTGER ST 
+318.049-2-9 423 COURT ST 318.068-1-18 601 RUTGER ST 
+318.049-2-8 419 COURT ST 318.068-1-15 615 RUTGER ST 
+318.049-2-7 417 COURT ST 319.061-4-8 700 RUTGER ST 
+318.049-2-6 415 COURT ST 318.032-1-9 2 SARATOGA ST 
+318.049-2-5 409 COURT ST 318.032-1-54 4 SARATOGA ST 
+318.049-2-4 403 405 COURT ST 318.032-1-15 31 SCHUYLER ST 
+318,049-2-3 401 COURT ST 318.032-1-39 33 SCHUYLER ST 
+319.019-1-10 CULVER AVE 318.032-1-40 SCHUYLER ST 
+319.072-4-3 520 CULVER AVE 318.055-1-36 SCHUYLER ST 
+319.072-4-4 CULVER AVE 318.055-1-42 1310 SCHUYLER ST 
+319.072-4-5 CULVER AVE 318.024-2-17 SCHUYLER ST 
+319.072-4-6 CULVER AVE 318.044-1-54 216 SECOND ST 
+319.072-4-7 CULVER AVE 319.009-1-16 SECOND ST 
+319,072-4-8 CULVER AVE 318.052-1-26.-1 SECOND ST 
+319.080-2-23 900 CULVER AVE 318.043-1-15 106 SENECA ST 
+331.031-1-34 1122 CULVER AVE 318.043-1-16 108 SENECA ST 
+331.031-2-19 CULVER AVE 318.043-1-18 114 116 SENECA ST 
+331.031-2-20 CULVER AVE 318.043-2-64 107 109 SENECA ST 
+331.031-2-44 CULVER AVE 318.043-2-63 111 113 SENECA ST 
+331.031-2-45 CULVER AVE 318.043-2-62 115 SENECA ST 
+331.031-2-46 CULVER AVE 318.043-1-20 124 128 SENECA ST 
+331.031-2-47 CULVER AVE 318.043-2-61 117 SENECA ST 
+331.031-2-48 CULVER AVE 318.043-1-22 132 SENECA ST 
+331.031-2-49 CULVER AVE 318.043-2-60 121 SENECA ST 
+331.010-1-12 CULVER AVE 318,043-2-59 123 SENECA ST 
+331.010-1-13 1256 CULVER AVE 318.042-2-16.2 504 506 SENECA ST 
+330.023-2-2 DAVIS PL 318.042-2-18 520 SENECA ST 
+330.023-2-3 104 108 DAVIS PL 329.007-3-3 200 SEWARD AVE 
+318.050-3-4 23 DEVEREUX ST 329.007-3-4 210 SEWARD AVE 
+318.050-3-5 DEVEREUX ST 329.007-3-9 216 SEWARD AVE 
+318.050-3-6 27 DEVEREUX ST 329.007-3-10 211 SEWARD AVE 
+
+318.050-3-7 29 35 DEVEREUX ST 330.026-2-34 1590 SEYMOUR AVE 
+318.050.3-8 37 39 DEVEREUX ST 330-026-2-33 1591 SEYMOUR AVE 
+318.008-1-41 DIVISION ST 330.034-1-1 1601 SEYMOUR AVE 
+330.026-2-30 1570 DUDLEY AVE 318.032-1-17 SICKENBERGER PL 
+330.034-1-2 1600 DUDLEY AVE 318.032-1-34 1 SICKENBERGER PL 
+330.034-2-1 1601 DUDLEY AVE 318.032-1-35 35 SICKENBERGER PL 
+319.015-2-26 2201 DWYER AVE 318.032-1-36 7 SICKENBERGER PL 
+319.015-1-8 DWYER AVE 318.032-1-37 9 SICKENBERGER PL 
+319.015-2-28 2104 DWYER AVE 318.032-1-33 2 SICKENBERGER PL 
+319.015-2-25 2203 DWYER AVE 318.058-2-73 17 SOUTH ST 
+319.015-2-27 DWYER AVE 318,058-2-49 115 SOUTH ST 
+319.020-1-18 DWYER AVE 318.066-1-76 104 106 SOUTH ST 
+319.020-1-21.2 2260 DWYER AVE 318.066-1-75 108 SOUTH ST 
+319.020-1-19 2145 DWYER AVE 318,066-1-74 112 SOUTH ST 
+319.020-1-20.2 2270 DWYER AVE 318.058-2-30 201 211 SOUTH ST 
+319.020-1-22 2245 DWYER AVE 318.058-2-28 225 SOUTH ST 
+318.065-1-10 120122 EAGLE ST 318.058-2-29 213 215 SOUTH ST 
+318.084-1-76.-1 709 EAGLE ST 318.058-3-15 247 249 SOUTH ST 
+318.040-1-5.1 811 EDWARD ST 318.058-3-18 229 237 SOUTH ST 
+318.051-1-52.-2 201 ELIZABETH ST 318.058-3-14 251 261 SOUTH ST 
+318.051-1-52.-3 215 ELIZABETH ST 318.058-3-17 239 SOUTH ST 
+318.051-1-50 221 223 ELIZABETH ST 318.058-3-16 241 243 SOUTH ST 
+318.051-1-49 225 233 ELIZABETH ST 318.067-1-1 277 SOUTH ST 
+318.050-3-14 10 12 ELIZABETH ST 318.067-1-10 279 SOUTH ST 
+318.050-3-17 14 18 ELIZABETH ST 318.067-1-2 265 275 SOUTH ST 
+318.051-1-33 235 243 ELIZABETH ST 318.067-1-11 301 SOUTH ST 
+318.051-1-51 ELIZABETH ST 318.067-1-80 268 SOUTH ST 
+318.050-3-16 22 ELIZABETH ST 318.067-1-81 272 SOUTH ST 
+318.050-3-15 24 ELIZABETH ST 318.067-1-72 274 SOUTH ST 
+318.051-1-55 232 ELIZABETH ST 318.067-1-30 319 SOUTH ST 
+318.051-1-58 248 ELIZABETH ST 318.067-1-28 327 SOUTH ST 
+318.051-1-59 250 ELIZABETH ST 318.067-2-62 331 335 SOUTH ST 
+318.051-1-61 ELIZABETH ST 318.067-2-87.2 329 SOUTH ST 
+318.060-2-1 500 ELIZABETH ST 318.067-2-59 345 347 SOUTH ST 
+318.060-4-18 624 ELIZABETH ST 318.067-2-63 328 SOUTH ST 
+319.053-1-29 701 ELIZABETH ST 318.067-2-64 330 SOUTH ST 
+319.062-2-24 931 ELIZABETH ST 318.067-2-65 332 334 SOUTH ST 
+318.073-1-10.1 1402 ELM ST 318.068-2-31.-1 611 SOUTH ST 
+318.081-3-61 1579 ELM ST 318.068-2-32 617 SOUTH ST 
+330.021-2-14 2 EMERSON AVE 318.076-1-13 643 SOUTH ST 
+306.017-1-59 2160 ERIE ST 318.076-1-12 645 SOUTH ST 
+306.017-1-58 ERIE ST 318.076-1-20 638 SOUTH ST 
+306.017-1-57 ERIE ST 318.076-2-35 730 SOUTH ST 
+306.017-1-16 ERIE ST 318.076-1-22 622 SOUTH ST 
+306.017-1-56 ERIE ST 319.069-3-28 819 SOUTH ST 
+318.023-2-25 1218 ERIE ST 319.069-4-28 901 SOUTH ST 
+318.023-2-23 1206 ERIE ST 319,069-5-11 900 SOUTH ST 
+318.023-4-11 1401 ERIE ST 319.070-5-32 933 SOUTH ST 
+318.023-3-4 1215 ERIE ST 319.069-5-12 908 SOUTH ST 
+318.024-2-18 ERIE ST 319.069-5-13 910 SOUTH ST 
+318.023-2-12 1046 ERIE ST 319.069-5-14 912 SOUTH ST 
+318.032-1-8 1021 ERIE ST 319.077-3-3 934 SOUTH ST 
+318.032-1-14 1001 ERIE ST 319.078-1-10 1002 SOUTH ST 
+318.022-2-4 1501 ERIE ST 319.064-1-22 318 ST ANTHONY ST 
+318.023-2-24 1212 ERIE ST 318.068-2-26 1010 ST VINCENT ST 
+318.023-2-22 1128 ERIE ST 318.040-4-22 933 STARK ST 
+318.023-2-21 1124 ERIE ST 318.048-1-52 1101 STARK ST 
+318.023-4-1 7 FAASS AVE 318.055-1-18 1201 STARK ST 
+318.023-4-40 9 FAASS AVE 318.055-1-17 1203 STARK ST 
+
+. 318.023-4-35 31 FAASS AVE 318.055-1-16 1205 STARK ST 
+3.18.023-4-32 FAASS AVE 318.055-1-15 1207 STARK ST 
+ai 8.023-4-31 45 FAASS AVE 318.055-1-14 1213 STARK ST 
+318.041-2-46 FAY ST (REAR) 318.055-1-37 1310 STARK ST 
+318,041-2-45 FAY ST (REAR) 318.034-1-37 401 STATE ST 
+318.052-1-9 408 FIRST ST 318.041-2-2 503 STATE ST 
+319.072-4-10 FOUNDRY AVE 318.041-2-3 505 507 STATE ST 
+319.072-4-2 FOUNDRY AVE 318.041-2-34 509 STATE ST 
+319.072-4-1 FOUNDRY AVE 318.041-2-50 600 STATE ST 
+319,072-4-11 1811 FOUNDRY AVE 318.041-2-49 700 702 STATE ST 
+319,072-4-10 FOUNDRY AVE 318.041-2-48 704 708 STATE ST 
+318.051-1-19 409 FRANKLIN ST 318.041-2-43 800 STATE ST 
+319,005-1-20 10 FREDERICK ST 318.049-1-15 1000 STATE ST 
+319,005-1-21 FREDERICK ST 318.049-1-15 1000 STATE ST 
+329,007-3-2 FRENCH RD 318.049-1-20 1014 STATE ST 
+329.007-3-1.1 496 498 FRENCH RD 318.057-1-7 1200 STATE ST 
+329.007-3-1.2 494 FRENCH RD 318.057-1-23 1212 STATE ST 
+329.007-3-6.2 470 FRENCH RD 318.041-2-47 STATE ST (REAR) 
+329.007-2-9 485 FRENCH RD 318.050-2-30 2 STEUBEN PARK 
+329.007-3-6.1 488 FRENCH RD 318.066-1-61 1130 STEUBEN ST 
+329.007-3-8 450 FRENCH RD 318.058-2-31 1027 STEUBEN ST 
+317.000-2-8.1 525 FRENCH RD 330.025-1-88 1576 STEUBEN ST 
+318.043-2-11 64 74 GENESEE ST 330.025-1-75.-1 1583 STEUBEN ST 
+318.043-2-16 86 GENESEE ST 318.048-2-33 698 STEVENS ST 
+318.043-2-18 92 GENESEE ST 318.048-2-34 700 STEVENS ST 
+318.043-2-17 88 90 GENESEE ST 318.048-1-61 1112 SUNSET AVE 
+318,043-2-19 94 GENESEE ST 318.056-3-1.1 1300 SUNSET AVE 
+318.043-2-20 96 98 GENESEE ST 318.056-3-1.2 1302 SUNSET AVE 
+318,043-2-21 100 102 GENESEE ST 318.056-3-2 1306 SUNSET AVE 
+318.043-2-22 104 GENESEE ST 318.056-3-3 1308 SUNSET AVE 
+318-043-2-23 106 GENESEE ST 318.078-1-27 SUNSET AVE 
+318.043-2-24 108 112 GENESEE ST 330.021-1-22 1903 SUNSET AVE 
+318.043-2-25 114 GENESEE ST 329.008-1-31 2012 SUNSET AVE 
+318-043-2-26 116 122 GENESEE ST 329.008-1-32 SUNSET AVE 
+318.051-1-16 131 147 GENESEE ST 329.008-1-33 2024 SUNSET AVE 
+318.043-4-15 168 GENESEE ST 329.008-1-34 2030 SUNSET AVE 
+318.051-1-14-1 157 GENESEE ST 318.060-4-56 601 THIRD AVE 
+318.051-1-13 159 GENESEE ST 318.060-4-53 611 613 THIRD AVE 
+318.043-4-16 170 172 GENESEE ST 318.060-4-52 615 THIRD AVE 
+318.043-4-17 174 176 GENESEE ST 318.060-4-51 THIRD AVE 
+318.043-4-18 178 GENESEE ST 318.060-4-50 701 711 THIRD AVE 
+318.051-1-9 163 GENESEE ST 318.060-4-49 713 THIRD AVE 
+318.042-2-19.3 200 GENESEE ST 318.068-1-20 911 THIRD AVE 
+318.051-1-8 165 GENESEE ST 318.068-1-19 913 THIRD AVE 
+318.043-4-19 180 182 GENESEE ST 318.062-2-18 1005 THORN ST 
+318.051-1-7 167 169 GENESEE ST 318.062-2-1.1 THORN ST 
+318.051-1-6 171 GENESEE ST 319.020-1-2 204 TURNER ST 
+318.043-4-20 184 GENESEE ST 319.020-1-4 TURNER ST 
+318.051-1-3 175 183 GENESEE ST 319.020-1-7 217 TURNER ST 
+318.051-1-1 185 189 GENESEE ST 319.020-1-8 TURNER ST 
+318.050-3-2 195 205 GENESEE ST 319.020-1-9 TURNER ST 
+318.050-2-13 222 GENESEE ST 319.020-1-10 TURNER ST 
+318-050-2-12 224 GENESEE ST 319.020-1-11 311 TURNER ST 
+316.050-2-11 226 GENESEE ST 318.050-2-37 832 834 UNION ST 
+318.050-2-10 228 230 GENESEE ST 318.033-2-77 601 605 VARICK ST 
+318.050-2-9 234 236 GENESEE ST 318.033-2-76 607 609 VARICK ST 
+318.050-2-8 238 GENESEE ST 318.033-2-74 611 VARICK ST 
+318.050-2-22 235 GENESEE ST 318.033-2-70 619 625 VARICK ST 
+318.050-2-7 240 244 GENESEE ST 318.040-1-12 712 716 VARICK ST 
+
+318.050-2-5 248 250 GENESEE ST 318.040-1-10 700 704 VARICK ST 
+318.050-2-4 252 GENESEE ST 318.040-1-11 706 710 VARICK ST 
+4318.050-2-3 254 GENESEE ST 318.040-1-14 722 724 VARICK ST 
+318.050-1-11 264 GENESEE ST 318.033-2-71 613 615 VARICK ST 
+318.050-2-23 239 GENESEE ST 318.040-1-13.1 718 VARICK ST 
+318.050-2-49 241 GENESEE ST 318.048-1-60 804 WAGER ST 
+318.050-1-9 258 260 GENESEE ST 318.055-1-19 801 WAGER ST 
+318.050-1-13 268 GENESEE ST 318.048-3-3 WARREN ST 
+318.050-2-47 247 GENESEE ST 318.043-1-39 105 WASHINGTON ST 
+318.050-1-12 266 GENESEE ST 318.043-1-44 120 WASHINGTON ST 
+318.050-2-46 249 GENESEE ST 318.043-1-45 122 WASHINGTON ST 
+318.050-1-14 270 GENESEE ST 318.043-1-46 124 WASHINGTON ST 
+318.050-2-45 251 GENESEE ST 318.043-1-47 128 WASHINGTON ST 
+318.050-2-44 253 GENESEE ST 318.043-1-48 130 WASHINGTON ST 
+318.050-1-18 255 257 GENESEE ST 318.043-1-49 132 WASHINGTON ST 
+318.050-1-17 259 261 GENESEE ST 318.042-2-9 400 408 WASHINGTON ST 
+318,057-2-10 280 GENESEE ST 318.042-2-6 418 WASHINGTON ST 
+318.057-2-13 288 GENESEE ST 318.042-2-11 411 WASHINGTON ST 
+318.050-1-16 263 GENESEE ST 318.042-2-27 510 WASHINGTON ST 
+318.057-2-14 294 GENESEE ST 318.050-2-2 726 WASHINGTON ST 
+318.057-2-12 286 GENESEE ST 318.050-2-6 728 WASHINGTON ST 
+318.057-2-11 282 GENESEE ST 318.043-1-5 106 110 WASHINGTON ST 
+318.057-2-15 296 GENESEE ST 318.043-1-41 112 WASHINGTON ST 
+318.057-2-33 306 GENESEE ST 318.043-1-42 116 WASHINGTON ST 
+318.057-2-16 298 GENESEE ST 318.043-1-43 118 WASHINGTON ST 
+318.058-1-1 273 GENESEE ST 318.007-1-4./2 300 WATER ST 
+318.057-2-53 283 GENESEE ST 318,008-1-47 WATER ST 
+318.057-2-17 300 GENESEE ST 318.008-1-43 WATER ST 
+318.057-2-48 285 GENESEE ST 318.008-1-42 WATER ST 
+318.057-2-18 302 GENESEE ST 318.007-1-5 454 WATER ST 
+318.057-2-47 287 GENESEE ST 319.070-5-31 1024 WEBSTER AVE 
+318.057-2-46 289 GENESEE ST 318.008-1-26 WELLS AVE 
+318.057-2-45 291 GENESEE ST 331.010-1-17 1801 WELSH BUSH RD 
+318.057-2-41 293 GENESEE ST 331.010-1-16.1 WELSH BUSH RD 
+318.057-2-34 GENESEE ST 331.010-1-16.2 1803 WELSH BUSH RD 
+318.057-2-38 309 315 GENESEE ST 318.058-3-19 1031 WEST ST 
+318.057-2-35 324 GENESEE ST 330.025-1-73 1580 WEST ST 
+318,057-2-36 326 GENESEE ST 330.025-1-72 1577 WEST ST 
+318.057-2-37 328 330 GENESEE ST 319.063-2-8 404 WETMORE ST 
+318.065-2-59 323 GENESEE ST 319.063-2-9 WETMORE ST 
+318.065-2-60 325 GENESEE ST 319.063-2-10.-1 410 WETMORE ST 
+318.065-2-61 327 GENESEE ST 318.063-1-72 WHEELER AVE 
+318.065-2-62 329 GENESEE ST 318.063-1-71 WHEELER AVE 
+318.065-2-63 331 GENESEE ST 318.062-2-19 WHEELER AVE 
+318.065-2-64 333 GENESEE ST 318.062-2-17 WHEELER AVE 
+318.065-2-65 335 337 GENESEE ST 318.062-2-16 WHEELER AVE 
+318.065-2-66 339 GENESEE ST 318.048-3-1 WHEELER AVE 
+318.065-3-9 1305 GENESEE ST 318.048-3-2 WHEELER AVE 
+318.065-3-10 1307 GENESEE ST 306.017-1-63 WHITESBORO ST 
+318.065-3-16 1315 GENESEE ST 306.017-1-62 2242 WHITESBORO ST 
+318.072-1-5 1501 GENESEE ST 306.017-1-61 WHITESBORO ST 
+318.072-1-4 1503 GENESEE ST 306.017-1-60 2214 WHITESBORO ST 
+318.072-1-3 1507 GENESEE ST 318.022-2-18 1506 WHITESBORO ST 
+318.078-1-3 1634 GENESEE ST 318.022-1-23 1612 WHITESBORO ST 
+318.078-1-30 1724 GENESEE ST 318.022-1-22 1610 WHITESBORO ST 
+318.078-1-31 1750 GENESEE ST 318.022-3-12 1601 WHITESBORO ST 
+318.078-1-29 1700 GENESEE ST 318.023-4-29 1400 WHITESBORO ST 
+330.022-1-6 1705 GENESEE ST 318.023-4-30.-1 1402 WHITESBORO ST 
+330.022-1-5 1707 GENESEE ST 318.023-4-28 1308 WHITESBORO ST 
+
+318.077-1-13 1802 GENESEE ST 318.023-4-27 1306 WHITESBORO ST 
+330.021.1-35 1908 GENESEE ST 318.032-1-66 1048 WHITESBORO ST 
+330.022M-1 1719 GENESEE ST 318.032-1-65 1046 WHITESBORO ST 
+330.021-1-34 1900 GENESEE ST 318.032-1-64 1044 WHITESBORO ST 
+330.021-1-37 1920 GENESEE ST 318.033-1-7 802 WHITESBORO ST 
+330.022-1-4 GENESEE ST 318.032-1-61 1032 WHITESBORO ST 
+330.022-2-3 1809 GENESEE ST 318.032-1-60 1030 WHITESBORO ST 
+330.022-2-5 1899 GENESEE ST 318.032-1-70 1114 WHITESBORO ST 
+330.021-1-44 2002 GENESEE ST 318.032-1-59 1024 WHITESBORO ST 
+330.021-1-46 2012 GENESEE ST 318.032-1-45 1002 WHITESBORO ST 
+330.021-1-45 2006 GENESEE ST 318.032-1-58 1022 WHITESBORO ST 
+330.021-2-1 2001 GENESEE ST 318.032-1-48 1014 WHITESBORO ST 
+330.021-1-48 2020 GENESEE ST 318.032-1-49 1018 WHITESBORO ST 
+330.021-2-22 2005 GENESEE ST 318.032-1-32 WHITESBORO ST 
+330.021-2-21 2007 GENESEE ST 318.032-1-31 928 WHITESBORO ST 
+330.021-2-20 2011 GENESEE ST 318.032-1-44 1000 WHITESBORO ST 
+330.021-2-19 2013 GENESEE ST 318.032-1-29 924 WHITESBORO ST 
+330.021-2-18 2017 GENESEE ST 318.033-1-9 718 WHITESBORO ST 
+330.021-1-40 1926 GENESEE ST 318.032-1-28 920 WHITESBORO ST 
+330.022-1-3 1711 GENESEE ST 318.032-1-27 918 WHITESBORO ST 
+330.021-1-42 1930 GENESEE ST 318.032-1-26 916 WHITESBORO ST 
+318.057-2-46 289 GENESEE ST 318.032-1-21 800 WHITESBORO ST 
+319.015-1-4 309 GILBERT ST 318.032-1-25 914 WHITESBORO ST 
+319.072-2-1 419 421 GILBERT ST 318.032-1-24 912 WHITESBORO ST 
+318.079-3-17 44 GRANT ST 318.032-1-30 926 WHITESBORO ST 
+318.079-3-18 46 GRANT ST 318.031-1-29 1101 WHITESBORO ST 
+319.077-3-37 HAMMOND AVE 318.033-1-12 WHITESBORO ST 
+330.021-1-47 68 HAMPDEN PL 318.033-1-10 714 716 WHITESBORO ST 
+318.065-3-13 3 HOBART ST 318.008-1-51 106 110 WHITESBORO ST 
+318.065-3-12 5 HOBART ST 318.033-1-11 712 WHITESBORO ST 
+318.050-2-43 1 HOPPER ST 318.032-2-5 927 WHITESBORO ST 
+318.050-2-41 5 HOPPER ST 318.032-2-6 923 WHITESBORO ST 
+318.050-2-42 3 HOPPER ST 318.008-1-49 WHITESBORO ST 
+318.050-2-40 7 HOPPER ST 318.008-1-48 30 34 WHITESBORO ST 
+318.050-2-39 9 HOPPER ST 318.008-1-46 26 28 WHITESBORO ST 
+318.050-2-38 11 HOPPER ST 318.008-1-45 WHITESBORO ST 
+318.043-2-45 106 110 HOTEL ST 318.008-1-44 14 18 WHITESBORO ST 
+318.043-2-46 112 HOTEL ST 318.043-1-7 135 WHITESBORO ST 
+318.043-2-43 107 HOTEL ST 318.043-1-8.-1 129 WHITESBORO ST 
+318.043-2-51 130 HOTEL ST 318.043-1-10 121 WHITESBORO ST 
+318.043-2-44 109 HOTEL ST 318,043-1-11 119 WHITESBORO ST 
+318.043-2-39 111 113 HOTEL ST 318.043-1-12 117 WHITESBORO ST 
+318.043-2-38 117 HOTEL ST 318.043-1-13 113 WHITESBORO ST 
+318.043-2-37 HOTEL ST 318.043-1-14 111 WHITESBORO ST 
+318.043-2-36.2 119 HOTEL ST 318.043-2-1 WHITESBORO ST 
+318.043-2-36.1 121 HOTEL ST 318.043-2-2 43 WHITESBORO ST 
+318.043-2-53 138 HOTEL ST 318.043-2-7 31 WHITESBORO ST 
+318.043-2-35 123 HOTEL ST 318.043-1-1 229 233 WHITESBORO ST 
+318.043-2-34 HOTEL ST 318.043-1-2 227 WHITESBORO ST 
+318.043-2-33 137 HOTEL ST 318.043-1-3 223 225 WHITESBORO ST 
+318.043-2-30 143 145 HOTEL ST 318.043-1-4 217 221 WHITESBORO ST 
+318.043-4-5 46 50 HOTEL ST 319.005-1-26.-1 55 WURZ AVE 
+318.043-4-6 52 HOTEL ST 319.005-1-27 69 WURZ AVE 
+318.043-4-7 54 55 HOTEL ST 319.005-1-25 71 WURZ AVE 
+318.043-4-9 58 HOTEL ST 318.008-1-31.3 WURZ AVE 
+318.067-1-73 1102 HOWARD AVE 319.005-1-28 WURZ AVE 
+318.067-1-74 1104 HOWARD AVE 319.005-1-29.-2 WURZ AVE 
+318.067-1-75 1108 HOWARD AVE 319.005-1-40.-1 WURZ AVE 
+330.025-1-64 1566 HOWARD AVE 319.005-1-29.-1 WURZ AVE 
+
+330.025-3-13 1600 HOWARD AVE 319.005-1-39 WURZ AVE 
+319.009-2-30 212 214 HUBBELL ST 318.008-1-36.-1 , WURZ AVE 
+1319.054-3-54 507 HUBBELL ST 319.005-1-38.2 WURZ AVE 
+318.033-2-75 608 HUNTINGTON ST 319.005-1-38.1 WURZ AVE 
+330.022-1-7 IRVING PL 
+330.022-1-8 IRVING PL 
+330.024-2-1 JAMES ST 
+
+Exhibit B City of Utica Empire Zone 
+Deleted Properties 
+Pin Propnum Street 
+318.49-2-52 406 AIKEN ST 
+318.49-2-53 404 AIKEN ST 
+319.53-1-13 506 ALBANY ST 
+319.53-1-14 508 ALBANY ST 
+319.53-1-15 510 ALBANY ST 
+319.53-1-16 516518 ALBANY ST 
+319.53-1-17 ALBANY ST 
+319.53-2-56 533 ALBANY ST 
+319.62-5-29 900 904 ALBANY ST 
+319.62-5-30 906 908 ALBANY ST 
+319.62-5-31 910 912 ALBANY ST 
+331.10-1-1 ALBANY ST 
+331.10-1-2 1225 ALBANY ST 
+331.10-1-21 1227 ALBANY ST 
+331.10-1-19 1229 ALBANY ST 
+331.10-1-18 1233 ALBANY ST 
+331.9-4-13 1250 ALBANY ST 
+331.31-2-21 1825 ALLEN ST 
+331.31-2-43 1822 ALLEN ST 
+330.21-1-43 ARNOLD AVE 
+318.50-2-17 14 20 BLANDINA ST 
+318.50-2-19 30 32 BLANDINA ST 
+318.50-2-18./2 22 28 BLANDINA ST 
+318.60-4-39 613 BLANDINA ST 
+318-60-4-38 617 619 BLANDINA ST 
+318.60-4-37 621 BLANDINA ST 
+318.60-4-36 623 BLANDINA ST 
+319.53-4-36 707 BLANDINA ST 
+319.53-4-34 711 BLANDINA ST 
+319.53-4-33 713 BLANDINA ST 
+319-53-4-32 715 BLANDINA ST 
+319.53-4-31 717 BLANDINA ST 
+319.53-4-30 721 BLANDINA ST 
+319.62-5-18 776 BLANDINA ST 
+319.62-5-19 778 BLANDINA ST 
+319.62-5-20 780 BLANDINA ST 
+319.62-5-21 782 BLANDINA ST 
+318.51-1-11 120 126 BLEECKER ST 
+318.51-1-12 128 132 BLEECKER ST 
+318.51-1-12 128 132 BLEECKER ST 
+319.54-1-37 809 BLEECKER ST 
+319.53-2-43 766 BLEECKER ST 
+319.53-2-44 770 BLEECKER ST 
+319.54-2-38 911 BLEECKER ST 
+319-54-2-39 909 BLEECKER ST 
+319.62-2-13 962 BLEECKER ST 
+319.62-2-14 964 BLEECKER ST 
+319.62-2-15 968 BLEECKER ST 
+319-63-1-12 1029 BLEECKER ST 
+319.63-1-13 1035 BLEECKER ST 
+319.62-2-17 984 986 BLEECKER ST 
+319.63-1-44 1201 BLEECKER ST 
+319.63-1-48 1217 BLEECKER ST 
+319.63-1-49 1221 BLEECKER ST 
+Pin 
+318.34-1-33 
+318.34-1-32 
+318.34-1-31 
+318.42-1-1 
+318.34-1-34 
+318.42-1-14 
+318.42-1-2-/1 
+318.42-1-13 
+318.42- 2-33 
+318.43- 4-14 
+318.42- 2-34 
+318.43- 4-13 
+318.42-2-16.1 
+319.62-5-49 
+319.62-5-50 
+318.55-2-14 
+318.55-2-13 
+318.62-2-21 
+318.62-2-22 
+318.62-2-23 
+318.66-1-47 
+318.66-1-48 
+318.66-1-49 
+318.66-1-50 
+318,66-1-51 
+329.8-2-9 
+318.42-2-31 
+318.44- 1-1 
+318.44-1-21 
+318.44-1-24./2 
+318.57-2-8 
+318.60-2-27./1 
+318.60-2-28 
+318.60-2-26 
+318.60-2-25 
+318.60-2-24 
+318.60-2-23 
+318.60-2-22 
+318.60-2-27./2 
+318-60-2-21 
+318.60-2-20 
+318.60-2-18 
+318.60-2-17 
+318.60-4-27 
+318.60-4-28 
+318.60-4-29 
+318.60-4-30 
+318.60-4-31 
+318.60-4-32 
+318.60-4-33 
+318.60-4-34 
+318.60-4-35 
+319.71-3-1 
+318,76-2-39 
+Propnum 
+442 
+440 
+438 
+334 
+444 
+326 330 
+324 
+322 
+125 131 
+10 
+119 123 
+107 
+776 
+778 
+1416 
+1418 
+1536 
+1538 
+1540 
+1129 
+1131 
+1133 
+1135 
+1137 
+137 
+301 309 
+316 
+322 328 
+507 
+505 
+511 
+513 
+515 
+517 
+519 
+509 
+523 
+527 
+531 
+533 
+608 
+610 612 
+614 
+616 
+618 
+620 
+622 
+624 
+626 
+1020 
+1124 
+Street 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+U FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LANSING ST 
+LANSING ST 
+LINCOLN AVE 
+LINCOLN AVE 
+LINCOLN AVE 
+LINCOLN AVE 
+LINCOLN AVE 
+LINWOOD PL 
+LINWOOD PL 
+LINWOOD PL 
+LINWOOD PL 
+LINWOOD PL 
+LYNCH AVE 
+MADISON AVE 
+MAIN ST 
+MAIN ST 
+MAIN ST 
+MANDEVILLE ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MARY ST 
+MC QUADE AVE 
+
+319.63-3-5 1220 BLEECKER ST 318.76-2-41 1128 MC QUADE AVE 
+319.64-3-29 1423 BLEECKER ST 318.76-2-40 1126 MC QUADE AVE 
+3l9.63-3-^ 1310 BLEECKER ST 318.76-2-42 1132 MC QUADE AVE 
+319.64-2-34 1621 BLEECKER ST 318.76-2-43 1134 MC QUADE AVE 
+319.19-1-17 2002 BLEECKER ST 318.76-2-44 1136 MC QUADE AVE 
+319.19-1-25.1 BLEECKER ST 318.76-2-45 1138 MC QUADE AVE 
+318.44-1-24./1 305 313 BROAD ST 319.55-1-38 310 MILGATE ST 
+318.44-1-23 BROAD ST 319.55-1-40 MILGATE ST 
+318.44-1-26 401 BROAD ST 319.63-3-41 505 MILGATE ST 
+319.14-1-6 871 883 BROAD ST 318.66-3-46 1130 MILLER ST 
+319.14-1-15.3 BROAD ST 318.66-3-47 1132 MILLER ST 
+319.14-1-15.3 BROAD ST 318.66-3-48 1134 MILLER ST 
+318.42-1-5 412 BROADWAY 318,66-3-49 1136 MILLER ST 
+318.51-1-35 508 510 BURNETT ST 318.66-3-50 1138 MILLER ST 
+318.51-1-36 506 BURNETT ST 318.66-3-52 1144 MILLER ST 
+330.22-2-22 1904 BUTTERFIELDAVE 318.66-3-53 MILLER ST 
+330.22-2-21 1906 BUTTERFIELDAVE 318.66-3-54 1146 MILLER ST 
+330.22-2-20 1908 BUTTERFIELD AVE 330.25-3-8 1602 MILLER ST 
+318.62-1-20 1216 BUTTERNUT ST 319.9-1-1 MISCELLANEOUS 
+318.34-1-35 CARTON AVE 319.53-1-30 513 MOHAWK ST 
+318.43-3-6 8 20 CATHERINE ST 319.53-5-16 704 MOHAWK ST 
+318.44-1-48 311 CATHERINE ST 319.53-5-17 706 MOHAWK ST 
+318.44-1-57 350 CATHERINE ST 319.53-4-41 707 MOHAWK ST 
+319.9-1-18./1 500 502 CATHERINE ST 319.61-2-72 810 812 MOHAWK ST 
+319.9-2-20 709 CATHERINE ST 319.61-3-7 907 MOHAWK ST 
+319.9-2-21 711 CATHERINE ST 319.61-4-46 1017 MOHAWK ST 
+319.9-2-22 713 CATHERINE ST 318.84-1-6 1142 MOHAWK ST 
+319.9-2-23 715 CATHERINE ST 318.84-1-82 1154 MOHAWK ST 
+319.9-2-25 721 CATHERINE ST 318.84-1-63.2 MOHAWK ST 
+319.9-2-24 717 CATHERINE ST 318.84-1-63.1 MOHAWK ST 
+319.9-2-26 727 CATHERINE ST 318.84-1-80./2 MOHAWK ST 
+319.9-2-27 729 CATHERINE ST 318.84-1-80./1 MOHAWK ST 
+319.54-2-9 934 CATHERINE ST 331.31-2-51 MONROE ST 
+319-55-1-37 CATHERINE ST 331.31-2-50 MONROE ST 
+319.64-1-17 1407 CATHERINE ST 331.10-1-4 MONROE ST 
+319.64-1-18 1409 CATHERINE ST 331.10-1-6 MONROE ST 
+319.64-1-19 1413 CATHERINE ST 331.10-1-7 MONROE ST 
+319.64-3-1 1400 CATHERINE ST 331.10-1-8 MONROE ST 
+318.51-1-5 510514 CHARLOTTE ST 331.10-1-9 MONROE ST 
+329.6-1-9 CHENANGO ST 331.10-1-10 MONROE ST 
+329.6-2-14 CHENANGO ST (REAR) 331.10-1-11 MONROE ST 
+319.9-2-3 1 CLAY ST 318.75-1-3 308 MORTIMER ST 
+318.31-2-2 1035 COLUMBIA ST 319.63-1-6 413 NICHOLS ST 
+318.32-2-21 917 919 COLUMBIA ST 319.62-2-19 508 510 NICHOLS ST 
+318.32-2-22 913 915 COLUMBIA ST 318.55-1-38 NOYES ST 
+318.33-2-39 732 COLUMBIA ST 318.80-1-59 1540 ONEIDA ST 
+318.41-2-18 406 COLUMBIA ST 306.18-1-7 ORISKANY ST 
+318.41-2-27 442 COLUMBIA ST 318.43-3-7 211 ORISKANY ST 
+318.42-1-33./1 COLUMBIA ST 318.42-1-2./2 417 ORISKANY ST W 
+318.42-2-29 118 124 COLUMBIA ST 319.9-1-18./6 311 PARK AVE 
+318.68-2-24 CONKLING AVE 319.9-1-18./2 303 PARK AVE 
+318.68-2-25 1019 CONKLING AVE 319.9-1-18./7 313 PARK AVE 
+318.68-2-27 1021 CONKLING AVE 319,9-1-18./3 305 PARK AVE 
+318.68-2-28 1023 CONKLING AVE 319.9-1-18./4 307 PARK AVE 
+331.31-1-32 1814 COPPERFIELD ST 319.9-M8./5 309 PARK AVE 
+318.49-2-60 904 CORNELIA ST 319.14-1-10 PARK AVE 
+318.49-2-62 905 CORNELIA ST 318.57-2-52 1110 PARK AVE 
+318.49-2-63 907 CORNELIA ST 318.57-2-42 1120 PARK AVE 
+318.49-2-64 909 CORNELIA ST 318.57-2-44 1116 PARK AVE 
+
+318.49-2-54 916 CORNELIA ST 318.57-2-43 1118 PARK AVE 
+318.49-2-65 911 CORNELIA ST 318.58-1-16 not PARK AVE 
+318.49-2-66 913 CORNELIA ST 318.51-1-45.2 POST ST 
+318-49-2-67 915 CORNELIA ST 318.51-1-47 ./1 217 POST ST 
+318,49-2-66 917 CORNELIA ST 318-7-1-8 516 POTTER AVE 
+318.49-2-69 919 CORNELIA ST 318.34-1-7 ./I POTTER AVE 
+318.49-2-70 1001 CORNELIA ST 307.9-4-31.1 50 RIVERSIDE DR 
+318.49-2-71 1003 CORNELIA ST 329.8-2-6 218 ROOSEVELT DR 
+318.40-1-25 908 COURT ST 329.8-2-5 220 ROOSEVELT DR 
+318.40-1-26 910 COURT ST 329.8-2-8 ROOSEVELT DR 
+318.40-1-23 900 COURT ST 329,8-2-4 224 226 ROOSEVELT DR 
+318.40-1-22 834 COURT ST 318.68-1-17 609 RUTGER ST 
+318.40-4-6 811 827 COURT ST 318.68-1-16 611 RUTGER ST 
+318.49-2-61 323 325 COURT ST 318.32-3-9 614 SCHUYLER ST 
+318.50-1-3 321 COURT ST 318-32-3-10 616 SCHUYLER ST 
+318.50-1-4 319 COURT ST 318,32-3-11 618 SCHUYLER ST 
+318.50-1-5 315 317 COURT ST 318.32-3-12 620 SCHUYLER ST 
+318.50-1-6 COURT ST 318.32-3-13 624 SCHUYLER ST 
+318.50-1-7 307 COURT ST 318-32-3-14 700 SCHUYLER ST 
+318.50-1-8 301 COURT ST 318.32-3-15 704 SCHUYLER ST 
+331.31-1-36 1821 GROUSE ST 318.32-3-16 706 SCHUYLER ST 
+331.31-2-18 1820 GROUSE ST 318.32-3-17 710 SCHUYLER ST 
+318.57-2-49 DAKIN ST 318.32-3-18 712 SCHUYLER ST 
+318.57-2-50 DAKIN ST 318.55-1-6.1 1215 SCHUYLER ST 
+318.67-2-57 1022 DUDLEY AVE 318.55-1-6.2 SCHUYLER ST 
+318.67-2-58 1024 DUDLEY AVE 318.67-1-20 1010 SEYMOUR AVE 
+319.15-2-26 2201 DWYER AVE 318.67-1-21 1012 SEYMOUR AVE 
+318.66-2-23 203 EAGLE ST 318.67-1-22 1014 SEYMOUR AVE 
+318.66-3-56 EAGLE ST 318.67-1-23 1016 SEYMOUR AVE 
+318.66-3-55 217 EAGLE ST 318.67-1-24 1018 SEYMOUR AVE 
+318.75-1-74 311 EAGLE ST 318.67-1-25 1020 SEYMOUR AVE 
+318.75-1-73 313 315 EAGLE ST 318.67-1-26 1022 SEYMOUR AVE 
+318.75-1-72 EAGLE ST 318.75-1-4 1126 SEYMOUR AVE 
+318.75-1-71 321 EAGLE ST 318.75-1-62 1130 SEYMOUR AVE 
+318.84-1-84 633 EAGLE ST 318.75-1-63 1132 SEYMOUR AVE 
+318.84-1-83 637 EAGLE ST 318.75-1-64 1134 SEYMOUR AVE 
+318.84-1-73 EAGLE ST (REAR) 318.75-1-65 1138 SEYMOUR AVE 
+318.51-1-4 13 ELIZABETH ST 318.75-1-66 1140 SEYMOURAVE 
+318.51-1-32 247 251 ELIZABETH ST 318.75-1-68 1146 SEYMOUR AVE 
+318.51-1-31 ./2 253 ELIZABETH ST 318.75-1-69 1148 SEYMOUR AVE 
+318.60-4-11 619 621 ELIZABETH ST 318.75-1-70 1150 SEYMOUR AVE 
+318.60-2-5 518 ELIZABETH ST 330.26-2-63 1586 SEYMOUR AVE 
+318.60-4-10 623 ELIZABETH ST 318.58-1-7 11 SOUTH ST 
+318.60-2-10' 528 ELIZABETH ST 318.58-1-6 13 SOUTH ST 
+318.60-2-11 530 ELIZABETH ST 318.58-1-5 15 SOUTH ST 
+318.60-2-12 532 ELIZABETH ST 318.66-2-1 200 204 SOUTH ST 
+318.60-2-13 534 536 ELIZABETH ST 318.66-2-2 SOUTH ST 
+318.60-4-16 610 ELIZABETH ST 318.66-2-3 214 216 SOUTH ST 
+318.60-4-17 612 ELIZABETH ST 318.66-2-4 220 228 SOUTH ST 
+319.53-1-28 703 ELIZABETH ST 318.66-2-5 230 SOUTH ST 
+318.22-2-29 ERIE ST 318.67-1-71 303 SOUTH ST 
+318.23-3-10 1129 ERIE ST 318.67-1-70 305 SOUTH ST 
+318.23-4-36 29 FAASS AVE 318,67-1-69 307 SOUTH ST 
+318.32-1-20./1 79 GATES ST 318.67-1-79 264 266 SOUTH ST 
+318.43-4-10 156 GENESEE ST 318.67-1-68 309 311 SOUTH ST 
+318.43-4-11 158 160 GENESEE ST 318.67-1-31 SOUTH ST 
+318.50-2-15 223 GENESEE ST 318.67-1-66.1 308 SOUTH ST 
+318.50-2-48./1 243 GENESEE ST 318.67-1-34 314 SOUTH ST 
+318.50-1-10 262 GENESEE ST 318.67-2-36 401 403 SOUTH ST 
+
+318.50- 2-48./2 
+318.58-1-2 
+318.78-1-4 
+318.78-1-30 
+318.78-1-31 
+31878-1-5 
+318.40-1-9 
+319.77-3-2 
+318.57-1-13 
+318.57-1-37 
+318.57-1-12 
+318.57-1-14 
+31843-4-8 
+318.67-1-62 
+318.67-1-61 
+330.25-1-63 
+330.25-2-42 
+330.25-1-74 
+330-25-2-17 
+330.25-2-19 
+318.23-4-19 
+31823-4-20 
+318.23-4-21 
+318.23-4-22 
+318.23-4-23 
+318.23-4-24 
+319.9-1-19 
+319.9-1-23./1 
+319.9-1-22 
+319.9-1-21 
+319.9-1-20./1 
+319.9-1-20./2 
+319.9-1-23 ./2 
+319.54-1-58 
+319.54- 2-28 
+319.55- 1-31 
+319.55-1-33 
+319.55-1-35 
+319.55-1-36 
+318.44-1-47 
+318.51- 1-20 
+318,51-1-29 
+318.51-1-30 
+318,51-1-31-/1 
+329,6-2-6 
+329,6-2-7 
+329,6-2-8 
+329,6-2-9 
+329,6-2-10 
+318.73-1-10 
+318.73-1-10 
+330.23-2-4 
+330.23-2-5 
+318.22-1-11 
+319.54-2-1 
+319.54-1-17 
+319.62-5-22 
+319,62-5-23 
+319.62-5-24 
+245 
+271 
+1640 
+1724 
+1750 
+1643 
+805 
+1205 
+1229 
+512 
+514 
+56 
+1113 
+1115 
+1564 
+1603 
+211 
+328 
+336 
+16 
+20 
+22 
+24 
+26 
+28 
+501 503 
+513 
+511 
+509 
+505 
+507 
+517 519 
+860 
+924 926 
+208 
+212 
+207 
+209 
+207 209 
+418 
+518 520 
+524 526 
+528 530 
+1401 
+1401 
+1620 
+406 
+800 
+802 
+806 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+HAMILTON ST 
+HAMMOND AVE 
+HART ST 
+HART ST 
+HENRY ST 
+HENRY ST 
+HOTEL ST 
+HOWARD AVE 
+HOWARD AVE 
+HOWARD AVE 
+HOWARD AVE 
+JAMES ST 
+JAMES ST 
+JAMES ST 
+JASON ST 
+JASON ST 
+JASON ST 
+JASON ST 
+JASON ST 
+JASON ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JAY ST 
+JEFFERSON AVE 
+JEFFERSON AVE 
+JEFFERSON AVE 
+JEFFERSON AVE 
+JOHN ST 
+JOHN ST 
+JOHN ST 
+JOHN ST 
+JOHN ST 
+KECK PL 
+KECK PL 
+KECK PL 
+KECK PL 
+KECK PL 
+KEMBLE ST 
+KEMBLE ST 
+KEMBLE ST 
+KEMBLE ST 
+KERNAN AVE 
+KOSSUTH AVE 
+KOSSUTH AVE 
+KOSSUTH AVE 
+KOSSUTH AVE 
+KOSSUTH AVE 
+318.67-2-86 
+318.67-1-1 
+318.67- 3-25 
+318.68- 2-30.1 
+318-76-1-22 
+31876-2-34 
+319.69- 5-8 
+319.69-4-19 
+319.77-3-1 
+318.55-1-11 
+318.50-2-31 
+318.66-2-56 
+31866-1-70 
+318.66-2-42 
+318.66-2-41 
+318.66-2-40 
+318.40-4-10 
+318.40-4-13 
+318-60-2-14 
+318.60-2-15 
+318.60-4-55 
+318.60-4-54 
+318.60-2-16 
+319.19- 1-25.2 
+318.50-2-18./1 
+318.50-2-21 
+318.50-2-20 
+318.42-2-30 
+318.66-2-6 
+318.66-3-67 
+318.66-3^66 
+330.25-1-71 
+319.64-1-13 
+319.64-1-14 
+318.32-1-20./2 
+318.32-1-20./3 
+318.57-1-1 
+318.57-1-2 
+318.57-1-3 
+319.5-1-22 
+319.5-1-40./2 
+306.20- 1-12 
+306.20-1-2 
+306.20-1-lP 
+318-08-1-2 
+317.19-1-3 
+318-8-1-8 
+318.60-2-6 
+317.19-1-1 
+318-8-1-7.1 
+318-8-1-10 
+318-8-1-7.2 
+318-8-1-9 
+318-8-1-7.3 
+324 
+277 
+424 
+601 
+622 
+726 728 
+816 
+921 
+922 
+1216 
+6 
+1103 
+1108 
+1143 
+904 
+912 
+604 
+608 
+603 
+607 
+610 
+804 
+808 
+802 
+521 525 
+1139 
+1141 
+1575 
+307 
+309 
+900 
+517 
+513 
+511 
+37 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+SOUTH ST 
+STARK ST 
+STEUBEN PARK 
+STEUBEN ST 
+STEUBEN ST 
+STEUBEN ST 
+STEUBEN ST 
+STEUBEN ST 
+SUNSET AVE 
+SUNSET AVE 
+THIRD AVE 
+THIRD AVE 
+THIRD AVE 
+THIRD AVE 
+THIRD AVE 
+TURNER ST 
+UNION ST 
+UNION ST 
+UNION ST 
+WASHINGTON ST 
+WEST ST 
+WEST ST 
+WEST ST 
+WEST ST 
+WETMORE ST 
+WETMORE ST 
+WHITESBORO ST 
+WHITESBORO ST 
+WILLIAM ST 
+WILLIAM ST 
+WILLIAM ST 
+WURZ AVE 
+WURZ AVE 
+
+Properties that have been footprinted are shown on the attached sheet. 
+That portion ofthe property which is not in the footprint has been deleted (shown on the accompanying maps.) 
+
+Exhibit C City of Utica Empire Zone 
+Added Properties (included) 
+Pin Propnum Street Pin Propnum Street 
+318.049-2-47 426 AIKEN ST 318.033-3-18 LA FAYETTE ST 
+319.053-2-66 509 ALBANY ST 318033-3-19 508 LA FAYETTE ST 
+319.053-4-18 ALBANY ST 318.033-3-15 LA FAYETTE ST 
+319.053-3-10 ALBANY ST 319.080-1-53 LANSING ST 
+319.061-1-17 ALBANY ST 318047-1-31 1121 LENOX AVE 
+319.069-4-5 1002 ALBANY ST 318.047-3-1 1201 LENOX AVE 
+319.070-4-11 1031 ALBANY ST 318.047-4-31 1310 LENOX AVE 
+319.078-1-4 1041 ALBANY ST 318054-3-4 1402 LENOX AVE 
+319.070-4-12 1029 ALBANY ST 318.054-3-14 1426 LENOX AVE 
+330.021-1-14 5 ARNOLD AVE 318043-1-54 LIBERTY ST 
+330.021-1-15 3 ARNOLD AVE 318049-1-43 1105 LINCOLN AVE 
+330.021-2-2 2 AUBURN AVE 318.055-2-11 1430 LINCOLN AVE 
+330.021-2-3 6 AUBURN AVE 318.049-1-65 1004 LINCOLN AVE 
+330.021-2-4 8 AUBURN AVE 318.049-1-64 1000 LINCOLN AVE 
+330.021-2-5 10 AUBURN AVE 318.049-1-66 1008 LINCOLN AVE 
+330.021-2-6 12 AUBURN AVE 318049-1-67 LINCOLN AVE 
+330.021-2-7 14 AUBURN AVE 318.049-1-68 1012 LINCOLN AVE 
+330-022-2-6 19 AUBURN AVE 318049-1-69 1016 LINCOLN AVE 
+330.029-1-11 AUBURN AVE 318049-1-70 1022 LINCOLN AVE 
+330.029-1-12 AUBURN AVE 318049-1-71 1024 LINCOLN AVE 
+330.029-1-13 28 AUBURN AVE 318.049-1-72 1026 LINCOLN AVE 
+307.013-2-58./1 AUERTAVE 318.049-1-73 1028 LINCOLN AVE 
+307.013-2-60 70 AUERTAVE 318.049-1-74 1100 LINCOLN AVE 
+307.013-2-58/2 AUERT AVE 318.049-1-75 1104 LINCOLN AVE 
+307.013-2-53 17 AUERTAVE 318.049-1-76 1108 LINCOLN AVE 
+307.013-2-55 AUERT AVE 318.049-1-77 1112 LINCOLN AVE 
+319.079-4-18 1331 BELLE AVE 318.049^1-78 1116 LINCOLN AVE 
+318069-1-14 1692 BENNETT ST 318049-1-79 1120 LINCOLN AVE 
+318.060-2-45 531 BLANDINA ST 318049-1-80 1124 LINCOLN AVE 
+318.060-2-72 BLANDINA ST 318.049-1-81 1132 LINCOLN AVE 
+318.060-4-2.2 BLEECKER ST 318.049-1-82 1136 LINCOLN AVE 
+318.060-4-3 624 BLEECKER ST 318.049-1-83 1140 LINCOLN AVE 
+319.053-2-4 731 BLEECKER ST 318.063-1-75 1500 LINCOLN AVE 
+319.053-2-68 BLEECKER ST 318.058-1-21 1106 LINWOOD PL 
+319.053-1-1 650 BLEECKER ST 329.010-1-1.1 130 LOMOND CT 
+319.053-2-69 705 BLEECKER ST 329.010-1-1.3 110 LOMOND CT 
+319.053-2-70 BLEECKER ST 329.010-1-1.2 120 LOMOND CT 
+319.053-1-5 BLEECKER ST 329.010-1-1 100 LOMOND CT 
+319.053-2-31 BLEECKER ST 318.008-1-59 MAIN ST 
+319.053-2-30 737 BLEECKER ST 319.053-4-29 718 MARY ST 
+319.053-1-6 BLEECKER ST 306.017-1-17 102 MATHEWS AVE 
+319.053-2-29 BLEECKER ST 318.084-1-49 1173 MC QUADE AVE 
+319.053-2-28 747 BLEECKER ST 319.063-1-64 MILGATE ST 
+319.053-2-32 730 BLEECKER ST 319.009-2-44 MOHAWK ST 
+319.053-2-20 775 BLEECKER ST 319.053-1-34 518 MOHAWK ST 
+319.053-2-34 734 BLEECKER ST 319.053-5-13 612 MOHAWK ST 
+319.053-2-36 740 BLEECKER ST 319.053-4-55 MOHAWK ST 
+319.054-1-25 871 BLEECKER ST 318.084-2-1 1201 MOHAWK ST 
+319,054-2-41 903 BLEECKER ST 330.008-1-24 1552 MOHAWK ST 
+319.054-2-40 907 BLEECKER ST 330.008-1-25 1554 MOHAWK ST 
+319.054-2-34 919 BLEECKER ST 307.017-1-13.1 302 N GENESEE ST 
+319.062-2-3 910 BLEECKER ST 307.017-1-12 238 N GENESEE ST 
+319.063-4-16 1128 BLEECKER ST 307.017-1-11 N GENESEE ST 
+319.020-1-13 BLEECKER ST 307.017-1-10.1 226 N GENESEE ST 
+
+-3l9.053-2-26.-1 753 BLEECKER ST 307.017-1-13-2 300 N GENESEE ST 
+318.060-4-4 626 BLEECKER ST 307.013-1-50 388 N GENESEE ST 
+318.075-4-5 1200 BRINCKERHOFF AVE 307.017-1-1 237 N GENESEE ST 
+330.034-3-69 1583 BRINCKERHOFF AVE 307.017-1-2 221 N GENESEE ST 
+319.014-1-14 1501 BROAD ST 307.017-1-7 219 N GENESEE ST 
+319.063-1-62 1202 BROAD ST 307.017-1-8 217 N GENESEE ST 
+319.063-1-61 1208 BROAD ST 319.005-1-19 N GENESEE ST 
+319.016-1-2 BROAD ST 307.013-2-47 385 N GENESEE ST 
+319.014-1-15 1201 BROAD ST 319.064-2-33 414 NIAGARA ST 
+317.019-1-4./2 BURRSTONE RD 319.055-1-59 305 NICHOLS ST 
+317.019-1-5.1 BURRSTONE RD 319.070-4-13 1017 NICHOLS ST 
+330.022-1-41 1800 BUTTERFIELD AVE 307.014-1-28 NORTHERN RD 
+330.022-1-42 1806 BUTTERFIELD AVE 307.014-1-36 NORTHERN RD 
+318046-1-281 CAPITAL AVE 317.019-1-4-/1 1 NOTRE DAME LN 
+319.009-2-43 706 CATHERINE ST 317.019-1-5.3 NOTRE DAME LN 
+319.009-2-32 746 CATHERINE ST 317.019-1-5.2 41 NOTRE DAME LN 
+318.033-2-40 COLUMBIA ST 317.019-1-4 ./I 1 NOTRE DAME LN 
+318.033-2-45 COLUMBIA ST 318.055-1-50 1020 NOYES ST 
+318.042-1-33.3 335 COLUMBIA ST 318.055-1-49 NOYES ST 
+318.033-3-9 506 COLUMBIA ST 318.055-1-48 1014 NOYES ST 
+318083-2-41 1223 CONKLING AVE 318.055-1-47 1010 NOYES ST 
+318.083-2-35 1305 CONKLING AVE 318.054-2-24 1201 OAK ST 
+318083-2-51 1308 CONKLING AVE 306.018-1-18 1724 ORISKANY ST 
+318.083-2-52 1310 CONKLING AVE 306.018-1-17 1722 ORISKANY ST 
+318.039-1-10 1107 COURT ST 306.018-1-16 1720 ORISKANY ST 
+318040-3-1 727 COURT ST 306.018-1-15 1718 ORISKANY ST 
+318.049-2-1 COURT ST 306.018-1-14 1716 ORISKANY ST 
+318.049-2-2 400 COURT ST 306.018-1-13 1714 ORISKANY ST 
+318040-2-26 728 COURT ST 306.018-1-12 1712 ORISKANY ST 
+307.014-1-67 436 COVENTRY AVE 306.018-1-11 1710 ORISKANY ST 
+307.014-1-70 433 COVENTRY AVE 306,018-1-10 1708 ORISKANY ST 
+307.014-1-69 430 COVENTRY AVE 318.023-1-36 1214 ORISKANY ST 
+319.015-1-15 412 CULVER AVE 318.023-1-35 1208 ORISKANY ST 
+319.080-1-9 CULVER AVE 318.023-1-16 1100 ORISKANY ST 
+318021-2-10 925 DOWNER AVE 318.024-2-34 1042 ORISKANY ST 
+318.084-2-29 610 EAGLE ST 318.024-2-16.2 1000 ORISKANY ST 
+318084-2-25 642 EAGLE ST 318.023-1-34 1202 ORISKANY ST 
+318.084-2-21 652 EAGLE ST 318.023-1-54 ORISKANY ST 
+331.009-4-14 1810 EAGLE ST 318024-1-40 930 ORISKANY ST 
+318060-4-14 613 ELIZABETH ST 318.024-1-41 ORISKANY ST W 
+318-060-4-15 ELIZABETH ST 318024-1-42 924 ORISKANY ST W 
+319.053-1-38 ELIZABETH ST 318.063-3-14.2 OSWEGO ST 
+319.053-1-37.-1 639 ELIZABETH ST 330.022-1-43 PARKSIDE CT 
+319.053-5-4 640 ELIZABETH ST 330-023-2-16 103 PLEASANT ST 
+306.017-1-51.1 2201 ERIE ST 318034-1-3 POTTER AVE 
+318.022-2-2 1532 ERIE ST 306.008-4-3.1 400 RIVER RD (REAR) 
+318.023-2-31 1418 ERIE ST 306.012-1-80 RIVERSIDE DR 
+318.023-2-30 1414 ERIE ST 307.013-2-45 4 RIVERSIDE DR 
+318.023-2-29 1412 ERIE ST 307.013-2-44 2 RIVERSIDE DR 
+318.023-2-26 1226 ERIE ST 318049-1-86 ROBERTS ST 
+318.032-1-4 1031 ERIE ST 318077-1-14 2 ROSE PL 
+318.022-2-1 1700 ERIE ST 330.021-1-33 1 ROSE PL 
+318.022-2-4 1501 ERIE ST 319.061-3-41.-2 RUTGER ST 
+318048-2-52 948 FAY ST 319.062-5-42 769 RUTGER ST 
+318.048-2-51 940 FAY ST 319.069-3-9 RUTGER ST 
+318048-2-53 950 FAY ST 319.069-3-15 778 RUTGER ST 
+318.044-1-5 FIRST ST 319.070-5-1 910 RUTGER ST 
+319.005-1-1 2 FREDERICK ST 319.070-5-2 914 RUTGER ST 
+319.005-1-2 4 FREDERICK ST 319.079-1-5 1323 RUTGER ST 
+
+'319.005-1-3 
+329.007-3-1.2 
+329.007- ^9 
+317.000-2-8.1 
+318.049-2-73 
+318.064-3-11 
+318.064-3-7 
+318.064-3-6 
+318064-3-15 
+318064-2-10 
+318.064-3-33 
+318064-3-32 
+318.064-2-12 
+318.064-3-31 
+318.064-3-30 
+318.064-3-29 
+318.072-2-3 
+318.064- 2-34 
+318.072-2-2 
+318071-1-16 
+318071-1-17 
+318071-1-18 
+318071-1-20 
+318.071-1-19 
+318071-1-21 
+318071-3-11 
+318.071-3-12 
+318070-3-10 
+318.071-2-35 
+318079-1-26 
+318.079^1-25 
+318.079-1-23 
+318.079-1-22 
+329.015-3-4./I 
+318.071-2-3 
+318.071-2-2 
+318.070- 3-13 
+329.008- 7-71 
+329.008-7-70 
+329.008-7-69 
+329.008-7-72 
+329.008-7-73 
+329.012-8-1 
+318.065- 2-57 
+318.065-3-15 
+318.063- 3-14.1 
+318063- 3-15 
+330.022-2-4 
+318064- 3-12 
+318.064- 2-9 
+318.071- 1-14 
+318.057-2-23 
+331.024-1-9 
+318.033-2-60.-
+318.049-1-44 
+318.048-3-44 
+307.018-1-5./2 
+307.018-1-2 
+307.018-1-4./1 
+6 FREDERICK ST 
+494 FRENCH RD 
+485 FRENCH RD 
+525 FRENCH RD 
+276 GENESEE ST 
+1400 GENESEE ST 
+1408 GENESEE ST 
+1412 GENESEE ST 
+1403 GENESEE ST 
+1418 GENESEE ST 
+1409 GENESEE ST 
+1411 GENESEE ST 
+1424 GENESEE ST 
+1415 GENESEE ST 
+1417 GENESEE ST 
+1423 GENESEE ST 
+1425 GENESEE ST 
+1436 GENESEE ST 
+1427 GENESEE ST 
+1518 GENESEE ST 
+1520 GENESEE ST 
+1522 GENESEE ST 
+1604 GENESEE ST 
+1600 GENESEE ST 
+1606 GENESEE ST 
+1612 GENESEE ST 
+1614 GENESEE ST 
+1618 GENESEE ST 
+1611 GENESEE ST 
+1619 GENESEE ST 
+1621 GENESEE ST 
+1625 GENESEE ST 
+1627 GENESEE ST 
+2817 GENESEE ST 
+1517 GENESEE ST 
+1519 GENESEE ST 
+1624 GENESEE ST 
+2206 GENESEE ST 
+2202 GENESEE ST 
+2200 GENESEE ST 
+2208 GENESEE ST 
+2212 GENESEE ST 
+2201 GENESEE ST 
+319 GENESEE ST 
+1317 GENESEE ST 
+1500 GENESEE ST 
+1504 GENESEE ST 
+1801 GENESEE ST 
+1312 GENESEE ST 
+1416 GENESEE ST 
+1508 GENESEE ST 
+GENESEE ST (REAR) 
+GUELICH ST 
+804 HAMILTON ST 
+1102 HART ST 
+1212 HART ST 
+320 HERKIMER RD 
+208 HERKIMER RD 
+HERKIMER RD 
+319.079-2-1 
+319.079-2-2 
+318043-1-18 
+318.043-1-22 
+329,011-2-1 
+318077-1-12 
+318.067- 1-34.60 
+318.068- 2-9 
+318.076-1-74 
+318.076-1-77 
+318.076-1-78 
+319.069- 5-10 
+319.078- 1-3 
+319.064-1-24 
+318057-1-7 
+318057-1-23 
+318-033-3-16 
+318.058-2-19 
+318.058-2-18 
+318066-1-61 
+318.066-1-58 
+318066-1-57 
+318.048-2-47 
+318.048-2-48 
+318.048-2-49 
+318.048-2-50 
+318.040-2-45 
+318.048-2-60 
+330.021-1-4 
+330-021-1-5 
+330.021-1-3 
+330.021-1-2 
+330.021-1-1 
+318.048-2-44 
+318.048-2-46 
+318.048-2-58 
+318.048-2-59 
+318.048-2-45 
+318.048-2-65 
+319.064-1-45./1 
+319.079- 1-3 
+319.079-1-4 
+319.079-4-17 
+307.014-1-1 
+307.013- 2-36 
+307.014- 1-72 
+307.013-2-37 
+307.013-2-38 
+307.013-2-39 
+307.013-2-40 
+307.013-2-43 
+318.033-3-24 
+318.033-3-25 
+318.033-3-26.1 
+318.033-3-26.2 
+318.033-3-27 
+318.033-2-44 
+318.033-2-66 
+318.033-2-62 
+1600 RUTGER ST 
+1602 RUTGER ST 
+SENECA ST 
+132 SENECA ST 
+SEWARD AVE 
+SHEPHERD PL 
+314 SOUTH ST 
+SOUTH ST 
+600 SOUTH ST 
+606 SOUTH ST 
+608 SOUTH ST 
+SOUTH ST 
+1015 SOUTH ST 
+301 ST ANTHONY ST 
+1200 STATE ST 
+1212 STATE ST 
+402 STATE ST 
+20 STEUBEN PARK 
+22 STEUBEN PARK 
+1130 STEUBEN ST 
+1136 STEUBEN ST 
+1138 STEUBEN ST 
+711 STEVENS ST 
+709 STEVENS ST 
+707 STEVENS ST 
+705 STEVENS ST 
+SUNSET AVE 
+1001 SUNSET AVE 
+2017 SUNSET AVE 
+2019 SUNSET AVE 
+2023 SUNSET AVE 
+2021 SUNSET AVE 
+2025 SUNSET AVE 
+941 SUNSET AVE 
+SUNSET AVE 
+949 SUNSET AVE 
+951 SUNSET AVE 
+943 SUNSET AVE 
+1005 SUNSET AVE 
+305 TILDEN AVE 
+904 TILDEN AVE 
+TILDEN AVE 
+1012 TILDEN AVE 
+460 TRENTON AVE 
+TRENTON AVE 
+414 TRENTON AVE 
+425 TRENTON AVE 
+423 TRENTON AVE 
+419 TRENTON AVE 
+415 TRENTON AVE 
+411 TRENTON AVE 
+VARICK ST 
+VARICK ST 
+VARICK ST 
+VARICK ST 
+VARICK ST 
+600 VARICK ST 
+VARICK ST 
+632 VARICK ST 
+
+*307.014-l-47.2 HERKIMER RD 318.033-2-65 624 VARICK ST 
+307.014-4-41 401 HERKIMER RD 318.033-2-64 628 VARICK ST 
+307.014-1-43 21 HERKIMER RD 318.033-2-68 VARICK ST 
+307.014-1-42 29 HERKIMER RD 318.033-2-67 616 VARICK ST 
+307.013-2-54 36 HERKIMER RD 318.033-2-63 630 VARICK ST 
+307.013-2-56 44 HERKIMER RD 318.033-2-61 636 VARICK ST 
+307.014-4-40 HERKIMER RD 318.040-2-1 VARICK ST 
+307-018-1-3 300 HERKIMER RD 318.040-2-49 707 VARICK ST 
+307.018-1-6 408 HERKIMER RD 318040-2-47 VARICK ST 
+330.022-1-40 1720 HOLUVNDAVE 318.040-2-32 VARICK ST 
+318058-2-16 13 HOPPER ST 318.048-2-56 724 WARREN ST 
+318058-2-15 15 HOPPER ST 318.048-2-57 726 WARREN ST 
+318058-2-14 17 HOPPER ST 318.048-2-55 WARREN ST 
+318058-2-13 19 HOPPER ST 318-048-2-54 718 WARREN ST 
+318.058-2-12 21 HOPPER ST 318.043-1-39 105 WASHINGTON ST 
+318.058-2-11 23 HOPPER ST 307.017-1-5 16 WEAVER ST 
+318058-2-10 25 HOPPER ST 307.017-1-4 WEAVER ST 
+306.008-4-3 710 HORATIO ST 307.017-1-3 WEAVER ST 
+306.008-4-2 HORATIO ST 307.017-1-6 WEAVER ST 
+306.008-4-1 HORATIO ST 330.025-3-6 1601 WEST ST 
+306.012-1-79.1 HORATIO ST 318.049-1-85 WHEELER AVE 
+306.012-1-79.2 HORATIO ST 318.049-1-84 WHEELER AVE 
+319.009-2-31.-1 300 HUBBELL ST 318.022-1-47 1712 WHITESBORO ST 
+330.025-2-14.-1 313 JAMES ST 318,022-1-46 1710 WHITESBORO ST 
+330.008-1-47 621 JAMES ST 318.022-1-44 1706 WHITESBORO ST 
+319.009-2-59 JAY ST 318.030-1-2 1519 WHITESBORO ST 
+319.009-2-60 735 JAY ST 318-032-1-63 1040 WHITESBORO ST 
+319.009-2-61 737 JAY ST 318.032-1-62 1036 WHITESBORO ST 
+319.009-2-62 741 JAY ST 318.043-1-10 121 WHITESBORO ST 
+319.054-2-13 925 JAY ST 318.034-1-1 WHITESBORO ST 
+319.054-2-12 927 JAY ST 318.034-1-2 WHITESBORO ST 
+319.070-4-9 1002 JEFFERSON AVE 318-034-1-6 WHITESBORO ST 
+319.070-4-19 1024 JEFFERSON AVE 318.034-1-5 WHITESBORO ST 
+319.078-2-63 1025 JEFFERSON AVE 318.034-1-4 460 WHITESBORO ST 
+319.070-4-10 1018 JEFFERSON AVE 318.043-1-6 WHITESBORO ST 
+318.058-2-74 1011 KING 318.043-1-40 WHITESBORO ST 
+319.069-5-25.-1 1120 KOSSUTH AVE 318.008-1-52./1 WHITESBORO ST 
+319.069-5-16 nil KOSSUTH AVE 319.005-1-18.2 9 WURZ AVE 
+319.077-2-30.-1 KOSSUTH AVE 319.005-1-18.1 WURZ AVE 
+319.055-1-7 211 KOSSUTH AVE 319.005-1-23 51 WURZ AVE 
+319.077-2-18 1159 KOSSUTH AVE 318.038-1-10 1117 YORK ST 
+318.033-2-20 LA FAYETTE ST 319.079-1-1 RUTGER ST 
+318.033-3-14 501 LA FAYETTE ST 
+318041-2-8 LA FAYETTE ST 318.059-2-52 223 RUTGER ST 
+318.059-2-51 914 JOHN ST 
+318050-2-34./I 12 STEUBEN PARK 318.059-5-22 214 RUTGER ST 
+318.050-2-32 8 STEUBEN PARK 318.059-3-51 303 RUTGER ST 
+318.050-2-33 10 STEUBEN PARK 318.059-5-6 218 RUTGER ST 
+318050-2-35 18 STEUBEN PARK 318.059-3-52 301 RUTGER ST 
+318.059-2-60 207 RUTGER ST 318.059-5-5 1 RUTGER PK 
+318.059-2-57 213 RUTGER ST 318.067-1-14 2 RUTGER PK 
+318.059-2-56 215 RUTGER ST 318.067-1-15 3 RUTGER PK 
+318.059-2-55 217 RUTGER ST 318.059-4-51 417 RUTGER ST 
+318.059-2-54 219 RUTGER ST 318.067-2-8.1 406 RUTGER ST 
+318.059-2-53 221 RUTGER ST 318.067-3-39 414 RUTGER ST 
+318.058-3-1 208 RUTGER ST 318.059-4-54 411 RUTGER ST 
+318.058-3-2 210 RUTGER ST 318.059-4-53 413 RUTGER ST 
+318.058-3-3 212 RUTGER ST 318.059-4-52 415 RUTGER ST 
+
+'318-059-3-49 307 RUTGER ST 318,067-2-1 314 RUTGER ST 
+318.059-5-23 216 RUTGER ST 318,059-4-50 419 RUTGER ST 
+3l8.059-'3-48 311 RUTGER ST 318.067-2-3 318 RUTGER ST 
+318.059-3-47 313 RUTGER ST 318.067-2-4 320 RUTGER ST 
+318.059-3-46 315 RUTGER ST 318.059-4-49 421 RUTGER ST 
+318.059-3-45 319 RUTGER ST 318.067-2-5 400 RUTGER ST 
+318.059-4-58 401 RUTGER ST 318.067-2-6 402 RUTGER ST 
+318059-3-44 321 RUTGER ST 318.067-2-7 404 RUTGER ST 
+318.059-4-57 403 RUTGER ST 318.067-3-1 408 RUTGER ST 
+318059-4-56 405 RUTGER ST 318.067-3-38 412 RUTGER ST 
+318.059-4-55 407 409 RUTGER ST 318.067-3-40 416 RUTGER ST 
+Properties that have been footprinted are shown on the attached sheet. 
+That portion ofthe property which is not in the footprint has been deleted (shown on the accompanying maps.) 
+
+Exhib'rtD City of Utica Empire Zone 
+New Zone Properties 
+Pin Propnum Street Pin Propnum Street 
+318.049-2-47 426 AIKEN ST 330.026-2-31 357 JAMES ST 
+318.049-2-34 490 411 AIKEN ST 330.034-3-76 JAMES ST 
+319,053-2-66 509 ALBANY ST 330.034-3-74 411 JAMES ST 
+319.053-4-18 ALBANY ST 330.034-3-75 409 JAMES ST 
+319.053-3-10 ALBANY ST 330.034-3-57 JAMES ST 
+319.061-1-17 ALBANY ST 330.034-3-53 JAMES ST 
+319.069-4-5 1002 ALBANY ST 330.034-3-52 JAMES ST 
+319.070-4-11 1031 ALBANY ST 330-025-2-18.-1 334 JAMES ST 
+319.078-1-4 1041 ALBANY ST 319.009-2-59 JAY ST 
+319.070-4-12 1029 ALBANY ST 319.009-2-60 735 JAY ST 
+319.053-2-55 535 ALBANY ST 319.009-2-61 737 JAY ST 
+319.062-5-1 ALBANY ST 319.009-2-62 741 JAY ST 
+319.053-4-11 ALBANY ST 319.054-2-13 925 JAY ST 
+319.062-5-68 711 ALBANY ST 319.054-2-12 927 JAY ST 
+319.062-5-55 815 ALBANY ST 318.051-1-18 246 JAY ST 
+319.062-5-54 817 ALBANY ST 319.009-1-52 658 JAY ST 
+319.062-5-53 819 ALBANY ST 319.070-4-9 1002 JEFFERSON AVE 
+319.062-5-52 821 ALBANY ST 319.070-4-19 1024 JEFFERSON AVE 
+319.062-5-51 823 ALBANY ST 319.078-2-63 1025 JEFFERSON AVE 
+319.062-5-32 ALBANY ST 319.070-4-10 1018 JEFFERSON AVE 
+319.070-5-30 1028 ALBANY ST 318051-1-60 602 JOHN ST 
+319.078-1-9 1038 ALBANY ST 318.052-1-33 507 KENT ST 
+331.010-1-15 1251 ALBANY ST 318,058-2-74 1011 KING 
+331,009-4-12 1256 ALBANY ST 319-069-5-25.-1 1120 KOSSUTH AVE 
+331.010-1-14 1253 ALBANY ST 319.069-5-16 1111 KOSSUTH AVE 
+330.021-1-14 5 ARNOLD AVE 319.077-2-30.-1 KOSSUTH AVE 
+330.021-1-15 3 ARNOLD AVE 319.055-1-7 211 KOSSUTH AVE 
+330.021-1-17.1 14 ARNOLD AVE 319.077-2-18 1159 KOSSUTH AVE 
+330.021-1-16.1 ARNOLD AVE 319.055-1-4 205 KOSSUTH AVE 
+330,021-2-2 2 AUBURN AVE 319.055-1-8 215 KOSSUTH AVE 
+330.021-2-3 6 AUBURN AVE 319.054-1-6 KOSSUTH AVE 
+330.021-2-4 8 AUBURN AVE 319.054-1-10 316 KOSSUTH AVE 
+330.021-2-5 10 AUBURN AVE 319.054-2-46 KOSSUTH AVE 
+330.021-2-6 12 AUBURN AVE 319.054-1-15 KOSSUTH AVE 
+330.021-2-7 14 AUBURN AVE 319.054-1-16 404 KOSSUTH AVE 
+330.022-2-6 19 AUBURN AVE 319.054-2-45 KOSSUTH AVE 
+330.029-1-11 AUBURN AVE 319.054-1-18 KOSSUTH AVE 
+330.029-1-12 AUBURN AVE 319.062-5-33 KOSSUTH AVE 
+330.029-1-13 28 AUBURN AVE 318.033-2-20 LA FAYETTE ST 
+307.013-2-58./2 AUERT AVE 318.033-3-14 501 LA FAYETTE ST 
+307.013-2-58./1 AUERT AVE 318.041-2-8 LA FAYETTE ST 
+307.013-2-60 70 AUERT AVE 318.033-3-18 LA FAYETTE ST 
+307.013-2-53 17 AUERTAVE 318.033-3-19 508 LA FAYETTE ST 
+307.013-2-55 AUERTAVE 318033-3-15 LA FAYETTE ST 
+319.063-3-22 505 BACON ST 318.042-1-6 LA FAYETTE ST 
+319.015-1-32 1930 BEECHGROVE PL 318.042-1-9 316 LAFAYETTE ST 
+319.015-2-29 2005 BEECHGROVE PL 318.042-1-7 LA FAYETTE ST 
+319.019-1-2.2 2100 BEECHGROVE PL 318.042-1-15 333 LA FAYETTE ST 
+319.019-1-2.1 2118 BEECHGROVE PL 318042-1-16 LA FAYETTE ST 
+319.020-1-21 2175 BEECHGROVE PL 318.042-2-15 102 LAFAYETTE ST 
+319,019-1-3 BEECHGROVE PL 318.042-1-17 LAFAYhi IhST 
+319.020-1-20.1 BEECHGROVE PL 318042-2-5 LA FAYETTE ST 
+319-019-1-4 2130 BEECHGROVE PL 318.042-1-18 317 LAFAYETTE ST 
+319.019-1-5 BEECHGROVE PL 318042-2-35 LA FAYETTE ST 
+
+.319.019-1-1.-1 
+319.079-4-18 
+318.069-1-14 
+318.060-2-45 
+318.060-2-72 
+318.050-2-25.-1 
+319.053-4-37 
+319-053-4-38 
+319.062-5-56 
+318060-4-2.2 
+318- 060-4-3 
+319.053-2-4 
+319.053-2-68 
+319.053-1-1 
+319.053-2-69 
+319.053-2-70 
+319.053-1-5 
+319.053-2-31 
+319,053-2-30 
+319.053-1-6 
+319.053-2-29 
+319.053-2-28 
+319.053-2-32 
+319.053-2-20 
+319- 053-2-34 
+319.053- 2-36 
+319.054- 1-25 
+319.054-2-41 
+319.054-2-40 
+319.054-2-34 
+319.062- 2-3 
+319.063- 4-16 
+319.020-1-13 
+319.053-2-26.-1 
+318.060-4-4 
+318051-1-14.2 
+318051-1-17.1 
+318.052-1-28 
+318.052-1-27 
+319.009-1-58 
+319.009-1-59 
+319.009-1-60 
+319.009-1-61 
+318.051- 1-10 
+318.052- 1-1 
+318051-1-42 
+318.051-1-25 
+318.051-1-41 
+318-052-1-2 
+318051-1-26 
+318.051-1-24 
+318.051- 1-23 
+318051-1-45.1 
+318.052- 1-3 
+318051-1-21 
+318051-1-40 
+318.051-1-47.-2 
+318.051-1-39 
+318.051-1-38 
+2007 BEECHGROVE PL 
+1331 BELLE AVE 
+1692 BENNETT ST 
+531 BLANDINA ST 
+BLANDINA ST 
+BLANDINA ST 
+705 BLANDINA ST 
+703 BLANDINA ST 
+BLANDINA ST 
+BLEECKER ST 
+624 BLEECKER ST 
+731 BLEECKER ST 
+BLEECKER ST 
+650 BLEECKER ST 
+705 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+737 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+747 BLEECKER ST 
+730 BLEECKER ST 
+775 BLEECKER ST 
+734 BLEECKER ST 
+740 BLEECKER ST 
+871 BLEECKER ST 
+903 BLEECKER ST 
+907 BLEECKER ST 
+919 BLEECKER ST 
+910 BLEECKER ST 
+1128 BLEECKER ST 
+BLEECKER ST 
+753 BLEECKER ST 
+626 BLEECKER ST 
+BLEECKER ST 
+201 BLEECKER ST 
+432 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+643 BLEECKER ST 
+647 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+325 BLEECKER ST 
+BLEECKER ST 
+249 BLEECKER ST 
+BLEECKER ST 
+216 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+224 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+318.033-2-34 
+318.033-2-4 
+318.033-3-23 
+318.033- 3-22 
+318.034- 1-39 
+318.034-1-38 
+318.034-1-30 
+318.034-1-25 
+318.034-1-22 
+318.034-1-24 
+318.034-1-28 
+318.034-1-27 
+318034-1-26 
+318.041-2-1 
+318041-2-4 
+318.041-2-5 
+318.041- 2-6 
+318.042- 1-19.-1 
+318,042-1-23 
+318.042-2-7 
+318.042-2-8 
+318.042-2-24--1 
+318.042-2-25 
+318.042-2-26 
+318.042- 1-10 
+319.080-1-53 
+319.062-5-27 
+319.062-5-26 
+319.062-5-25 
+319.071-2-72 
+318.008-1-11.1 
+318.008-1-35 
+318.008-1-37.2 
+319.005-1-31 
+319.005-1-37 
+318.047-1-31 
+318.047-3-1 
+318.047-4-31 
+318.054-3-4 
+318.054- 3-14 
+318.043- 2-56 
+318.043-2-55 
+318.043-2-27 
+318.043-1-54 
+318043-2-29 
+318.043-2-28 
+318.043-1-25 
+318043-1-51 
+318.043-1-50 
+318.043-1-27 
+318.043-1-28 
+318.043-1-26 
+318.043-1-54 
+318049-1-43 
+318.055- 2-11 
+318.049-1-65 
+318.049-1-64 
+318.049-1-66 
+318.049-1-67 
+745 LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+601 LA FAYETTE ST 
+LA FAYETTE ST 
+446 LA FAYETTE ST 
+432 LA FAYETTE ST 
+418 LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+430 lA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+437 LA FAYETTE ST 
+LA FAYETTE ST 
+431 LA FAYETTE ST 
+313 LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+LA FAYETTE ST 
+318 LAFAYETTE ST 
+LANSING ST 
+783 LANSING ST 
+785 LANSING ST 
+787 LANSING ST 
+1310 LANSING ST 
+LEE ST 
+LEE ST 
+9 LEE ST 
+LELAND AVE 
+LELAND AVE 
+1121 LENOX AVE 
+1201 LENOX AVE 
+1310 LENOX AVE 
+1402 LENOX AVE 
+1426 LENOX AVE 
+LIBERTY ST 
+UBERTY ST 
+LIBERTY ST 
+LIBERTY ST 
+16 UBERTY ST 
+14 LIBERTY ST 
+LIBERTY ST 
+LIBERTY ST 
+200 LIBERTY ST 
+LIBERTY ST 
+150 UBERTY ST 
+UBERTY ST 
+LIBERTY ST 
+1105 UNCOLNAVE 
+1430 UNCOLN AVE 
+1004 LINCOLN AVE 
+1000 UNCOLNAVE 
+1008 UNCOLN AVE 
+LINCOLN AVE 
+
+.318.052-1-6 
+3.18.052:1-5 
+318.052-1-7 
+318.052-1-8 
+318.052-1-16 
+318052-1-32 
+318.052- 1-29 
+319.009-1-62 
+319.009-1-63 
+319.009-1-64 
+319.009-1-65 
+319.009-1-66 
+319.009-1-67 
+319.009-1-68 
+319.009-1-69 
+319.009-1-70 
+319.009-1-71 
+319.053- 1-11 
+319.053-1-12 
+319.053- 2-67 
+319.054- 1-38 
+319.053- 2-38 
+319.054- 1-39 
+319.054-1-32 
+319.053- 2-45 
+319.054- 1-31 
+319.054-3-1 
+319.054-1-30 
+319.054-1-29 
+319.054-1-28 
+319.054-1-27 
+319.054-1-26 
+319.054-1-24 
+319.063-1-7.-1 
+319.063-1-9 
+319.062- 2-11 
+319.063- 1-8 
+319.063-1-10 
+319.063-1-11.-1 
+319.063-1-23 
+319.063-4-1 
+319.063-1-24 
+319,054-1-22 
+319.054-1-21 
+319.054-3-14 
+319.054-1-20 
+319.054-3-15 
+319.054-3-16 
+319.054-1-19 
+319.054-3-17 
+319.054-3-18 
+319.054-3-19 
+319.054-2-37 
+319-054-3-20 
+319.054-2-36 
+319.054-3-21 
+319.054-3-22 
+319.054-3-23 
+319.054-3-24 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+349 BLEECKER ST 
+501 BLEECKER ST 
+BLEECKER ST 
+430 BLEECKER ST 
+655 BLEECKER ST 
+657 BLEECKER ST 
+659 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+675 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+706 BLEECKER ST 
+728 BLEECKER ST 
+805 BLEECKER ST 
+BLEECKER ST 
+BLEECKER ST 
+843 BLEECKER ST 
+776 BLEECKER ST 
+847 BLEECKER ST 
+804 BLEECKER ST 
+BLEECKER ST 
+855 BLEECKER ST 
+857 BLEECKER ST 
+859 BLEECKER ST 
+867 BLEECKER ST 
+873 BLEECKER ST 
+1001 BLEECKER ST 
+1011 BLEECKER ST 
+942 BLEECKER ST 
+1007 BLEECKER ST 
+1015 BLEECKER ST 
+1017 BLEECKER ST 
+1101 BLEECKER ST 
+1004 BLEECKER ST 
+1105 BLEECKER ST 
+BLEECKER ST 
+885 BLEECKER ST 
+850 BLEECKER ST 
+BLEECKER ST 
+852 BLEECKER ST 
+864 BLEECKER ST 
+BLEECKER ST 
+866 BLEECKER ST 
+868 BLEECKER ST 
+BLEECKER ST 
+913 BLEECKER ST 
+BLEECKER ST 
+915 BLEECKER ST 
+884 BLEECKER ST 
+BLEECKER ST 
+886 BLEECKER ST 
+888 BLEECKER ST 
+318049-1-68 
+318.049-1-69 
+318.049-1-70 
+318.049-1-71 
+318.049-1-72 
+318.049-1-73 
+318-049-1-74 
+318.049-1-75 
+318.049-1-76 
+318.049-1-77 
+318.049-1-78 
+318.049-1-79 
+318.049-1-80 
+318049-1-81 
+318.049-1-82 
+318.049-1-83 
+318.063-1-75 
+318.048-3-6 
+318.048-3-5 
+318.048- 3-4 
+318.049- 1-10 
+318,056-3-4 
+318.056-3-5 
+318.055-1-21 
+318.055-1-22 
+318.055-1-23 
+318.063-1-68 
+318.063-1-76 
+318.063-1-69 
+318.063-1-70 
+318.055-2-16 
+318.055-2-11.2 
+318.062-2-24 
+318.062-2-25 
+318.062-2-26 
+318.062-2-15 
+318.062-2-27 
+318.062-2-28 
+318.062-2-14 
+318-062-2-11.1 
+318.062-2-13 
+318-062-2-12.-1 
+318-062-2-12.-2 
+318.062-2-10.1-1 
+318.062-2-9 
+318062-2-8 
+318.062-2-7 
+318.062-2-6.-1 
+318.062-2-5 
+318.062-2-4 
+318.062-2-3 
+318.062-2-2 
+318.061-1-2 
+318.058-1-21 
+316.066-1-46 
+329.010-1-1.1 
+329.010-1-1.3 
+329.010-1-1.2 
+329.010-1-1 
+1012 UNCOLNAVE 
+1016 UNCOLNAVE 
+1022 LINCOLN AVE 
+1024 UNCOLNAVE 
+1026 UNCOLNAVE 
+1028 UNCOLNAVE 
+1100 UNCOLNAVE 
+1104 UNCOLNAVE 
+1108 UNCOLNAVE 
+1112 UNCOLNAVE 
+1116 UNCOLNAVE 
+1120 UNCOLNAVE 
+1124 UNCOLNAVE 
+1132 UNCOLNAVE 
+1136 LINCOLN AVE 
+1140 UNCOLNAVE 
+1500 UNCOLNAVE 
+1144 UNCOLNAVE 
+1146 UNCOLNAVE 
+1150 UNCOLNAVE 
+LINCOLN AVE 
+1310 LINCOLN AVE 
+1314 UNCOLNAVE 
+1316 LINCOLN AVE 
+UNCOLN AVE 
+1320 UNCOLNAVE 
+LINCOLN AVE 
+1520 LINCOLN AVE 
+1526 UNCOLNAVE 
+1528 UNCOLNAVE 
+1410 UNCOLNAVE 
+1420 UNCOLNAVE 
+1552 UNCOLNAVE 
+1554 UNCOLNAVE 
+1556 UNCOLNAVE 
+1602 LINCOLN AVE 
+1558 LINCOLN AVE 
+1560 UNCOLNAVE 
+1612 UNCOLNAVE 
+UNCOLN AVE 
+1616 UNCOLN AVE 
+LINCOLN AVE 
+LINCOLN AVE 
+1634 UNCOLNAVE 
+1644 UNCOLNAVE 
+1646 LINCOLN AVE 
+1648 UNCOLNAVE 
+1652 UNCOLN AVE 
+1656 UNCOLNAVE 
+1658 UNCOLNAVE 
+LINCOLN AVE 
+1662 UNCOLNAVE 
+1676 LINCOLN AVE 
+1106 UNWOOD PL 
+1127 UNWOOD PL 
+130 LOMOND CT 
+110 LOMOND CT 
+120 LOMOND CT 
+100 LOMOND CT 
+
+319.054-2-29 929 BLEECKER ST 329.006-2-13 LOMOND PL 
+319.055-1-76 977 BLEECKER ST 329.006-2-15 425 LOMOND PL 
+319.055-1-83 BLEECKER ST 329.006-2-16 LOMOND PL 
+319.055-1-82 957 BLEECKER ST 318.008-1-59 MAIN ST 
+319.055-1-81 959 BLEECKER ST 318.044-1-20 MAIN ST 
+319.055-1-80 963 BLEECKER ST 318.044-1-19 400 MAIN ST 
+319.055-1-79 965 BLEECKER ST 318.044-1-18 MAIN ST 
+319063-1-25 1115 BLEECKER ST 319.009-1-2.-1 501 MAIN ST 
+319.063-4-4 1014 BLEECKER ST 318.044-1-17 412 MAIN ST 
+319.063-4-7 1030 BLEECKER ST 318.044-1-15.1 MAIN ST 
+319.063-1-26 1129 BLEECKER ST 318.044-1-14 428 MAIN ST 
+319.063-1-45 1205 BLEECKER ST 319.009-1-3 531 MAIN ST 
+319.063-1-46 1207 BLEECKER ST 318.044-1-2 MAIN ST 
+319.063-1-47 1213 BLEECKER ST 318.044-1-22 MAIN ST 
+319.063-2-19 1303 BLEECKER ST 318.044-1-4 MAIN ST 
+319.063-2-18 1307 BLEECKER ST 318044-1-8 MAIN ST 
+319.063-2-17 1309 BLEECKER ST 318.044-1-9 MAIN ST 
+319.063-3-4 1214 BLEECKER ST 318.044-1-12 MAIN ST 
+319.064-3-33 1401 BLEECKER ST 319.009-1-4 533 MAIN ST 
+319.064-3-32 1407 BLEECKER ST 319.009-1-5 MAIN ST 
+319.064-3-31 1419 BLEECKER ST 319.009-1-9 MAIN ST 
+319.064-3-30 1415 BLEECKER ST 319.009-1-8 512 MAIN ST 
+319.063-3-6 1304 BLEECKER ST 319.009-1-7.1 514 MAIN ST 
+319.063-3-7 1306 BLEECKER ST 318.049-2-30.-1 406 MANDEVILLE ST 
+319.064-2-36 1601 BLEECKER ST 318.057-2-5 MANDEVILLE ST 
+319.064-2-35 1615 BLEECKER ST 318.049-1-21 504 MANDEVILLE ST 
+319.071-1-5 1420 BLEECKER ST 318.049-1-45.-1 515 MANDEVILLE ST 
+319.072-1-1 1500 BLEECKER ST 318.057-2-6 MANDEVILLE ST 
+319.064-2-19 1711 BLEECKER ST 318.057-2-7 415 MANDEVILLE ST 
+319.064-2-16 BLEECKER ST 318.057-2-9 405 MANDEVILLE ST 
+319.064-2-17 1717 BLEECKER ST 319.053-4-29 718 MARY ST 
+319.015-1-16 BLEECKER ST 318.060-4-25 605 MARY ST 
+319.072-1-8 1618 BLEECKER ST 318.060-4-24 607 MARY ST 
+319.072-2-10 BLEECKER ST 318.060-4-23 609 MARY ST 
+319.072-2-9 BLEECKER ST 318.060-4-22 MARY ST 
+319.072-3-1 1712 BLEECKER ST 318.060-4-21 615 MARY ST 
+319.072-3-2 1714 BLEECKER ST 318.060-4-20 621 MARY ST 
+319.072-3-3 1724 BLEECKER ST 318.060-4-26 604 MARY ST 
+319-072-3-4 BLEECKER ST 319.062-5-2 758 MARY ST 
+319.019-1-21.1 2003 BLEECKER ST 319.053-5-15 638 MARY ST 
+319.019-1-23 2001 BLEECKER ST 319.072-4-9 MARY ST 
+319.019-1-15 2000 BLEECKER ST 319.071-3-1 1020 MARY ST 
+319.019-1-16 BLEECKER ST 306.017-1-17 102 MATHEWS AVE 
+319.019-1-20 2029 BLEECKER ST 318,084-1-49 1173 MC QUADE AVE 
+319.019-1-6.2 BLEECKER ST 318.084-1-65 1150 MC QUADE AVE 
+319.019-1-6.1 BLEECKER ST 318.084-1-66 1160 MC QUADE AVE 
+319.053-2-38 BLEECKER ST 318.084-1-67 1166 MC QUADE AVE 
+319.015-1-14 BLEECKER ST (REAR) 318.084-1-68 1168 MC QUADE AVE 
+330-034-3-69 1583 BRINCKERHOFF AVE 318-084-1-69 MC QUADE AVE 
+318.075-4-5 1200 BRINCKERHOFF AVE 319.063-1-64 MILGATE ST 
+330.034-3-72 1582 BRINCKERHOFF AVE 319-055-1-39 312 MILGATE ST 
+330.034-3-73 1584 BRINCKERHOFF AVE 319.063-1-27 422 MILGATE ST 
+330.034-2-2 1600 BRINCKERHOFF AVE 318.067-1-4 1021 MILLER ST 
+319.014-1-14 1501 BROAD ST 318.067-1-3 1023 MILLER ST 
+319.063-1-62 1202 BROAD ST 318.066-3-7 1100 MILLER ST 
+319.063-1-61 1208 BROAD ST 330-025-3-10 1601 MILLER ST 
+319.016-1-2 BROAD ST 318.007-1-3 MOHAWK FLATS 
+319.014-1-15 1201 BROAD ST 318.008-1-54 MOHAWK FLATS 
+318.044-1-45.-1 306 BROAD ST 318.008-1-3 MOHAWK FLATS 
+
+318.044-1-45.2 308 BROAD ST 318-008-1-4 MOHAWK FLATS 
+318.044-1-13 BROAD ST 319.009-2-44 MOHAWK ST 
+318.044-1-27 405 BROAD ST 319.053-1-34 518 MOHAWK ST 
+318.044-1-29 409 BROAD ST 319.053-5-13 612 MOHAWK ST 
+318.044-1-37 416 BROAD ST 319.053-4-55 MOHAWK ST 
+318.044-1-36 420 BROAD ST 318.084-2-1 1201 MOHAWK ST 
+318.044-1-35 424 BROAD ST 330.008-1-24 1552 MOHAWK ST 
+318044-1-34 426 BROAD ST 330.008-1-25 1554 MOHAWK ST 
+319.009-1-15 500 BROAD ST 319.009-2-45 MOHAWK ST 
+319.009-1-14.-1 502 BROAD ST 319.009-2-46 MOHAWK ST 
+319.009-1-14.3 508 BROAD ST 319.009-2-1 MOHAWK ST 
+319.009-1-13 510 BROAD ST 319.009-1-72 410 MOHAWK ST 
+319.009-1-12 514 BROAD ST 319.053-1-10 507 MOHAWK ST 
+319.009-1-6 617 BROAD ST 319.053-1-9 509 MOHAWK ST 
+319.009-2-29 740 BROAD ST 319.053-1-31 511 MOHAWK ST 
+319.014-1-1 821 BROAD ST 319.053-1-35 522 MOHAWK ST 
+319.014-1-6 BROAD ST 319.053-5-7 600 MOHAWK ST 
+319.009-2-11 800 BROAD ST 319.061-2-3.-2 MOHAWK ST 
+319.009-2-8 817 BROAD ST 319.061-2-4 804 MOHAWK ST 
+319.009-2-9 BROAD ST 319.061-2-5 806 MOHAWK ST 
+319.009-2-7 BROAD ST 319-061-2-71 808 MOHAWK ST 
+319.014-1-9 BROAD ST 319.053-5-18 708 MOHAWK ST 
+319.014-1-5 BROAD ST 319.053-4-40 709 MOHAWK ST 
+319.009-2-6 BROAD ST 319.053-4-39 MOHAWK ST 
+318.044-1-44 310 BROAD ST 319.061-2-73 MOHAWK ST 
+318.044-1-32 415 BROAD ST 319.061-2-68 813 MOHAWK ST 
+319.009-1-10 503 BROAD ST 319.061-3-70 908 MOHAWK ST 
+318044-1-33 419 BROAD ST 319-061-3-71 MOHAWK ST 
+318.044-1-41 326 BROAD ST 319.061-3-67 913 MOHAWK ST 
+319.009-1-11 515 BROAD ST 319.061-4-45 1021 MOHAWK ST 
+318.044-1-38 410 BROAD ST 318-076-1-5 1022 MOHAWK ST 
+319.009-2-16.-1 701 BROAD ST 318.076-2-58 1035 MOHAWK ST 
+319.009-2-15 729 BROAD ST 318.076-1-10 1032 MOHAWK ST 
+319.009-2-14 741 BROAD ST 318-076-1-11 1034 MOHAWK ST 
+319.009-2-13 801 BROAD ST 318.076-2-53 1101 MOHAWK ST 
+319.009-2-17.-1 BROAD ST 318.076-2-49 1125 MOHAWK ST 
+319.009-2-12 811 BROAD ST 318.076-2-46.1 1135 MOHAWK ST 
+319.009-2-5 BROAD ST 318.084-1-8 1139 MOHAWK ST 
+319.009-2-28.-1 724 BROAD ST 318.084-1-10.-1 1153 MOHAWK ST 
+319.014-1-3 BROAD ST 318.084-1-7 1141 MOHAWK ST 
+319.014-1-7 BROAD ST 318.084-1-78 1155 MOHAWK ST 
+319.014-1-2 845 BROAD ST 318.084-1-79 1160 MOHAWK ST 
+319.054-1-2 BROAD ST 318.068-1-12 906 MORRIS ST 
+319.014-1-12 BROAD ST 318068-1-13 910 MORRIS ST 
+319.055-1-1 900 BROAD ST 318.068-1-14 912 MORRIS ST 
+319.055-1-2 902 BROAD ST 318.076-1-37 611 MORTIMER ST 
+319.014-1-8 BROAD ST 307.017-1-13.1 302 N GENESEE ST 
+319.055-1-26 BROAD ST 307.017-1-12 238 N GENESEE ST 
+319-014-1-21 BROAD ST 307.017-1-11 N GENESEE ST 
+319.055-1-29 1000 BROAD ST 307.017-1-10.1 226 N GENESEE ST 
+319.014-1-13 1301 BROAD ST 307.017-1-13.2 300 N GENESEE ST 
+319.014-1-14 1501 BROAD ST 319.005-1-19 N GENESEE ST 
+319.055-1-30 BROAD ST 307-013-2-47 385 N GENESEE ST 
+319.055-1-34 1100 BROAD ST 307.013-1-50 388 N GENESEE ST 
+319.015-1-1.-1 BROAD ST 307.017-1-1 237 N GENESEE ST 
+319.064-1-1 1300 BROAD ST 307.017-1-2 221 N GENESEE ST 
+319.064-1-55.-1 1700 BROAD ST 307.017-1-7 219 N GENESEE ST 
+319.015-1-2 BROAD ST 307.017-1-8 217 N GENESEE ST 
+319.015-1-3 1820 BROAD ST 306-020-1-11 N GENESEE ST 
+
+.319.020-1-25-1 BROAD ST 306.020-1-10 N GENESEE ST 
+319.020;1-3 2160 BROAD ST 306.020-1-4.-2 175 N GENESEE ST 
+319.020-1.-5 BROAD ST 306.020-1-8 N GENESEE ST 
+319.020-1-6 BROAD ST 306.020-1-4.-1 185 N GENESEE ST 
+319.009-2-2 BROAD ST 306.020-1-7 N GENESEE ST 
+318.044-1-40./1 400 BROAD ST 319.005-1-4 188 N GENESEE ST 
+319.009-2-4 BROAD ST (REAR) 319.005-1-5 186 N GENESEE ST 
+319.014-1-16 BROAD ST (REAR) 306-020-1-4.3 N GENESEE ST 
+319.014-1-4 BROAD ST (REAR) 306.020-1-5 171 N GENESEE ST 
+318042-2-3 405 BROADWAY 319.005-1-6 184 N GENESEE ST 
+318042-2-4 BROADWAY 318.008-1-25 N GENESEE ST 
+318.042-1-35 608 BROADWAY 319.005-1-7.-1 180 N GENESEE ST 
+318.043-1-60 109 BROADWAY 318-008-1-28.2 N GENESEE ST 
+318.043-1-59 113 BROADWAY 319.005-1-8 172 N GENESEE ST 
+318043-1-58 BROADWAY 318008-1-28.1 151 N GENESEE ST 
+318043-1-57 119 BROADWAY 318.008-1-29 N GENESEE ST 
+318043-2-31 BURCHARD ST 319-005-1-9 166 N GENESEE ST 
+318.043-2-42 BURCHARD ST 319.005-1-11 150 N GENESEE ST 
+318.043-2-41 BURCHARD ST 318.008-1-24 N GENESEE ST 
+318043-2-40 BURCHARD ST 318.008-1-21 N GENESEE ST 
+318051-1-37 BURNETT ST 319.005-1-12 148 N GENESEE ST 
+318051-1-34 BURNETT ST 318.008-1-22 129 N GENESEE ST 
+317.019-1-4 ./2 BURRSTONE RD 318.008-1-19 113 N GENESEE ST 
+317-019-1-5,1 BURRSTONE RD 318.008-1-20 117 N GENESEE ST 
+318.078-1-28 7 BURRSTONE RD 319.005-1-14 138 N GENESEE ST 
+317.019-1-16 133 BUSINESS PARK DR 318.008-1-18 N GENESEE ST 
+317.019-1-10 130 BUSINESS PARK DR 319.005-1-15 136 N GENESEE ST 
+317.019-1-20 6 BUSINESS PARK DR 319.005-1-16 112 N GENESEE ST 
+317.019-1-17 131 BUSINESS PARK DR 318.008-1-16 N GENESEE ST 
+317.019-1-18 129 BUSINESS PARK DR 318.008-1-15 71 N GENESEE ST 
+317.019-1-11 126 BUSINESS PARK DR 318.008-1-14 N GENESEE ST 
+317.019-1-2 125 BUSINESS PARK DR 318.008-1-13 63 N GENESEE ST 
+317.019-1-12 122 BUSINESS PARK DR 318.008-1-11.2 51 N GENESEE ST 
+317.019-1-13 118 BUSINESS PARK DR 318.008-1-31.2 110 N GENESEE ST 
+317.019-1-15.2 117 BUSINESS PARK DR 318.008-1-33 N GENESEE ST 
+317.019-1-14 116 BUSINESS PARK DR 318.008-1-34 56 N GENESEE ST 
+317.019-1-7 114 BUSINESS PARK DR 318.008-1-17 N GENESEE ST 
+317.019-1-9 110 BUSINESS PARK DR 306.020-1-9 N GENESEE ST 
+317.019-1-15 111 BUSINESS PARK DR 318.008-1-27 N GENESEE ST 
+330.022-1-41 1800 BUTTERFIELDAVE 318.008-1-23 N GENESEE ST 
+330.022-1-42 1806 BUTTERFIELDAVE 330.026-2-36 1579 NEILSON ST 
+318.046-1-281 CAPITAL AVE 319.064-2-33 414 NIAGARA ST 
+318034-1-29 CARTON AVE 319.064-1-56 NIAGARA ST 
+319.009-2-43 706 CATHERINE ST 319.064-1-57 NIAGARA ST 
+319.009-2-32 746 CATHERINE ST 319.064-1-58 NIAGARA ST 
+318044-1-51 411 CATHERINE ST 319.064-1-59 NIAGARA ST 
+318.044-1-59 300 CATHERINE ST 319.064-2-29 402 NIAGARA ST 
+318.044-1-58 326 CATHERINE ST 319.064-2-30 408 NIAGARA ST 
+318.044-1-53 425 CATHERINE ST 319.064-2-33 414 NIAGARA ST 
+318044-1-56 410 CATHERINE ST 319.055-1-59 305 NICHOLS ST 
+319.009-2-38 726 CATHERINE ST 319.070-4-13 1017 NICHOLS ST 
+319.009-2-37 CATHERINE ST 319.055-1-28 213 NICHOLS ST 
+318.044-1-43.-1 333 CATHERINE ST 319.062-2-18 506 NICHOLS ST 
+318.044-1-42 335 CATHERINE ST 319.055-1-61 NICHOLS ST 
+318.043-3-2 CATHERINE ST 319.055-1-60 301 NICHOLS ST 
+318044-1-49 CATHERINE ST 319-055-1-56 NICHOLS ST 
+318.044-1-55 430 CATHERINE ST 307.014-1-28 NORTHERN RD 
+319.054-1-1 895 CATHERINE ST 307.014-1-36 NORTHERN RD 
+319.063-1-58 1212 CATHERINE ST 317.019-1-4 ./I 1 NOTRE DAME L 
+
+319,064-1-50 
+3'19.015*1-33 
+319.015-2-30 
+319.015-1-11 
+319.015-1-10 
+319.019-1-24 
+318051-1-44.-1 
+318.051-1-43 
+318.051-1-53 
+318.050-3-11 
+318050-3-10 
+318050-3-9 
+318.050-2-26 
+318.050-2-27 
+318.050-2-28 
+318.050-2-29 
+318050-3-13 
+318.050-3-12 
+329.006-2-5 
+329.006-1-11 
+329.006-2-4.1 
+329.006-1-8 
+329.006-1-5.-1 
+329.006-2-4.2 
+329.006-1-7 
+329.006-1-4 
+329.006-1-6 
+329.006-1-5.-2 
+329.006-2-3 
+329.006-2-2 
+329.006-2-1.2 
+329.006-1-2 
+319.009-2-3 
+318.033-2-40 
+318.033-2-45 
+318.042-1-33.3 
+318.033-3-9 
+318.041-2-33 
+318.041-2-32 
+318.041-2-36 
+318.041-2-31 
+318.041-2-35 
+318.041-2-30 
+318.041-2-29 
+318041-2-28 
+318.041-2-25 
+318.041-2-26 
+318.041-2-37 
+318.041- 2-22 
+318041-2-38 
+318.042- 2-23 
+318.042-2-28 
+318.042-2-21 
+318.042-2-20 
+318.042-1-33.2 
+318.042-1-34 
+318.031- 2-1 
+318.032- 2-1 
+318.032-2-4 
+1705 CATHERINE ST 
+CATHERINE ST 
+CATHERINE ST 
+1934 CATHERINE ST 
+CATHERINE ST 
+CATHERINE ST 
+CHARLOTTE ST 
+CHARLOTTE ST 
+517 CHARLOTTE ST 
+CHARLOTTE ST 
+CHARLOTTE ST 
+622 CHARLOTTE ST 
+CHARLOTTE ST 
+CHARLOTTE ST 
+CHARLOTTE ST 
+CHARLOTTE ST 
+610 CHARLOTTE ST 
+612 CHARLOTTE ST 
+CHENANGO ST 
+2426 CHENANGO ST 
+2427 CHENANGO ST 
+2428 CHENANGO ST 
+2438 CHENANGO ST 
+2429 CHENANGO ST 
+2432 CHENANGO ST 
+2448 CHENANGO ST 
+2434 CHENANGO ST 
+2440 CHENANGO ST 
+2431 CHENANGO ST 
+2433 CHENANGO ST 
+CHENANGO ST 
+CHENANGO ST (REAR) 
+1 CLAY ST 
+COLUMBIA ST 
+COLUMBIA ST 
+335 COLUMBIA ST 
+506 COLUMBIA ST 
+458 COLUMBIA ST 
+456 COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+450 COLUMBIA ST 
+COLUMBIA ST 
+444 COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+411 COLUMBIA ST 
+234 COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+COLUMBIA ST 
+301 COLUMBIA ST 
+1039 COLUMBIA ST 
+1012 COLUMBIA ST 
+1000 COLUMBIA ST 
+317.019-1-5.3 
+317.019-1-5.2 
+317.019-1-4 ./I 
+318.055-1-50 
+318.055-1-49 
+318.055-1-48 
+318.055-1-47 
+318.055-1-20 
+318.055-1-39 
+318.055-2-17 
+318.055-2-18 
+318.054-2-24 
+318.065-2-47 
+318.065-2-46 
+318.065-2-45 
+318,065-2-44 
+318.065-2-43 
+318.065-3-11 
+318.065-2-42 
+318.080-1-25 
+318.080-1-24 
+330.023-2-1 
+330.023-2-44 
+330.023-2-43 
+330.023-2-42 
+330.023-2-41 
+330-023-2-40 
+330.023-2-39 
+330.023-2-38 
+330.023-2-37 
+330.023-1-3 
+330.023-1-4 
+319.064-1-54.-1 
+306.018-1-18 
+306.018-1-17 
+306.018-1-16 
+306.018-1-15 
+306.018-1-14 
+306.018-1-13 
+306.018-1-12 
+306.018-1-11 
+306-018-1-10 
+318.023-1-36 
+318.023-1-35 
+318.023- 1-16 
+318.024- 2-34 
+318024-2-16.2 
+318023-1-34 
+318023- 1-54 
+318024- 1-40 
+318.042-2-10 
+306.017-1-1 
+306.017-1-3 
+306.017-1-2 
+306.017-1-6 
+306.017-1-4 
+306.017-1-7 
+306.017-1-8 
+306.017-1-9 
+NOTRE DAME LN 
+41 NOTRE DAME LN 
+1 NOTRE DAME LN 
+1020 NOYES ST 
+NOYES ST 
+1014 NOYES ST 
+1010 NOYES ST 
+824 NOYES ST 
+904 NOYES ST 
+NOYES ST 
+NOYES ST 
+1201 OAK ST 
+1301 ONEIDA ST 
+1307 ONEIDA ST 
+1315 ONEIDA ST 
+1319 ONEIDA ST 
+1323 ONEIDA ST 
+ONEIDA ST 
+1339 ONEIDA ST 
+1627 ONEIDA ST 
+1629 ONEIDA ST 
+1633 ONEIDA ST 
+1637 ONEIDA ST 
+1639 ONEIDA ST 
+1643 ONEIDA ST 
+1645 ONEIDA ST 
+1647 ONEIDA ST 
+1651 ONEIDA ST 
+1655 ONEIDA ST 
+1657 ONEIDA ST 
+1664 ONEIDA ST 
+1668 ONEIDA ST 
+ONTARIO ST 
+1724 ORISKANY ST 
+1722 ORISKANY ST 
+1720 ORISKANY ST 
+1718 ORISKANY ST 
+1716 ORISKANY ST 
+1714 ORISKANY ST 
+1712 ORISKANY ST 
+1710 ORISKANY ST 
+1708 ORISKANY ST 
+1214 ORISKANY ST 
+1208 ORISKANY ST 
+1100 ORISKANY ST 
+1042 ORISKANY ST 
+1000 ORISKANY ST 
+1202 ORISKANY ST 
+ORISKANY ST 
+930 ORISKANY ST 
+ORISKANY ST 
+2222 ORISKANY ST 
+2150 ORISKANY ST 
+2220 ORISKANY ST 
+2116 ORISKANY ST 
+2122 ORISKANY ST 
+ORISKANY ST 
+ORISKANY ST 
+2006 ORISKANY ST 
+
+318.031-2-6 1021 COLUMBIA ST 306.017-1-10 ORISKANY ST 
+318.033-2-41 720 COLUMBIA ST 306-017-1-11 1930 ORISKANY ST 
+318.033-2-38 COLUMBIA ST 306.017-1-12 1906 ORISKANY ST 
+318.033-3-2 618 COLUMBIA ST 306.017-1-13 1910 ORISKANY ST 
+318.033-3-1 620 COLUMBIA ST 306.017-1-14 1904 ORISKANY ST 
+318033-3-5 610 COLUMBIA ST 306.017-1-15 1728 ORISKANY ST 
+318.033-3-4 612 COLUMBIA ST 306.018-1-8 1706 ORISKANY ST 
+318033-3-3 COLUMBIA ST 306.018-1-7 ORISKANY ST 
+318.033-3-6 604 COLUMBIA ST 318.032-1-38 ORISKANY ST 
+318033-3-7 COLUMBIA ST 318.034-1-20 300 ORISKANY ST 
+318.042-1-31 COLUMBIA ST 318.034-1-23.-1 527 ORISKANY ST 
+318.042-1-32 COLUMBIA ST 318-034-1-21 ORISKANY ST 
+318.041-2-39 409 COLUMBIA ST 318.024-1-41 ORISKANY ST W 
+318.042-1-29 COLUMBIA ST 318-024-1-42 924 ORISKANY ST W 
+318042-1-30 336 COLUMBIA ST 318.042-2-1 227 ORISKANY ST W 
+318041-2-40 COLUMBIA ST 318042-2-2 221 ORISKANY ST W 
+318042-1-26 COLUMBIA ST 318-023-2-3 1311 ORISKANY STW 
+318042-1-28 COLUMBIA ST 318023-2-5.-3 ORISKANY ST W 
+318.042-1-27 COLUMBIA ST 318.023-2-5.-2 ORISKANY ST W 
+318.042-1-25 COLUMBIA ST 318,023-2-6 ORISKANY STW 
+318.042-1-24 COLUMBIA ST 318.023-2-7 ORISKANY ST W 
+318.083-2-41 1223 CONKUNG AVE 318023-2-8 ORISKANY ST W 
+318.083-2-35 1305 CONKUNG AVE 318.023-2-9.1 nil ORISKANY STW 
+318.083-2-51 1308 CONKLING AVE 318.023-2-9.2 ORISKANY STW 
+318.083-2-52 1310 CONKLING AVE 318.034-1-36 529 ORISKANY STW 
+318.068-2-21 1001 CONKUNG AVE 318.024-2-21.-1 1021 ORISKANY STW 
+318.068-2-22 CONKLING AVE 319.015-1-25 405 OSCAR ST 
+318068-2-23 1007 CONKLING AVE 319.072-3-17 522 OSCAR ST 
+318.068-2-29 1029 CONKUNG AVE 319.072-3-18 OSCAR ST 
+318.049-2-33 1002 CORNEUAST 319.072-3-19 OSCAR ST 
+318.049-2-32 1004 CORNEUAST 318.063-3-14.2 OSWEGO ST 
+318.049-2-31 1008 CORNEUAST 318.055-2-1 1002 OSWEGO ST 
+318039-1-10 1107 COURT ST 318.063-1-74 909 OSWEGO ST 
+318040-3-1 727 COURT ST 318.055-2-3 900 OSWEGO ST 
+318040-1-24 904 COURT ST 318.063-1-73 OSWEGO ST 
+318040-1-5.2 828 COURT ST 319.014-1-10 PARK AVE 
+318.040-2-26 728 COURT ST 319.009-1-17.-1 204 PARK AVE 
+318040-4-1 COURT ST 319.014-1-11 PARK AVE 
+318.040-4-4 901 COURT ST 318.058-1-12 1100 PARK AVE 
+318.041-2-42 430 COURT ST 318.058-1-13 1102 PARK AVE 
+318.041-2-44 520 COURT ST 318.057-2-51 1112 PARK AVE 
+318040-4-19 809 COURT ST 318.065-2-56 1205 PARK AVE 
+318-041-2-44 520 COURT ST 318.065-2-55 1207 PARK AVE 
+318.049-2-1 COURT ST 318.065-2-54 1211 PARK AVE 
+318.049-2-2 400 COURT ST 318.065-2-52 PARK AVE 
+318031-1-1 1232 COURT ST 318.065-2-51 1219 PARK AVE 
+318.040-1-28 1000 COURT ST 318.065-2-50 1223 PARK AVE 
+318.031-2-25 1020 COURT ST 318.065-2-49 1225 PARK AVE 
+318040-1-27 914 COURT ST 318.065-2-48 1233 PARK AVE 
+318.040-4-7 COURT ST 330.022-1-43 PARKSIDE CT 
+318049-1-7 505 COURT ST 330.022-1-2 1 PARKSIDE CT 
+318.049-2-10 425 COURT ST 319-055-1-20 202 PELLETTIERI AVE 
+318.049-2-9 423 COURT ST 330.023-2-16 103 PLEASANT ST 
+318.049-2-8 419 COURT ST 330.023-1-1 PLEASANT ST 
+318049-2-7 417 COURT ST 330.023-1-5 PLEASANT ST 
+318.049-2-6 415 COURT ST 318.051-1-52--1 POST ST 
+318.049-2-5 409 COURT ST 318.034-1-3 POTTER AVE 
+318.049-2-4 COURT ST 318.007-1-7 514 POTTER AVE 
+318.049-2-3 401 COURT ST 317.019-1-19 16 RHOADES DR 
+
+307.014-1-67 436 COVENTRY AVE 317.019-1-8 12 RHOADES DR 
+307.014*1-70 433 COVENTRY AVE 317-019-1-22.1 6 RHOADES DR 
+307.014-1-69 430 COVENTRY AVE 317.019-1-22.2 RHOADES DR (RE 
+319.015-1-15 412 CULVER AVE 317.019-1-22.2 RHOADES DR (RE 
+319.080-1-9 CULVER AVE 306.008-4-3.1 400 RIVER RD (REAR) 
+319.019-1-10 CULVER AVE 306.012-1-80 RIVERSIDE DR 
+319.072-4-3 520 CULVER AVE 307.013-2-45 4 RIVERSIDE DR 
+319.072-4-4 CULVER AVE 307.013-2-44 2 RIVERSIDE DR 
+319.072-4-5 CULVER AVE 318-049-1-86 ROBERTS ST 
+319.072-4-6 CULVER AVE 329.008-2-7 901 ROOSEVELT DR 
+319.072-4-7 CULVER AVE 329-008-2-3 ROOSEVELT DR 
+319.072-4-8 CULVER AVE 329.008-2-2 244 ROOSEVELT DR 
+319,080-2-23 900 CULVER AVE 329.008-2-1 ROOSEVELT DR 
+331.031-1-34 1122 CULVER AVE 318.077-1-14 2 ROSE PL 
+331.031-2-19 CULVER AVE 330.021-1-33 1 ROSE PL 
+331.031-2-20 CULVER AVE 318.067-1-16 4 RUTGER PK 
+331.031-2-44 CULVER AVE 318.067-1-17 5 RUTGER PK 
+331.031-2-45 CULVER AVE 319.061-3-41.-2 RUTGER ST 
+331.031-2-46 CULVER AVE 319.062-5-42 769 RUTGER ST 
+331.031-2-47 CULVER AVE 319.069-3-9 RUTGER ST 
+331.031-2-48 CULVER AVE 319.069-3-15 778 RUTGER ST 
+331.031-2-49 CULVER AVE 319.070-5-1 910 RUTGER ST 
+331.010-1-12 CULVER AVE 319.070-5-2 914 RUTGER ST 
+331.010-1-13 1256 CULVER AVE 319.079-1-5 1323 RUTGER ST 
+330.023-2-2 DAVIS PL 319.079-2-1 1600 RUTGER ST 
+330,023-2-3 DAVIS PL 319.079-2-2 1602 RUTGER ST 
+318.050-3-4 23 DEVEREUX ST 318.059-5-1 310 RUTGER ST 
+318.050-3-5 DEVEREUX ST 318.068-1-18 601 RUTGER ST 
+318.050-3-6 27 DEVEREUX ST 318068-1-15 615 RUTGER ST 
+318.050-3-7 DEVEREUX ST 319.061-4-8 700 RUTGER ST 
+318.050-3-8 DEVEREUX ST 318.032-1-9 2 SARATOGA ST 
+318.008-1-41 DIVISION ST 318.032-1-54 4 SARATOGA ST 
+318021-2-10 925 DOWNER AVE 318.032-1-15 31 SCHUYLER ST 
+330.026-2-30 1570 DUDLEY AVE 318.032-1-39 33 SCHUYLER ST 
+330.034-1-2 1600 DUDLEY AVE 318.032-1-40 SCHUYLER ST 
+330,034-2-1 1601 DUDLEY AVE 318.055-1-36 SCHUYLER ST 
+319.015-2-26 2201 DWYER AVE 318.055-1-42 1310 SCHUYLER ST 
+319.015-1-8 DWYER AVE 318.024-2-17 SCHUYLER ST 
+319.015-2-28 2104 DWYER AVE 318.044-1-54 216 SECOND ST 
+319,015-2-25 2203 DWYER AVE 318.052-1-26.-1 SECOND ST 
+319.015-2-27 DWYER AVE 319.009-1-16 SECOND ST 
+319.020-1-18 DWYER AVE 318.043-1-18 SENECA ST 
+319.020-1-21.2 2260 DWYER AVE 318.043-1-22 132 SENECA ST 
+319.020-1-19 2145 DWYER AVE 318.042-2-16.2 SENECA ST 
+319.020-1-20.2 2270 DWYER AVE 318.042-2-18 520 SENECA ST 
+319.020-1-22 2245 DWYER AVE 318.043-1-15 106 SENECA ST 
+318084-2-29 610 EAGLE ST 318043-1-16 108 SENECA ST 
+318.084-2-25 642 EAGLE ST 318.043-1-18 SENECA ST 
+318.084-2-21 652 EAGLE ST 318.043-2-64 SENECA ST 
+331,009-4-14 1810 EAGLE ST 318.043-2-63 SENECA ST 
+318.065-1-10 EAGLE ST 318.043-2-62 115 SENECA ST 
+318.084-1-76.-1 709 EAGLE ST 318.043-1-20 SENECA ST 
+318.040-1-5.1 811 EDWARD ST 318.043-2-61 117 SENECA ST 
+319-053-1-38 ELIZABETH ST 318.043-1-22 132 SENECA ST 
+319.053-1-37.-1 639 ELIZABETH ST 318.043-2-60 121 SENECA ST 
+319.053-5-4 640 ELIZABETH ST 318.043-2-59 123 SENEGA ST 
+318.060-4-14 613 ELIZABETH ST 329.011-2-1 SEWARD AVE 
+318-060-4-15 ELIZABETH ST 329.007-3-3 200 SEWARD AVE 
+318051-1-61 ELIZABETH ST 329.007-3-4 210 SEWARD AVE 
+
+318.051-1-52--2 201 ELIZABETH ST 329.007-3-9 216 SEWARD AVE 
+918.051-1-52.-3 215 ELIZABETH ST 329.007-3-10 211 SEWARD AVE 
+318.051-1-50 ELIZABETH ST 330.026-2-34 1590 SEYMOUR AVE 
+318.051-1-49 ELIZABETH ST 330.026-2-33 1591 SEYMOUR AVE 
+318050-3-14 ELIZABETH ST 330.034-1-1 1601 SEYMOUR AVE 
+318.050-3-17 EUZABETH ST 318.077-1-12 SHEPHERD PL 
+318-051-1-33 ELIZABETH ST 318.032-1-17 SICKENBERGER PL 
+318.051-1-51 ELIZABETH ST 318.032-1-34 1 SICKENBERGER PL 
+318.050-3-16 22 ELIZABETH ST 318.032-1-35 SICKENBERGER PL 
+318.050-3-15 24 ELIZABETH ST 318.032-1-36 7 SICKENBERGER PL 
+318.051-1-55 232 ELIZABETH ST 318.032-1-37 9 SICKENBERGER PL 
+318.051-1-58 248 ELIZABETH ST 318.032-1-33 2 SICKENBERGER PL 
+318051-1-59 250 ELIZABETH ST 318.067-1-34.60 314 SOUTH ST 
+318.060-2-1 500 ELIZABETH ST 318.068-2-9 SOUTH ST 
+318.060-4-18 624 ELIZABETH ST 318.076-1-74 600 SOUTH ST 
+319.053-1-29 701 ELIZABETH ST 318078-1-77 606 SOUTH ST 
+319.062-2-24 931 ELIZABETH ST 318.076-1-78 608 SOUTH ST 
+318-073-1-10.1 1402 ELM ST 319.069-5-10 SOUTH ST 
+318.081-3-61 1579 ELM ST 319.078-1-3 1015 SOUTH ST 
+330.021-2-14 2 EMERSON AVE 318.058-2-73 17 SOUTH ST 
+306.017-1-51.1 2201 ERIE ST 318.058-3-15 SOUTH ST 
+318.022-2-2 1532 ERIE ST 318.058-3-18 SOUTH ST 
+318023-2-31 1418 ERIE ST 318,058-3-14 SOUTH ST 
+318.023-2-30 1414 ERIE ST 318058-3-17 239 SOUTH ST 
+318.023-2-29 1412 ERIE ST 318.058-3-16 SOUTH ST 
+318.023-2-26 1226 ERIE ST 318.067-1-1 277 SOUTH ST 
+318032-1-4 1031 ERIE ST 318067-1-10 279 SOUTH ST 
+318.022-2-1 1700 ERIE ST 318.067-1-2 SOUTH ST 
+318.022-2-4 1501 ERIE ST 318.067-1-11 301 SOUTH ST 
+306.017-1-59 2160 ERIE ST 318.058-2-49 115 SOUTH ST 
+306.017-1-58 ERIE ST 318.066-1-76 SOUTH ST 
+306.017-1-57 ERIE ST 318.066-1-75 108 SOUTH ST 
+306.017-1-16 ERIE ST 318066-1-74 112 SOUTH ST 
+306.017-1-56 Erie St 318.058-2-30 SOUTH ST 
+318.023-2-25 1218 ERIE ST 318.058-2-28 225 SOUTH ST 
+318.023-2-23 1206 ERIE ST 318.058-2-29 SOUTH ST 
+318.023-4-11 1401 ERIE ST 318.067-1-80 268 SOUTH ST 
+318.023-3-4 1215 ERIE ST 318.067-1-81 272 SOUTH ST 
+318024-2-18 ERIE ST 318.067-1-72 274 SOUTH ST 
+318023-2-12 1046 ERIE ST 318.067-1-30 319 SOUTH ST 
+318.032-1-8 1021 ERIE ST 318.067-1-28 327 SOUTH ST 
+318032-1-14 1001 ERIE ST 318.067-2-62 SOUTH ST 
+318022-2-4 1501 ERIE ST 318.067-2-87.2 329 SOUTH ST 
+318.023-2-24 1212 ERIE ST 318.067-2-59 SOUTH ST 
+318-023-2-22 1128 ERIE ST 318.067-2-63 328 SOUTH ST 
+318023-2-21 1124 ERIE ST 318.067-2-64 330 SOUTH ST 
+318.023-4-1 7 FAASS AVE 318.067-2-65 SOUTH ST 
+318023-4-40 9 FAASS AVE 318.068-2-31.-1 611 SOUTH ST 
+318.023-4-35 31 FAASS AVE 318.068-2-32 617 SOUTH ST 
+318.023-4-32 FAASS AVE 318.076-1-13 643 SOUTH ST 
+318.023-4-31 45 FAASS AVE 318076-1-12 645 SOUTH ST 
+318048-2-52 948 FAY ST 318.076-1-20 638 SOUTH ST 
+318.048-2-51 940 FAY ST 318.076-2-35 730 SOUTH ST 
+318.048-2-53 950 FAY ST 318.076-1-22 622 SOUTH ST 
+318041-2-46 FAY ST (REAR) 319.069-3-28 819 SOUTH ST 
+318.041-2-45 FAY ST (REAR) 319.069-4-28 901 SOUTH ST 
+318.044-1-5 FIRST ST 319.069-5-11 900 SOUTH ST 
+318.052-1-9 408 FIRST ST 319.070-5-32 933 SOUTH ST 
+319.072-4-10 FOUNDRY AVE 319.069-5-12 908 SOUTH ST 
+
+319.072-4-2 FOUNDRY AVE 319,069-5-13 910 SOUTH ST 
+319.072-4-1 FOUNDRY AVE 319.069-5-14 912 SOUTH ST 
+319.072-4-11 1811 FOUNDRY AVE 319.077-3-3 934 SOUTH ST 
+319.072-4-10 FOUNDRY AVE 319.078-1-10 1002 SOUTH ST 
+318.051-1-19 409 FRANKLIN ST 319.064-1-24 301 ST ANTHONY ST 
+319.005-1-1 2 FREDERICK ST 319.064-1-22 318 ST ANTHONY ST 
+319.005-1-2 4 FREDERICK ST 318.068-2-26 1010 ST VINCENT ST 
+319.005-1-3 6 FREDERICK ST 318.040-4-22 933 STARK ST 
+319.005-1-20 10 FREDERICK ST 318.048-1-52 1101 STARK ST 
+319.005-1-21 FREDERICK ST 318055-1-18 1201 STARK ST 
+329.007-3-1-2 494 FRENCH RD 318-055-1-17 1203 STARK ST 
+329.007-2-9 485 FRENCH RD 318055-1-16 1205 STARK ST 
+317.000-2-81 525 FRENCH RD 318055-1-15 1207 STARK ST 
+329.007-3-2 FRENCH RD 318055-1-14 1213 STARK ST 
+329.007-3-1.1 FRENCH RD 318.055-1-37 1310 STARK ST 
+329.007-3-1.2 494 FRENCH RD 318.057-1-7 1200 STATE ST 
+329.007-3-6-2 470 FRENCH RD 318.057-1-23 1212 STATE ST 
+329-007-2-9 485 FRENCH RD 318033-3-16 402 STATE ST 
+329.007-3-6.1 488 FRENCH RD 318.041-2-34 509 STATE ST 
+329.007-3-8 450 FRENCH RD 318.041-2-50 600 STATE ST 
+317.000-2-8-1 525 FRENCH RD 318.041-2-43 800 STATE ST 
+318.049-2-73 276 GENESEE ST 318.049-1-20 1014 STATE ST 
+318-065-2-57 319 GENESEE ST 318.034-1-37 401 STATE ST 
+318065-3-15 1317 GENESEE ST 318.041-2-2 503 STATE ST 
+318063-3-14.1 1500 GENESEE ST 318.041-2-3 STATE ST 
+318063-3-15 1504 GENESEE ST 318.041-2-49 STATE ST 
+330-022-2-4 1801 GENESEE ST 318.041-2-48 STATE ST 
+318.043-2-16 86 GENESEE ST 318.049-1-15 1000 STATE ST 
+318043-2-18 92 GENESEE ST 318.049-1-15 1000 STATE ST 
+318043-2-17 GENESEE ST 318.057-1-7 1200 STATE ST 
+318.043-2-19 94 GENESEE ST 318.057-1-23 1212 STATE ST 
+318.043-2-20 GENESEE ST 318.041-2-47 STATE ST (REAR) 
+318.043-2-21 GENESEE ST 318.058-2-19 20 STEUBEN PARK 
+318.043-2-22 104 GENESEE ST 318058-2-18 22 STEUBEN PARK 
+318.043-2-23 106 GENESEE ST 318.050-2-30 2 STEUBEN PARK 
+318064-3-12 1312 GENESEE ST 318.066-1-61 1130 STEUBEN ST 
+318064-2-9 1416 GENESEE ST 318.066-1-58 1136 STEUBEN ST 
+318.071-1-14 1508 GENESEE ST 318.066-1-57 1138 STEUBEN ST 
+318064-3-11 1400 GENESEE ST 318.066-1-61 1130 STEUBEN ST 
+318.064-3-7 1408 GENESEE ST 318.058-2-31 1027 STEUBEN ST 
+318.064-3-6 1412 GENESEE ST 330.025-1-88 1576 STEUBEN ST 
+318.064-3-15 1403 GENESEE ST 330.025-1-75.-1 1583 STEUBEN ST 
+318.064-2-10 1418 GENESEE ST 318.048-2-47 711 STEVENS ST 
+318.064-3-33 1409 GENESEE ST 318.048-2-48 709 STEVENS ST 
+318.064-3-32 1411 GENESEE ST 318,048-2-49 707 STEVENS ST 
+318043-2-24 GENESEE ST 318,048-2-50 705 STEVENS ST 
+318.043-2-25 114 GENESEE ST 318.048-2-33 698 STEVENS ST 
+318.043-2-26 GENESEE ST 318.048-2-34 700 STEVENS ST 
+318.051-1-16 GENESEE ST 318.040-2-45 SUNSET AVE 
+318.043-4-15 168 GENESEE ST 318-048-2-60 1001 SUNSET AVE 
+318.051-1-14.1 157 GENESEE ST 318.048-2-44 941 SUNSET AVE 
+318051-1-13 159 GENESEE ST 318.048-2-46 SUNSET AVE 
+318.043-4-16 GENESEE ST 318.048-2-58 949 SUNSET AVE 
+318043-4-17 GENESEE ST 318-048-2-59 951 SUNSET AVE 
+318.043-4-18 178 GENESEE ST 318.048-2-45 943 SUNSET AVE 
+318051-1-9 163 GENESEE ST 318.048-2-65 1005 SUNSET AVE 
+318042-2-19.3 200 GENESEE ST 330.021-1-4 2017 SUNSET AVE 
+318.051-1-8 165 GENESEE ST 330.021-1-5 2019 SUNSET AVE 
+318.064-2-12 1424 GENESEE ST 330.021-1-3 2023 SUNSET AVE 
+
+318.064-3-31 
+318064-3-30 
+318.064-3-29 
+318.072-2-3 
+318.064-2-34 
+318.072-2-2 
+318071-1-16 
+318071-1-17 
+318.071-1-18 
+318.071-1-20 
+318.071-1-19 
+318071-1-21 
+318.071-3-11 
+318071-3-12 
+318070- 3-10 
+318071- 2-35 
+318.079-1-26 
+318.079-1-25 
+318079-1-23 
+318079-1-22 
+329.015-3-4./1 
+318071-2-3 
+318071-2-2 
+318.070-3-13 
+329.008-7-71 
+329.008-7-70 
+329.008-7-69 
+329.008-7-72 
+329.008-7-73 
+329.012-8-1 
+318050-1-9 
+318050-1-13 
+318.050-2-47 
+318050- 1-12 
+318.050-2-46 
+318.050-1-14 
+318.050-2-45 
+318.050-2-44 
+318.050- 1-18 
+318.043-2-11 
+318.043-4-19 
+318051- 1-7 
+318.051- 1-6 
+318.043-4-20 
+318.051-1-3 
+318.051-1-1 
+318.050-3-2 
+318050-2-13 
+318.050-2-12 
+318.050-2-11 
+318050-2-10 
+318050-2-9 
+318.050-2-8 
+318.050-2-22 
+318.050-2-7 
+318.050-2-5 
+318.050-2-4 
+318-050-2-3 
+318.050-1-11 
+1415 GENESEE ST 
+1417 GENESEE ST 
+1423 GENESEE ST 
+1425 GENESEE ST 
+1436 GENESEE ST 
+1427 GENESEE ST 
+1518 GENESEE ST 
+1520 GENESEE ST 
+1522 GENESEE ST 
+1604 GENESEE ST 
+1600 GENESEE ST 
+1606 GENESEE ST 
+1612 GENESEE ST 
+1614 GENESEE ST 
+1618 GENESEE ST 
+1611 GENESEE ST 
+1619 GENESEE ST 
+1621 GENESEE ST 
+1625 GENESEE ST 
+1627 GENESEE ST 
+2817 GENESEE ST 
+1517 GENESEE ST 
+1519 GENESEE ST 
+1624 GENESEE ST 
+2206 GENESEE ST 
+2202 GENESEE ST 
+2200 GENESEE ST 
+2208 GENESEE ST 
+2212 GENESEE ST 
+2201 GENESEE ST 
+GENESEE ST 
+268 GENESEE ST 
+247 GENESEE ST 
+266 GENESEE ST 
+249 GENESEE ST 
+270 GENESEE ST 
+251 GENESEE ST 
+253 GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+171 GENESEE ST 
+184 GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+222 GENESEE ST 
+224 GENESEE ST 
+226 GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+238 GENESEE ST 
+235 GENESEE ST 
+GENESEE ST 
+GENESEE ST 
+252 GENESEE ST 
+254 GENESEE ST 
+264 GENESEE ST 
+330.021-1-2 
+330.021-1-1 
+318.048-1-61 
+318.056-3-1.1 
+318.056-3-1.2 
+318,056-3-2 
+318.056-3-3 
+318.078- 1-27 
+330-021-1-22 
+329.008-1-31 
+329.008-1-32 
+329.008-1-33 
+329.008-1-34 
+318.060-4-56 
+318.060-4-53 
+318.060-4-52 
+318060-4-51 
+318060-4-50 
+318,060-4-49 
+318.068-1-20 
+318068-1-19 
+318.062-2-18 
+318062-2-1.1 
+319.079- 1-3 
+319.079-1-4 
+319.079-4-17 
+319.064-1-45./1 
+307.014-1-1 
+307.013- 2-36 
+307.014- 1-72 
+307.013-2-37 
+307.013-2-38 
+307.013-2-39 
+307.013-2-40 
+307.013-2-43 
+319.020-1-2 
+319-020-1-4 
+319.020-1-7 
+319-020-1-8 
+319.020-1-9 
+319.020-1-10 
+319.020-1-11 
+318.050-2-37 
+318.033-3-24 
+318.033-3-25 
+318.033-3-26.1 
+318.033-3-26.2 
+318.033-3-27 
+318033-2-44 
+318.033-2-66 
+318.033-2-62 
+318033-2-65 
+318.033-2-64 
+318.033-2-68 
+318.033-2-67 
+318.033-2-63 
+318033-2-61 
+318.040-2-1 
+318.040-2-49 
+2021 SUNSET AVE 
+2025 SUNSET AVE 
+1112 SUNSET AVE 
+1300 SUNSET AVE 
+1302 SUNSET AVE 
+1306 SUNSET AVE 
+1308 SUNSET AVE 
+SUNSET AVE 
+1903 SUNSET AVE 
+2012 SUNSET AVE 
+SUNSET AVE 
+2024 SUNSET AVE 
+2030 SUNSET AVE 
+601 THIRD AVE 
+THIRD AVE 
+615 THIRD AVE 
+THIRD AVE 
+THIRD AVE 
+713 THIRD AVE 
+911 THIRD AVE 
+913 THIRD AVE 
+1005 THORN ST 
+THORN ST 
+904 TILDEN AVE 
+TILDEN AVE 
+1012 TILDEN AVE 
+305 TILDEN AVE 
+460 TRENTON AVE 
+TRENTON AVE 
+414 TRENTON AVE 
+425 TRENTON AVE 
+423 TRENTON AVE 
+419 TRENTON AVE 
+415 TRENTON AVE 
+411 TRENTON AVE 
+204 TURNER ST 
+TURNER ST 
+217 TURNER ST 
+TURNER ST 
+TURNER ST 
+TURNER ST 
+311 TURNER ST 
+UNION ST 
+VARICK ST 
+VARICK ST 
+VARICK ST 
+VARICK ST 
+VARICK ST 
+600 VARICK ST 
+VARICK ST 
+632 VARICK ST 
+624 VARICK ST 
+628 VARICK ST 
+VARICK ST 
+616 VARICK ST 
+630 VARICK ST 
+636 VARICK ST 
+VARICK ST 
+707 VARICK ST 
+
+318.050-2-23 239 GENESEE ST 318.040-2-47 VARICK ST 
+318.050^2-49 241 GENESEE ST 318.040-2-32 VARICK ST 
+318050-'1-17 GENESEE ST 318040-1-11 VARICK ST 
+318.057-2-10 280 GENESEE ST 318040-1-14 VARICK ST 
+318.057-2-13 288 GENESEE ST 318.033-2-77 VARICK ST 
+318050-1-16 263 GENESEE ST 318.033-2-76 VARICK ST 
+318.057-2-14 294 GENESEE ST 318.033-2-74 611 VARICK ST 
+318.057-2-12 286 GENESEE ST 318.033-2-70 VARICK ST 
+318057-2-11 282 GENESEE ST 318040-1-12 VARICK ST 
+318-057-2-15 296 GENESEE ST 318040-1-10 VARICK ST 
+318.057-2-33 306 GENESEE ST 318.033-2-71 VARICK ST 
+318057-2-16 298 GENESEE ST 318.040-1-13.1 718 VARICK ST 
+318058-1-1 273 GENESEE ST 318048-1-60 804 WAGER ST 
+318057-2-53 283 GENESEE ST 318055-1-19 801 WAGER ST 
+318.057-2-17 300 GENESEE ST 318.048-2-56 724 WARREN ST 
+318057-2-48 285 GENESEE ST 318.048-2-57 726 WARREN ST 
+318.057-2-18 302 GENESEE ST 318.048-2-55 WARREN ST 
+318.057-2-47 287 GENESEE ST 318.048-2-54 718 WARREN ST 
+318.057-2-46 289 GENESEE ST 318.048-3-3 WARREN ST 
+318.057-2-45 291 GENESEE ST 318.043-1-39 105 WASHINGTON ST 
+318.057-2-41 293 GENESEE ST 318.042-2-9 WASHINGTON ST 
+318065-2-66 339 GENESEE ST 318.042-2-6 418 WASHINGTON ST 
+318057-2-34 GENESEE ST 318.042-2-27 510 WASHINGTON ST 
+318.057-2-38 GENESEE ST 318043-1-39 105 WASHINGTON ST 
+318.057-2-35 324 GENESEE ST 318.043-1-44 120 WASHINGTON ST 
+318.057-2-36 326 GENESEE ST 318.043-1-45 122 WASHINGTON ST 
+318.057-2-37 GENESEE ST 318.043-1-46 124 WASHINGTON ST 
+318.065-2-59 323 GENESEE ST 318.043-1-47 128 WASHINGTON ST 
+318065-2-60 325 GENESEE ST 318.043-1-48 130 WASHINGTON ST 
+318.065-2-61 327 GENESEE ST 318.043-1-49 132 WASHINGTON ST 
+318.065-2-62 329 GENESEE ST 318.042-2-11 411 WASHINGTON ST 
+318.065-2-63 331 GENESEE ST 318.050-2-2 726 WASHINGTON ST 
+318.065-2-64 333 GENESEE ST 318.050-2-6 728 WASHINGTON ST 
+318.065-2-65 GENESEE ST 318.043-1-5 WASHINGTON ST 
+318.065-3-9 1305 GENESEE ST 318-043-1-41 112 WASHINGTON ST 
+318.065-3-10 1307 GENESEE ST 318.043-1-42 116 WASHINGTON ST 
+318065-3-16 1315 GENESEE ST 318.043-1-43 118 WASHINGTON ST 
+318072-1-5 1501 GENESEE ST 318.007-1-4./2 300 WATER ST 
+318-072-1-4 1503 GENESEE ST 318.008-1-47 WATER ST 
+318072-1-3 1507 GENESEE ST 318.008-1-43 WATER ST 
+318078-1-3 1634 GENESEE ST 318008-1-42 WATER ST 
+318078-1-30 1724 GENESEE ST 318007-1-5 454 WATER ST 
+318078-1-31 1750 GENESEE ST 307.017-1-5 16 WEAVER ST 
+318078-1-29 1700 GENESEE ST 307.017-1-4 WEAVER ST 
+330.022-1-6 1705 GENESEE ST 307.017-1-3 WEAVER ST 
+330.022-1-5 1707 GENESEE ST 307.017-1-6 WEAVER ST 
+318077-1-13 1802 GENESEE ST 319.070-5-31 1024 WEBSTER AVE 
+330.021-1-35 1908 GENESEE ST 318.008-1-26 WELLS AVE 
+330.022-1-1 1719 GENESEE ST 331.010-1-17 1801 WELSH BUSH RD 
+330.021-1-34 1900 GENESEE ST 331.010-1-16.1 WELSH BUSH RD 
+330.021-1-37 1920 GENESEE ST 331.010-1-16-2 1803 WELSH BUSH RD 
+330.022-1-4 GENESEE ST 330.025-3-6 1601 WEST ST 
+330.022-2-3 1809 GENESEE ST 318058-3-19 1031 WEST ST 
+330.022-2-5 1899 GENESEE ST 330.025-1-73 1580 WEST ST 
+330-021-1-44 2002 GENESEE ST 330.025-1-72 1577 WEST ST 
+330-021-1-46 2012 GENESEE ST 319.063-2-8 404 WETMORE ST 
+330.021-1-45 2006 GENESEE ST 319.063-2-9 WETMORE ST 
+330.021-2-1 2001 GENESEE ST 319.063-2-10.-1 410 WETMORE ST 
+330.021-1-48 2020 GENESEE ST 318049-1-85 WHEELER AVE 
+
+330.021-2-22 2005 GENESEE ST 318049-1-84 WHEELER AVE 
+330.021-2-21 2007 GENESEE ST 318.063-1-72 WHEELER AVE 
+360.021-2-20 2011 GENESEE ST 318063-1-71 WHEELER AVE 
+330.021-2-19 2013 GENESEE ST 318.062-2-19 WHEELER AVE 
+330.021-2-18 2017 GENESEE ST 318.062-2-17 WHEELER AVE 
+330.021-1-40 1926 GENESEE ST 318.062-2-16 WHEELER AVE 
+330.022-1-3 1711 GENESEE ST 318.048-3-1 WHEELER AVE 
+330.021-1-42 1930 GENESEE ST 318.048-3-2 WHEELER AVE 
+318,057-2-46 289 GENESEE ST 318022-1-47 1712 WHITESBORO ST 
+318057-2-23 GENESEE ST (REAR) 318.022-1-46 1710 WHITESBORO ST 
+319.015-1-4 309 GILBERT ST 318.022-1-44 1706 WHITESBORO ST 
+319.072-2-1 GILBERT ST 318.030-1-2 1519 WHITESBORO ST 
+318.079-3-17 44 GRANT ST 318032-1-63 1040 WHITESBORO ST 
+318079-3-18 46 GRANT ST 318.032-1-62 1036 WHITESBORO ST 
+331.024-1-9 GUEUCH ST 318-043-1-10 121 WHITESBORO ST 
+318.033-2-60.-1 804 HAMILTON ST 318.034-1-1 WHITESBORO ST 
+319.077-3-37 HAMMOND AVE 318034-1-2 WHITESBORO ST 
+330.021-1-47 HAMPDEN PL 318.034-1-6 WHITESBORO ST 
+318.049-1-44 1102 HART ST 318.034-1-5 WHITESBORO ST 
+318.048-3-44 1212 HART ST 318.034-1-4 460 WHITESBORO ST 
+307.018-1-5./2 320 HERKIMER RD 318.043-1-6 WHITESBORO ST 
+307.018-1-2 208 HERKIMER RD 318043-1-40 WHITESBORO ST 
+307.018-1-4./1 HERKIMER RD 318.008-1-52./1 WHITESBORO ST 
+307.014-4-41 401 HERKIMER RD 306.017-1-63 WHITESBORO ST 
+307.014-1-43 21 HERKIMER RD 306.017-1-62 2242 WHITESBORO ST 
+307-014-1-42 29 HERKIMER RD 306.017-1-61 WHITESBORO ST 
+307-013-2-54 36 HERKIMER RD 306.017-1-60 2214 WHITESBORO ST 
+307.013-2-56 44 HERKIMER RD 318.022-2-18 1506 WHITESBORO ST 
+307.014-4-40 HERKIMER RD 318.022-1-23 1612 WHITESBORO ST 
+307.018-1-3 300 HERKIMER RD 318.022-1-22 1610 WHITESBORO ST 
+307.018-1-6 408 HERKIMER RD 318.022-3-12 1601 WHITESBORO ST 
+307,014-1-47.2 HERKIMER RD 318.023-4-29 1400 WHITESBORO ST 
+318.065-3-13 3 HOBART ST 318.023-4-30.-1 1402 WHITESBORO ST 
+318.065-3-12 5 HOBART ST 318.023-4-28 1308 WHITESBORO ST 
+330.022-1-40 1720 HOLLAND AVE 318.023-4-27 1306 WHITESBORO ST 
+318058-2-16 13 HOPPER ST 318.032-1-66 1048 WHITESBORO ST 
+318058-2-15 15 HOPPER ST 318.032-1-65 1046 WHITESBORO ST 
+318.058-2-14 17 HOPPER ST 318.032-1-64 1044 WHITESBORO ST 
+318.058-2-13 19 HOPPER ST 318033-1-7 802 WHITESBORO ST 
+318058-2-12 21 HOPPER ST 318.032-1-61 1032 WHITESBORO ST 
+318058-2-11 23 HOPPER ST 318.032-1-60 1030 WHITESBORO ST 
+318.058-2-10 25 HOPPER ST 318.032-1-70 1114 WHITESBORO ST 
+318050-2-43 1 HOPPER ST 318.032-1-59 1024 WHITESBORO ST 
+318.050-2-41 5 HOPPER ST 318,032-1-45 1002 WHITESBORO ST 
+318.050-2-42 3 HOPPER ST 318.032-1-58 1022 WHITESBORO ST 
+318.050-2-40 7 HOPPER ST 318.032-1-48 1014 WHITESBORO ST 
+318.050-2-39 9 HOPPER ST 318.032-1-49 1018 WHITESBORO ST 
+318.050-2-38 11 HOPPER ST 318.032-1-32 WHITESBORO ST 
+306.008-4-3 710 HORATIO ST 318032-1-31 928 WHITESBORO ST 
+306.008-4-2 HORATIO ST 318.032-1-44 1000 WHITESBORO ST 
+306.008-4-1 HORATIO ST 318032-1-29 924 WHITESBORO ST 
+306,012-1-79.1 HORATIO ST 318.033-1-9 718 WHITESBORO ST 
+306.012-1-79.2 HORATIO ST 318.032-1-28 920 WHITESBORO ST 
+318.043-2-33 137 HOTEL ST 318.032-1-27 918 WHITESBORO ST 
+318.043-2-30 HOTEL ST 318.032-1-26 916 WHITESBORO ST 
+318.043-4-9 58 HOTEL ST 318.032-1-21 800 WHITESBORO ST 
+318.043-2-45 HOTEL ST 318.032-1-25 914 WHITESBORO ST 
+318.043-2-46 112 HOTEL ST 318.032-1-24 912 WHITESBORO ST 
+318.043-2-43 107 HOTEL ST 318,032-1-30 926 WHITESBORO ST 
+
+318.043-2-51 130 HOTEL ST 318.031-1-29 1101 WHITESBORO ST 
+318.043r2-44 109 HOTEL ST 318.033-1-12 WHITESBORO ST 
+318.043-2-39 HOTEL ST 318.033-1-10 WHITESBORO ST 
+318.043-2-38 117 HOTEL ST 318.008-1-51 WHITESBORO ST 
+318.043-2-37 HOTEL ST 318.033-1-11 712 WHITESBORO ST 
+318043-2-36.2 119 HOTEL ST 318.032-2-5 927 WHITESBORO ST 
+318043-2-36.1 121 HOTEL ST 318.032-2-6 923 WHITESBORO ST 
+318.043-2-53 138 HOTEL ST 318.008-1-49 WHITESBORO ST 
+318043-2-35 123 HOTEL ST 318.008-1-48 WHITESBORO ST 
+318.043-2-34 HOTEL ST 318.008-1-46 WHITESBORO ST 
+318.043-4-5 HOTEL ST 318.008-1-45 WHITESBORO ST 
+318.043-4-6 52 HOTEL ST 318.008-1-44 WHITESBORO ST 
+318.043-4-7 HOTEL ST 318.043-1-7 135 WHITESBORO ST 
+318.067-1-73 1102 HOWARD AVE 318.043-1-8-1 129 WHITESBORO ST 
+318.067-1-74 1104 HOWARD AVE 318043-1-10 121 WHITESBORO ST 
+318067-1-75 1108 HOWARD AVE 318.043-1-11 119 WHITESBORO ST 
+330.025-1-64 1566 HOWARD AVE 318.043-1-12 117 WHITESBORO ST 
+330.025-3-13 1600 HOWARD AVE 318.043-1-13 113 WHITESBORO ST 
+319.009-2-31,-1 300 HUBBELL ST 318.043-1-14 111 WHITESBORO ST 
+319.009-2-30 HUBBELL ST 318.043-2-1 WHITESBORO ST 
+319.054-3-54 507 HUBBELL ST 318.043-2-2 43 WHITESBORO ST 
+318-033-2-75 608 HUNTINGTON ST 318.043-2-7 31 WHITESBORO ST 
+330.022-1-7 IRVING PL 318043-1-1 WHITESBORO ST 
+330,022-1-8 IRVING PL 318.043-1-2 227 WHITESBORO ST 
+330.025-2-14.-1 313 JAMES ST 318.043-1-3 WHITESBORO ST 
+330.008-1-47 621 JAMES ST 318.043-1-4 WHITESBORO ST 
+330.024-^2-1 JAMES ST 319.005-1-18.2 9 WURZ AVE 
+330.025-1-68 241 JAMES ST 319.005-1-18-1 WURZ AVE 
+330.025-^3-2 JAMES ST 319.005-1-23 51 WURZ AVE 
+330.025-1-70 JAMES ST 319.005-1-26--1 55 WURZ AVE 
+330.025-3-3 JAMES ST 319.005-1-27 69 WURZ AVE 
+330.025-1-69 233 JAMES ST 319-005-1-25 71 WURZ AVE 
+330.025-3-4 JAMES ST 318008-1-31.3 WURZ AVE 
+330.025^3-5 214 JAMES ST 319.005-1-28 WURZ AVE 
+330.025-3-7.2 JAMES ST 319.005-1-29.-2 WURZ AVE 
+330.025-3-7.1 JAMES ST 319.005-1-40.-1 WURZ AVE 
+330.025-2-47 JAMES ST 319.005-1-29.-1 WURZ AVE 
+330.025-2-45 JAMES ST 319.005-1-39 WURZ AVE 
+330.025-2-46 JAMES ST 318.008-1-36.-1 WURZ AVE 
+330.025-2-43 JAMES ST 319.005-1-382 WURZ AVE 
+330.025-2-44 JAMES ST 319.005-1-38.1 WURZ AVE 
+330.026-2-35 JAMES ST 318.038-1-10 1117 YORK ST 
+330.025-2-16 JAMES ST 319.079-1-1 RUTGER ST 
+330-026-2-32 355 JAMES ST 319.009-1-1.2 1310 LANSING 
+318050-2-34./I 12 STEUBEN PARK 318.059-2-52 223 RUTGER ST 
+318.050-2-32 8 STEUBEN PARK 318.059-2-51 914 JOHN ST 
+318.05a2-33 10 STEUBEN PARK 318.059-5-22 214 RUTGER ST 
+318050-2-35 18 STEUBEN PARK 318.059-3-51 303 RUTGER ST 
+318.059-2-60 207 RUTGER ST 318059-5-6 218 RUTGER ST 
+318.059-2-57 213 RUTGER ST 318059-3-52 301 RUTGER ST 
+318.059-2-56 215 RUTGER ST 318059-5-5 1 RUTGER PK 
+318.059-2-55 217 RUTGER ST 318.067-1-14 2 RUTGER PK 
+318.059-2-54 219 RUTGER ST 318067-1-15 3 RUTGER PK 
+318.059-2-53 221 RUTGER ST 318.059-4-51 417 RUTGER ST 
+318.067-2-8.1 406 RUTGER ST 
+318.067-3-39 414 RUTGER ST 
+318058-3-1 208 RUTGER ST 318059-4-54 411 RUTGER ST 
+
+318.058-3-2 210 RUTGER ST 318.059-4-53 413 RUTGER ST 
+318.058-3-3 212 RUTGER ST 318.059-4-52 415 RUTGER ST 
+318,059-3-49 307 RUTGER ST 318067-2-1 314 RUTGER ST 
+318.059-5-23 216 RUTGER ST 318.059-4-50 419 RUTGER ST 
+318.059-3-48 311 RUTGER ST 318.067-2-3 318 RUTGER ST 
+318.059-3-47 313 RUTGER ST 318.067-2-4 320 RUTGER ST 
+318.059-3-46 315 RUTGER ST 318.059-4-49 421 RUTGER ST 
+318059-3-45 319 RUTGER ST 318.067-2-5 400 RUTGER ST 
+318.059-4-58 401 RUTGER ST 318.067-2-6 402 RUTGER ST 
+318.059-3-44 321 RUTGER ST 318.067-2-7 404 RUTGER ST 
+318.059-4-57 403 RUTGER ST 318.067-3-1 408 RUTGER ST 
+318059-4-56 405 RUTGER ST 318.067-3-38 412 RUTGER ST 
+318059-4-55 407 409 RUTGER ST 318.067-3-40 416 RUTGER ST 
+Properties that have been footprinted are shown on the attached sheet. 
+That portion ofthe property which is not in the footprint has been deleted (shown on the accompanying maps.) 
+
+Town of Frankfort 
+ID Street UTM X_Coord UTM Y_Coord LAT - DD MM SS Long - DDD MM SS 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Chicago Pneumatic 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+485256.3338 
+485600.4619 
+485560.6155 
+485214.6762 
+485450.4594 
+485460.6349 
+485547.4489 
+485537.1974 
+4770483.594 
+4770396.053 
+4770234.252 
+4770323.605 
+4770434.211 
+4770475.169 
+4770453.903 
+4770412-147 
+43 05 12.92775 N 
+43 05 10.11368 N 
+43 05 4.86574 N 
+43 05 7.73835 N 
+43 05 11.34037 N 
+43 05 12.66883 N 
+43 05 11.98541 N 
+43 05 10.63108 N 
+075 10 52.10716 W 
+075 10 36.87840 W 
+075 10 38.62563 W 
+075 10 53.93433 W 
+075 10 43.51644 W 
+075 10 43.07025 W 
+075 10 39-22853 W 
+075 10 39.67803 W 
+Northern Safety 
+Northern Safety 
+Northern Safety 
+Northern Safety 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+485538.7728 
+485478.3758 
+485715.799 
+485655.6719 
+4769912.978 
+4769813.905 
+4769806.843 
+4769704.51 
+43 04 54.44927 N 
+43 04 51-23340 N 
+43 04 51-02070 N 
+43 04 47.69922 N 
+075 10 39.56160 W 
+075 10 42.22338 W 
+075 10 31.72266 W 
+075 10 34.37227 W 
+Granny's Kitchen 
+Granny's Kitchen 
+Granny's Kitchen 
+Granny's Kitchen 
+Granny's Kitchen 
+Granny's Kitchen 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+485397.1984 
+485493.4994 
+485530.9983 
+485621.7216 
+485505.3254 
+485319.9411 
+4769705.222 
+4769647.453 
+4769708.35 
+4769652.641 
+4769462.314 
+4769577.196 
+43 04 47.70454 N 
+43 04 45-83845 N 
+43 04 47.81517 N 
+43 04 46.01543 N 
+43 04 39-83748 N 
+43 04 43.54886 N 
+075 10 45.80318 W 
+075 10 41-53889 W 
+075 10 39.88625 W 
+075 10 35.86888 W 
+075 10 40.99852 W 
+075 10 49.20766 W 
+Graphtex 
+Graphtex 
+Graphtex 
+Graphtex 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+485298.697 
+485341.5935 
+485321.3795 
+485278.4449 
+4769577.89 
+4769550.943 
+4769517.64 
+4769544.879 
+43 04 43.56987 N 
+43 04 42.69930 N 
+43 04 41.61829 N 
+43 04 42.49832 N 
+075 10 50.14722 W 
+075 10 4824762 W 
+075 10 49.13839 W 
+075 10 51.03969 W 
+AAR 
+AAR 
+AAR 
+AAR 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+485288.7331 
+485443.4824 
+485397.2723 
+485240.7237 
+4769528.051 
+4769430.078 
+4769353.69 
+4769448.939 
+43 04 41,95351 N 
+43 04 38.78820 N 
+43 04 36.30868 N 
+43 04 39.38552 N 
+075 10 50.58311 W 
+075 10 43.73036 W 
+075 10 45.76666 W 
+075 10 5269868 W 
+Faster Form 
+Faster Form 
+Faster Form 
+Faster Form 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+Industrial Park Rd 
+485292.5921 
+485387.8416 
+485338.8019 
+485244.4959 
+4769380.096 
+4769324.455 
+4769234.864 
+4769289.561 
+43 04 37.15742 N 
+43 04 35.36029 N 
+43 04 32.45254 N 
+43 04 34.21911 N 
+075 10 50.39836 W 
+075 10 46.18094 W 
+075 10 4834107 W 
+075 10 52.51663 W 
+
+City of Utica Empire Zone Boundary Amendment 
+Footprinted Areas 
+City of Utica 
+ID street UTM X_Coord UTM Y.Coord LAT - DD MM SS Long - DDD MM SS 
+Globe Mill 
+Globe Mill 
+Globe Mill 
+Globe Mill 
+Court St 
+Court St 
+Court St 
+Court St 
+479936.0255 
+479884.1363 
+479976.2397 
+480061.2083 
+4772121.485 
+4772156.511 
+4772314.773 
+4772281.045 
+43 06 5,58438 N 
+43 06 6.71488 N 
+43 06 11.85411 N 
+43 06 10-76880 N 
+075 14 47,63366 W 
+075 14 49.93380 W 
+075 14 45.87969 W 
+075 14 42,11623 W 
+Utica Boilers 
+Utica Boilers 
+Utica Boilers 
+Utica Boilers 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+484540.7024 
+484508.4826 
+484298.8546 
+484394.3208 
+4771288.747 
+4771231.865 
+4771311.42 
+4771421.206 
+43 05 38.97758 N 
+43 05 37.13124 N 
+43 05 39,69469 N 
+43 05 43.26079 N 
+075 11 23.83978 W 
+075 11 25.25930 W 
+075 11 34.54013 W 
+075 11 30.32831 W 
+Loretto 
+Loretto 
+Loretto 
+Loretto 
+Kemble St 
+Kemble St 
+Kemble St 
+Kemble St 
+480353.7369 
+480431.1018 
+480338.6606 
+480262.8827 
+4771279.714 
+4771232.501 
+4771082.929 
+4771130.935 
+43 05 38.33568 N 
+43 05 36.81236 N 
+43 05 31.95500 N 
+43 05 33.50414 N 
+075 14 29.04700 W 
+075 14 25.61883 W 
+075 14 29.68882 W 
+075 14 33.04684 W 
+Tops Market 
+Tops Market 
+Tops Market 
+Tops Market 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+481907.4459 
+481948.1537 
+481873.9605 
+481833.72 
+4771099.474 
+4771083.059 
+4770916.945 
+4770930.434 
+43 05 32.63199 N 
+43 05 32.10335 N 
+43 05 26.71197 N 
+43 05 27.14578 N 
+075 13 20.29851 W 
+075 13 18.49595 W 
+075 13 21.75824 W 
+075 13 23.53974 W 
+Tops Market 
+Tops Market 
+Tops Market 
+Tops Market 
+Tops Market 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+481865.425 
+481833.9093 
+481726.8873 
+481673.048 
+481798.4542 
+4771004.927 
+4770930.077 
+4770805.327 
+4770834.873 
+4771037.756 
+43 05 29.56340 N 
+43 05 27.13423 N 
+43 05 23.08087 N 
+43 05 24.03400 N 
+43 05 30.62185 N 
+075 13 22.14612 W 
+075 13 23.53133 W 
+075 13 28.25037 W 
+075 13 30.63526 W 
+075 13 25.11229 W 
+McDonald's 
+McDonald's 
+McDonald's 
+McDonald's 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+481885.7789 
+481902.8499 
+481928.4564 
+481912.0419 
+4770930.734 
+4770972.098 
+4770961.593 
+4770920.885 
+43 05 27.15999 N 
+43 05 28.50238 N 
+43 05 28.16403 N 
+43 05 26.84297 N 
+075 13 21.23710 W 
+075 13 20.48687 W 
+075 13 19.35300 W 
+075 13 20.07428 W 
+Pin-O-Rama 
+PIn-O-Rama 
+Pin-O-Rama 
+Pin-O-Rama 
+Genesee St 
+Genesee St 
+Genesee St 
+Genesee St 
+478967.7715 
+479037.5128 
+479070-1843 
+479001.0714 
+4770730.113 
+4770772.837 
+4770721.945 
+4770676.079 
+43 05 20.38512 N 
+43 05 21.77707 N 
+43 05 20.13053 N 
+43 05 18.63679 N 
+075 15 30.27930 W 
+075 15 27.20039 W 
+075 15 25.74840 W 
+075 15 28.79907 W 
+1750 Genesee Street 
+1750 Genesee Street 
+1750 Genesee Street 
+1750 Genesee Street 
+Genesee St 
+Genesee St 
+Genesee St 
+Genesee St 
+478945.781 
+478882.951 
+478933.8433 
+478994-7884 
+4770635.24 
+4770728.856 
+4770760-271 
+4770668.54 
+43 05 17.30737 N 
+43 05 20.33588 N 
+43 05 21.35937 N 
+43 05 18.39177 N 
+075 15 31.23901 W 
+075 15 34.03079 W 
+075 15 31.78408 W 
+075 15 29.07594 W 
+
+P & C Market 
+P & C Market 
+P & C Market 
+P & C Market 
+Albany St 
+Albany St 
+Albany St 
+Albany St 
+483110.7635 
+483068.448 
+482996.8033 
+483038.052 
+4769839.158 
+4769789.528 
+4769835.939 
+4769882.078 
+43 04 51.87551 N 
+43 04 50-26323 N 
+43 04 51.76199 N 
+43 04 53.26103 N 
+075 12 26.93391 W 
+075 12 28.79988 W 
+075 12 31.97346 W 
+075 12 30.15430 W 
+N Utica Shopping Center 
+N Utica Shopping Center 
+N Utica Shopping Center 
+N Utica Shopping Center 
+N Utica Shopping Center 
+Auert Ave 
+Auert Ave 
+Auert Ave 
+Auert Ave 
+Auert Ave 
+482922.3245 
+483182.7237 
+483167.1688 
+483031.2082 
+482901.5847 
+4773574.745 
+4773502.156 
+4773436.48 
+4773466.437 
+4773532.689 
+43 06 52.95890 N 
+43 06 50.62673 N 
+43 06 48.49643 N 
+43 06 49.45664 N 
+43 06 51.59387 N 
+075 12 35.68119 W 
+075 12 24.15077 W 
+075 12 24.83189 W 
+075 12 30.85124 W 
+075 12 36.59425 W 
+R R North 
+R R North 
+R R North 
+R R North 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+482007.1711 
+482973.5787 
+483115.9706 
+482171.8505 
+4772524.892 
+4772212.868 
+4772126.195 
+4772423.361 
+43 06 18.84906 N 
+43 06 881442 N 
+43 06 6.01617 N 
+43 06 15.57169 N 
+075 13 16.05360 W 
+075 12 33.26283 W 
+075 12 26.95385 W 
+075 13 8.75603 W 
+R R South 
+R R South 
+R R South 
+R R South 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+483226.1102 
+483189.9241 
+482562.4995 
+482587.8824 
+4772056.348 
+4771937.451 
+4772171.389 
+4772258.681 
+43 06 3.76070 N 
+43 05 59.90347 N 
+43 06 7.43612 N 
+43 06 10.26801 N 
+075 12 22.07368 W 
+075 12 23.66158 W 
+075 12 51.44450 W 
+075 12 50.33141 W 
+UC Science 
+UC Science 
+UC Science 
+UC Science 
+UC Science 
+UC Science 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+477853-7958 
+477853.7958 
+477807.2799 
+477807.0021 
+477761.9268 
+477761.9268 
+4771480.045 
+4771406-783 
+4771406.783 
+4771432.755 
+4771432.754 
+4771479.658 
+43 05 44.58178 N 
+43 05 42.20681 N 
+43 05 42.20191 N 
+43 05 43.04383 N 
+43 05 43.03904 N 
+43 05 44-55955 N 
+075 16 19.65880 W 
+075 16 19.64829 W 
+075 16 21.70592 W 
+075 16 21.72194 W 
+075 16 23.71586 W 
+075 16 23.72262 W 
+UC Hubbard Addition 
+UC Hubbard Addition 
+UC Hubbard Addition 
+UC Hubbard Addition 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+477969.3969 
+477963-2811 
+477940.6715 
+477946.7872 
+4771457.415 
+4771433.693 
+4771440.18 
+4771463.16 
+43 05 43.86030 N 
+43 05 43.09065 N 
+43 05 43.29858 N 
+43 05 44.04417 N 
+07516 14.54190 W 
+075 16 14.80905 W 
+075 16 15.81012 W 
+075 16 15.54287 W 
+UC Athletic Field 
+UC Athletic Field 
+UC Athletic Field 
+UC Athletic Field 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+478188.5337 
+478065.2478 
+478071.2181 
+478193.0114 
+4771786.427 
+4771793.591 
+4771870.011 
+4771863.443 
+43 05 54.54884 N 
+43 05 54.76827 N 
+43 05 57.24623 N 
+43 05 57.04596 N 
+075 16 4.89483 W 
+075 16 10.34970 W 
+075 16 10.09645 W 
+075 16 4.70763 W 
+N Utica Senior Center 
+N Utica Senior Center 
+N Utica Senior Center 
+N Utica Senior Center 
+Riverside Dr 
+Riverside Dr 
+Riverside Dr 
+Riverside Dr 
+482607.6429 
+482704.193 
+482637.7967 
+482542-4063 
+4774053.491 
+4773998.983 
+4773889.385 
+4773938.385 
+43 07 8.45284 N 
+43 07 6.69379 N 
+43 07 3.13544 N 
+43 07 4.71600 N 
+075 12 49.65968 W 
+075 12 45.38098 W 
+075 12 48.30681 W 
+075 12 52.53352 W 
+Marina 
+Marina 
+Marina 
+Marina 
+N Genesee St 
+N Genesee St 
+N Genesee St 
+N Genesee St 
+482500-1259 
+482481.0331 
+482541.5612 
+482523.2809 
+4773219.517 
+4773193.924 
+4773191.081 
+4773165-082 
+43 06 41.40862 N 
+43 06 40.57737 N 
+43 06 40.49024 N 
+43 06 39.64590 N 
+075 12 54.32288 W 
+075 12 55.16477 W 
+075 12 52.48627 W 
+075 12 53.29217 W 
+
+Town of Frankfort 
+ID Street UTMX Coord UTMY Coord LAT-DDMMSS Long - DDD MM SS 
+Chicago 
+Chicago 
+Chicago 
+Chicago 
+Chicago 
+Chicago 
+Chicago 
+Chicago 
+Pneumatic 
+Pneumatic 
+Pneumatic 
+Pneumatic 
+Pneumatic 
+Pneumatic 
+Pneumatic 
+Pneumatic 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+Bleecker St 
+485256.3338 
+485600.4619 
+485560-6155 
+485214.6762 
+485450.4594 
+485460.6349 
+485547.4489 
+485537.1974 
+4770483.594 
+4770396.053 
+4770234.252 
+4770323.605 
+4770434.211 
+4770475.169 
+4770453.903 
+4770412.147 
+43 05 12.92775 N 
+43 05 10,11368 N 
+43 05 4.86574 N 
+43 05 7.73835 N 
+43 05 11.34037 N 
+43 05 1266883 N 
+43 05 11,98541 N 
+43 05 10.63108 N 
+075 10 
+075 10 
+075 10 
+07510 
+075 10 
+075 10 
+075 10 
+075 10 
+52.10716 W 
+36.87840 W 
+38.62563 W 
+53.93433 W 
+43.51644 W 
+43.07025 W 
+39-22853 W 
+39.67803 W 
+Northern Safety 
+Northern Safety 
+Northem Safety 
+Northem Safety 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+485538.7728 
+485478.3758 
+485715.799 
+485655.6719 
+4769912.978 
+4769813.905 
+4769806.843 
+4769704.51 
+43 04 54.44927 N 
+43 04 51.23340 N 
+43 04 51.02070 N 
+43 04 47.69922 N 
+075 10 
+075 10 
+075 10 
+075 10 
+39.56160 W 
+42.22338 W 
+31.72266 W 
+34.37227 W 
+Granny's 
+Granny's 
+Granny's 
+Granny's 
+Granny's 
+Granny's 
+Kitchen 
+Kitchen 
+Kitchen 
+Kitchen 
+Kitchen 
+Kitchen 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+485397.1984 
+485493.4994 
+485530.9983 
+485621.7216 
+485505.3254 
+485319.9411 
+4769705.222 
+4769647.453 
+4769708.35 
+4769652.641 
+4769462.314 
+4769577.196 
+43 04 47. 
+43 04 45, 
+43 04 47, 
+43 04 46, 
+43 04 39 
+43 04 43, 
+70454 N 
+83845 N 
+81517 N 
+01543 N 
+83748 N 
+54886 N 
+075 10 
+075 10 
+075 10 
+075 10 
+075 10 
+075 10 
+45.80318 W 
+41.53889 W 
+39.88625 W 
+35.86888 W 
+40.99852 W 
+49.20766 W 
+Graphtex 
+Graphtex 
+Graphtex 
+Graphtex 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+485298.697 
+485341.5935 
+485321.3795 
+485278.4449 
+4769577.89 
+4769550.943 
+4769517.64 
+4769544.879 
+43 04 43. 
+43 04 42, 
+43 04 41, 
+43 04 42. 
+56987 N 
+69930 N 
+61829 N 
+49832 N 
+075 10 
+075 10 
+075 10 
+075 10 
+50.14722 W 
+48-24762 W 
+49.13839 W 
+51.03969 W 
+AAR 
+AAR 
+AAR 
+AAR 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+485288.7331 
+485443.4824 
+485397.2723 
+485240.7237 
+4769528.051 
+4769430.078 
+4769353.69 
+4769448.939 
+43 04 41, 
+43 04 38, 
+43 04 36, 
+43 04 39, 
+95351 N 
+78820 N 
+30868 N 
+38552 N 
+075 10 
+075 10 
+075 10 
+075 10 
+50.58311 W 
+43.73036 W 
+45.76666 W 
+52.69868 W 
+Faster Form 
+Faster Form 
+Faster Form 
+Faster Form 
+Industrial 
+Industrial 
+Industrial 
+Industrial 
+Park Rd 
+Park Rd 
+Park Rd 
+Park Rd 
+485292.5921 
+485387.8416 
+485338.8019 
+485244.4959 
+4769380.096 
+4769324.455 
+4769234.864 
+4769289-561 
+43 04 37. 
+43 04 35. 
+43 04 32, 
+43 04 34. 
+15742 N 
+36029 N 
+45254 N 
+21911 N 
+075 10 
+075 10 
+075 10 
+075 10 
+50.39836 W 
+46-18094 W 
+48.34107 W 
+52,51663 W 
+
+City of Utica Empire Zone Boundary Amendment 
+Footprinted Areas 
+City of Utica 
+ID Street UTM X_Coord UTM Y_Coord LAT-DDMMSS Long - DDD MM SS 
+Globe Mill 
+Globe Mill 
+Globe Mill 
+Globe Mill 
+Court St 
+Court St 
+Court St 
+Court St 
+479936.0255 
+479884.1363 
+479976.2397 
+480061.2083 
+4772121.485 
+4772156.511 
+4772314.773 
+4772281-045 
+43 06 5.58438 N 
+43 06 6.71488 N 
+43 06 11.85411 N 
+43 06 10.76880 N 
+075 14 47.63366 W 
+075 14 49.93380 W 
+075 14 45.87969 W 
+075 14 42.11623 W 
+Utica Boilers 
+Utica Boilers 
+Utica Boilers 
+Utica Boilers 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+484540.7024 
+484508,4826 
+484298.8546 
+484394.3208 
+4771288.747 
+4771231.865 
+4771311.42 
+4771421.206 
+43 05 38.97758 N 
+43 05 37.13124 N 
+43 05 39.69469 N 
+43 05 43.26079 N 
+075 11 23.83978 W 
+075 11 25.25930 W 
+075 11 34.54013 W 
+075 11 30.32831 W 
+Loretto 
+Loretto 
+Loretto 
+Loretto 
+Kembte St 
+Kemble St 
+Kemble St 
+Kemble St 
+480353.7369 
+480431.1018 
+480338.6606 
+480262.8827 
+4771279.714 
+4771232.501 
+4771082-929 
+4771130.935 
+43 05 38.33568 N 
+43 05 36.81236 N 
+43 05 31.95500 N 
+43 05 33.50414 N 
+075 14 29.04700 W 
+075 14 25.61883 W 
+075 14 29.68882 W 
+075 14 33.04684 W 
+Tops Market 
+Tops Market 
+Tops Market 
+Tops Market 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+481907,4459 
+481948.1537 
+481873.9605 
+481833.72 
+4771099.474 
+4771083-059 
+4770916.945 
+4770930.434 
+43 05 32.63199 N 
+43 05 32.10335 N 
+43 05 26.71197 N 
+43 05 27.14578 N 
+075 13 20.29851 W 
+075 13 18.49595 W 
+075 13 21.75824 W 
+075 13 23.53974 W 
+Tops Market 
+Tops Market 
+Tops Market 
+Tops Market 
+Tops Market 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+481865.425 
+481833.9093 
+481726.8873 
+481673.048 
+481798-4542 
+4771004.927 
+4770930.077 
+4770805.327 
+4770834.873 
+4771037.756 
+43 05 29.56340 N 
+43 05 27.13423 N 
+43 05 23.08087 N 
+43 05 24.03400 N 
+43 05 30.62185 N 
+075 13 22.14612 W 
+075 13 23.53133 W 
+075 13 28,25037 W 
+075 13 30.63526 W 
+075 13 25.11229 W 
+McDonald's 
+McDonald's 
+McDonald's 
+McDonald's 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+Mohawk St 
+481885.7789 
+481902-8499 
+481928-4564 
+481912.0419 
+4770930.734 
+4770972.098 
+4770961.593 
+4770920.885 
+43 05 27.15999 N 
+43 05 28.50238 N 
+43 05 28.16403 N 
+43 05 26.84297 N 
+075 13 21.23710 W 
+075 13 20.48687 W 
+075 13 19-35300 W 
+075 13 20.07428 W 
+Pin-O-Rama 
+Pin-O-Rama 
+Pin-O-Rama 
+Pin-O-Rama 
+Genesee St 
+Genesee St 
+Genesee St 
+Genesee St 
+478967.7715 
+479037.5128 
+479070.1843 
+479001.0714 
+4770730.113 
+4770772.837 
+4770721.945 
+4770676.079 
+43 05 20.38512 N 
+43 05 21.77707 N 
+43 05 20.13053 N 
+43 05 18.63679 N 
+075 15 30.27930 W 
+075 15 27.20039 W 
+075 15 25.74840 W 
+075 15 28.79907 W 
+1750 Genesee Street 
+1750 Genesee Street 
+1750 Genesee Street 
+1750 Genesee Street 
+Genesee St 
+Genesee St 
+Genesee St 
+Genesee St 
+478945.781 
+478882.951 
+478933-8433 
+478994-7884 
+4770635.24 
+4770728.856 
+4770760.271 
+4770668.54 
+43 05 17.30737 N 
+43 05 20.33588 N 
+43 05 21.35937 N 
+43 05 18.39177 N 
+075 15 31.23901 W 
+075 15 34.03079 W 
+075 15 31.78408 W 
+075 15 29.07594 W 
+
+P & C Market 
+P & C Market 
+P & C Market 
+P & C Market 
+Albany St 
+Albany St 
+Albany St 
+Albany St 
+483110.7635 
+483068.448 
+482996.8033 
+483038.052 
+4769839.158 
+4769789,528 
+4769835.939 
+4769882.078 
+43 04 51.87551 N 
+43 04 50.26323 N 
+43 04 51.76199 N 
+43 04 53.26103 N 
+075 12 26.93391 W 
+075 12 28.79988 W 
+075 12 31.97346 W 
+075 12 30.15430 W 
+N Utica Shopping Center 
+N Utica Shopping Center 
+N Utica Shopping Center 
+N Utica Shopping Center 
+N Utica Shopping Center 
+Auert Ave 
+Auert Ave 
+Auert Ave 
+Auert Ave 
+Auert Ave 
+482922.3245 
+483182.7237 
+483167.1688 
+483031.2082 
+482901.5847 
+4773574.745 
+4773502.156 
+4773436.48 
+4773466.437 
+4773532.689 
+43 06 52-95890 N 
+43 06 50.62673 N 
+43 06 48.49643 N 
+43 06 49.45664 N 
+43 06 51.59387 N 
+075 12 35.68119 W 
+075 12 24.15077 W 
+075 12 24.83189 W 
+075 12 30.85124 W 
+075 12 36.59425 W 
+R R North 
+R R North 
+R R North 
+R R North 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+482007.1711 
+482973.5787 
+483115.9706 
+482171,8505 
+4772524.892 
+4772212-868 
+4772126.195 
+4772423.361 
+43 06 18.84906 N 
+43 06 8.81442 N 
+43 06 6.01617 N 
+43 06 15.57169 N 
+075 13 16.05360 W 
+075 12 33-26283 W 
+075 12 26.95385 W 
+075 13 8-75603 W 
+R R South 
+R R South 
+R R South 
+R R South 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+Leiand Ave 
+483226.1102 
+483189,9241 
+482562.4995 
+482587.8824 • 
+4772056.348 
+4771937.451 
+4772171.389 
+4772258.681 
+43 06 3.76070 N 
+43 05 59.90347 N 
+43 06 7.43612 N 
+43 06 10.26801 N 
+075 12 22.07368 W 
+075 12 23.66158 W 
+075 12 51.44450 W 
+075 12 50.33141 W 
+UC Science 
+UC Science 
+UC Science 
+UC Science 
+UC Science 
+UC Science 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+477853.7958 
+477853.7958 
+477807.2799 
+477807.0021 
+477761.9268 
+477761.9268 
+4771480.045 
+4771406.783 
+4771406.783 
+4771432.755 
+4771432.754 
+4771479.658 
+43 05 44.58178 N 
+43 05 42.20681 N 
+43 05 42.20191 N 
+43 05 43.04383 N 
+43 05 43.03904 N 
+43 05 44.55955 N 
+075 16 19.65880 W 
+07516 19.64829 W 
+075 16 21.70592 W 
+075 16 21.72194 W 
+075 16 23.71586 W 
+075 16 23.72262 W 
+UC Hubbard Addition 
+UC Hubbard Addition 
+UC Hubbard Addition 
+UC Hubbard Addition 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+477969.3969 
+477963.2811 
+477940,6715 
+477946.7872 
+4771457.415 
+4771433.693 
+4771440.18 
+4771463.16 
+43 05 43.86030 N 
+43 05 43-09065 N 
+43 05 43.29858 N 
+43 05 44-04417 N 
+075 16 14.54190 W 
+075 16 14.80905 W 
+07516 15.81012 W 
+075 16 15.54287 W 
+UC Athletic Field 
+UC Athletic Field 
+UC Athletic Field 
+UC Athletic Field 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+Burrstone Rd 
+478188.5337 
+478065.2478 
+478071-2181 
+478193.0114 
+4771786.427 
+4771793.591 
+4771870.011 
+4771863.443 
+43 05 54,54884 N 
+43 05 54.76827 N 
+43 05 57.24623 N 
+43 05 57.04596 N 
+075 16 4.89483 W 
+075 16 10.34970 W 
+075 16 10.09645 W 
+075 16 4.70763 W 
+N Utica Senior Center 
+N Utica Senior Center 
+N Utica Senior Center 
+N Utica Senior Center 
+Riverside Dr 
+Riverside Dr 
+Riverside Dr 
+Riverside Dr 
+482607.6429 
+482704.193 
+482637.7967 
+482542.4063 
+4774053.491 
+4773998.983 
+4773889.385 
+4773938.385 
+43 07 8.45284 N 
+43 07 6.69379 N 
+43 07 3.13544 N 
+43 07 4-71600 N 
+075 12 49.65968 W 
+075 12 45.38098 W 
+075 12 48.30681 W 
+075 12 52.53352 W 
+Marina 
+Marina 
+Marina 
+Marina 
+N Genesee St 
+N Genesee St 
+N Genesee St 
+N Genesee St 
+482500.1259 
+482481.0331 
+482541.5612 
+482523,2809 
+4773219.517 
+4773193.924 
+4773191.081 
+4773165.082 
+43 06 41.40862 N 
+43 06 40.57737 N 
+43 06 40.49024 N 
+43 06 39.64590 N 
+075 12 54.32288 W 
+075 12 55.16477 W 
+075 12 52.48627 W 
+075 12 53.29217 W
