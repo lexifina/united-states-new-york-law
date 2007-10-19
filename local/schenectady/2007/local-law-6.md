@@ -1,736 +1,553 @@
-# City of Schenectady Local Law No. 6 of 2007: Schenectady 2006 6
+# City of Schenectady Local Law No. 6 of 2007: Schenectady 2007 6
 
-LocalLaw Filing NEW YORK STATE DEPARTMENT OF STATE 41 STATE STREET, ALBANY, NY 12231 
-(Use this form to file a local law with the Secretary of State.) 
-Text of law should be given as amended. Do not include matter being eliminated a^^o not U|^^ ^ 
-italics or underlining to indicate new matter. % DB^ARTMENT OF sm^. 
-^ n I \ I * FIL E D 
-of ^-C he n PC : 3 ^ 2007 
-Village MISCELLANEOUi 
+Local Law Filing 
+NEW YORK STATE DEPARTMENT OF STATE 
+41 STATE STREET 
+ALBANY, NY 12231 
+(Use tiiis form to file a local law with the Secretary of State.) 
+Text of law should be given as amended. Do not include matter being elirf^ated and do not use 
+italics or underiining to indicate new matter, . f ' ^ 
+-a County 
+B^CIty 
+Q Town 
+•- ViHago 
+Local Law No 
 A local law 
-Local Law No. -- i^--—of the year 20-0.^ & STATE RECORDS 
-.(>lli..BuilJ.:L':i^Ccd£: 
-Be it enacted by the - (Name ofLe^sUtive sUy) 
--•Guuiity 
-Sl of 
-Toim 
-VSfaige 
+r 
+of the year 20 6^ |7 A 
+T' 
+Be it enacted Iiy the 
+(Name of Le^mSve Body) 
+CKCity of JC'lien PcT^vd 
+• 
+• Villaqe 
+(Delete this line of text and enter text of local law here) 
 ofthe 
-as follows: 
-DOS-239 (Rev. 11/99) 
-(If additional space Is needed, attach pages the same size as this sheet, and number each.) 
-(1) 
+as follows; 
+(If additional space is needed, attach pages the same size as this sheet, and numli>er each.) 
+DOS'239 (Rev. 05/05) Page 1 of 3 
 
-Local Law # 6- of 2006. 
-CouncHmember Blanchard offered the following: 
-A LOCAL LAW PROVIDING FOR THE 
-ADMINISTRATION AND ENFORCEMENT OF 
-THE NEW YORK STATE UNIFORM FIRE 
-PREVENTION AND BUILDING CODE 
-Be it enacted by the Council of the City of Schenectady as follows: 
-SECTION 1. PURPOSE AND INTENT 
-This local law provides for the administration and enforcement of the New York 
-State Uniform Fire Prevention and Building Code (the Uniform Code) and the State 
-Energy Conservation Construction Code (the Energy Code) in this City. This local law is 
-adopted pursuant to section 10 of the Municipal Home Rule Law. Except as otherwise 
-provided in the Uniform Code, other state law, or other section of this local law, all 
-buildings, structures, and premises, regardless of use or occupancy, are subject to the 
-provisions this local law. 
-SECTION 2. DEFINITIONS 
-In this local law: 
+j 
+LOCAL LAW NO. #^-2007 
+Council member Blanchard offered the following: 
+A LOCAL LAW to regulate the rental property industry . 
+WHEREAS: The Council ofthe City of Schenectady finds that 
+1. The City of Schenectady has 30,272 housing units, 
+2. 44.7% ofthe City's housing units are owner occupied, 
+3. 55.3% of the housing units are rental units, 
+4. 62% of the total housing units in the City are in multiple unit properties, 
+5. 60% of rental units in the City are in two, three and four unit structures, 
+6. Only 29.6% of two-family residential units are owner occupied, 
+7. Of the 10,201 two family residential properties within the City, 3,020 properties are 
+investment properties that are not owner occupied, 
+8. Only 10.9% of three and four unit rental properties are owner occupied, 
+9. Of the 3,814 three and four unit properties in the City, 3,399 are not owner occupied, 
+10. There are an estimated 11,224 rental units in the City that are not owner occupied, 
+and 
+WHEREAS: there has been a significant increase in investment ownership of properties within the 
+City, and rental properties in particular, by persons and corporations from outside the County of 
+Schenectady and those Counties immediately adjoining the County of Schenectady, and 
+WHEREAS: ownership by distant, non-resident personas and corporations has negatively impacted 
+the ability of City officials to obtain prompt resolution of tenant complaints and code violations, and 
+WHEREAS: prosecution of code violations has been hampered by the difficulty in locating many 
+of these distant investor owners, requiring the securing of anest wanants and other enforcement 
+mechanisms that are not required in addressing properties owned by local owners, and 
+WHEREAS: the Council of the City of Schenectady therefore finds that it is necessary and in the 
+interest ofthe public to provide for the regulation of the rental property industry to facilitate code 
+enforcement, to ensure the City's ability to communicate with distant, non-resident investment 
+owners, and to protect the health and safety of persons residing in properties owned by distance, non­
+resident investment owners. 
+BE IT THEREFORE ENACTED by the Council of the City of Schenectady, in regular 
+meeting convened, as follows: 
 
-"Building Permit" shall mean a permit issued pursuant to section 4 of this local law. The 
-term "Building Permit" shall also include a Building Permit which is renewed, amended 
-or extended pursuant to any provision of this local law. 
-"Certificate of Occupancy" / "Certificate of Compliance" shall mean a certificate issued 
-pursuant to subdivision (b) of section 7 of this local law. 
-"City" shall mean the City of Schenectady. 
-"Code Enforcement Officer" shall mean the Code Enforcement Officer appointed 
-pursuant to subdivision (b) of section 3 of this local law. 
-"Code Enforcement Personnel" shall include the Code Enforcement Officer and all 
-Inspectors. 
-"Comphance Order" shall mean an order issued by the Code Enforcement Officer 
-pursuant to subdivision (a) of section 15 of this local law. 
-"Energy Code" shall mean the State Energy Conservation Construction Code, as 
-currently in effect and as hereafter amended from time to time. 
-"Inspector" shall mean an inspector appointed pursuant to subdivision (d) of section 4 of 
-this local law. 
-"Operating Permit" shall mean a permit issued pursuant to section 10 of this local law. 
-The term "Operating Permit" shall also include an Operating Permit which is renewed, 
-amended or extended pursuant to any provision of this local law. 
+Section 1: This local law shall be codified as Chapter 168 of the Code of the City of 
+Schenectady and shall contain the following provisions: 
+§ 168-1 Purpose. 
+The purpose of this article is to estabUsh a procedure and standards for the identification and 
+registration of rental properties, to ensure that the City has a meaningful, efficient and effective 
+means of communicating with those persons and companies who own rental properties, to provide 
+for the inspection of certain residential rental property when there is a change in occupancy, and to 
+fix the responsibilities on owners to ensure that residential rental property is maintained in 
+accordance with the standards set forth in this article and the building and property maintenance 
+codes promulgated by the New York State Department of State. This Chapter is adopted to promote 
+the health and safety of tenants and to alleviate conditions of substandard housing, including slums 
+and bUght. 
+§ 168-2 Enforcement. 
+This article shall be enforced by the Building Inspector. 
+§ 168-3. Definitions. 
+A. As used in this article, these terms shall have the meanings indicated as follows: 
+ACTION or PROCEEDING — Any action or proceeding which may be instituted in the City Court 
+of the City of Schenectady or the County Court of the County of Schenectady or the Supreme Court 
+of the County of Schenectady or any court of competent jurisdiction with an alleged violation of any 
+ordinance or law of the City of Schenectady. 
+BUILDING — Any improved real property, residential or mixed use (commercial-residential), 
+located within the City of Schenectady, that is nonowner occupied. 
+CHANGE IN OCCUPANCY - Whenever a tenant shail move from, vacate or quit willingly or 
+otherwise or express the firm intent to vacate or quit a rental unit. 
+EXIT - That portion of the way of departure from the interior of a building or structure to the 
+exterior at street or grade level accessible to a street consisting of: 
+A. Comdors, stairways and lobbies enclosed in construction having a fire-resistance 
+rating, including the door opening thereto from a habitable or nonhabitable space; 
+B. An interior stairway; 
+C. A horizontal exit; 
 
-"Permit Holder" shall mean the Person to whom a Building Permit has been issued. 
-"Person" shall include an individual, corporation, hmited hability company, partnership, 
-limited partnership, business trust, estate, trust, association, or any other legal or 
-commercial entity of any kind or description. 
-'Stop Work Order" shall mean an order issued pursuant to section 6 of this local law. 
-"Temporary Certificate" shall mean a certificate issued pursuant to subdivision (d) of 
-section 7 of this local law. 
-"Uniform Code" shall mean the New York State Uniform Fire Prevention and Building 
-Code, as currently in effect and as hereafter amended from time to time. 
-SECTION 3, CODE ENFORCEMENT OFFICER AND INSPECTORS 
-(a) The office of Code Enforcement Officer is hereby created. The Code 
-Enforcement Officer shall administer and enforce all the provisions of the Uniform Code, 
-the Energy Code and this local law. The Code Enforcement Officer shall have the 
-following powers and duties: 
-(1) to receive, review, and approve or disapprove applications for Building 
-Pennits, Certificates of Occupancy / Certificates of Compliance, Temporary Certificates 
-and Operating Permits, and the plans, specifications and construction documents 
-submitted with such apphcations; 
-(2) upon approval of such applications, to issue Building Permits, 
-Certificates of Occupancy / Certificates of Compliance, Temporary Certificates and 
-Operating Permits, and to include in Building Pennits, Certificates of Occupancy / 
+D. A door to the exterior at grade; or 
+E. An exterior stairway or ramp. 
+HABITABLE SPACE — Space occupied by one or more persons for living, sleeping, eating or 
+cooking. Kitchenettes (kitchens) with less than 60 square feet shall not be deemed "habitable space," 
+IDENTIFICATION OF BUILDING — U is required that the house number be placed on the building 
+in a conspicuous place. 
+NONHABITABLE SPACE — Those spaces used for access and vertical travel between stories, and 
+space used for kitchenettes, pantries, baths, toilets, laimdry, rest, dressing, lockers, storage, utility, 
+heaters and boiler rooms, closets and other spaces for service and maintenance of the building. 
+OWNER — Any individual or individuals, partnership or corporation or any similar type business 
+organization, whether for profit or otherwise, in whose name title to a building stands, including a 
+mortgagee or vendee in possession, assignee of rents, receiver, executor, tmstee, lessee, agent or any 
+other person, firm or corporation directly or indirectly in control of the property. 
+PROCESS — A summons or any notice, mandate or any other paper process issued under any 
+provision of the Code ofthe City of Schenectady or any law or regulation of the State of New York. 
+RENTAL CERTIFICATE - A document issued by the Building Inspector to a property owner in 
+accordance with standards and requirements set forth in this article. 
+RENTAL PROPERTY — Includes all properties which are either rented, leased, let or hired out to 
+be occupied for residential or mixed use (commercial-residential), and are nonowner occupied. 
+For any rental property to be considered owner-occupied, the owner must prove that all individual 
+owners, all partners, or all shareholders of a corporation actually have their principal residence at the 
+rental property and reside therein on a full-time basis, it being the actual domicile of all individual 
+owners, all partners, or all shareholders. At the request of the City of Schenectady, any owner who 
+claims to occupy the rental property shall provide a swom affidavit providing the necessary 
+infonnation to support his or her claim that the premises are owner-occupied. 
+RENTAL UNIT — A residential unit occupied by a party other than an owner. 
+RESIDENl IAL UNIT — One or more rooms with provision for sanitary and sleeping facilities, for 
+food preparation, for living and for working. 
+TEMPORARY RENTAL CERTIFICATE - A document issued for a specified period of time by 
+the Building Inspector. 
+TENANT — A party whose right to possession of a rental unit is subject to the express or implied 
+consent of the owner. 
 
-Certificates of Compliance, Temporary Certificates and Operating Permits such terms 
-and conditions as the Code Enforcement Officer may determine to be appropriate; 
-(3) to conduct construction inspections, inspections to be made prior to the 
-issuance of Certificates of Occupancy / Certificates of Compliance, Temporary 
-Certificates and Operating Permits, fire safety and property maintenance inspections, 
-inspections incidental to the investigation of complaints, and all other inspections 
-required or permitted under any provision of this local law; 
-(4) to issue Stop Work Orders; 
-(5) to review and investigate complaints; 
-(6) to issue orders pursuant to subdivision (a) of section 15 (Violations) of 
-this local law; 
-(7) to maintain records; 
-(8) to collect fees as set by the Council of this City; 
-(9) to pursue administrative enforcement actions and proceedings; 
-(10) in consultation with the Corporation Counsel, to pursue such legal 
-actions and proceedings as may be necessary to enforce the Uniform Code, the Energy 
-Code and this local law, or to abate or conect conditions not in compliance with the 
-Uniform Code, the Energy Code or this local law; and 
+ARTICLE I - PROPERTY REGISTRATION 
+§ 168-4 Registration of owner. 
+A. The owner of a property constituting a rental property shall register the same with the 
+Building Inspector within 60 days of the effective date of this Chapter on a form approved by the 
+Building Inspector. This form shall be known as a "landlord registration statement" which shall be 
+signed by the owner under oath. 
+B. It shall be unlawful for any owner to offer any unit for rent, or to rent any unit, or to allow 
+any rental unit to be occupied without having first registered pursuant to this Chapter as required 
+herein within the time prescribed for such registration. Failure to receive notice of the registration 
+deadline will not excuse failure to register rental property, it is the owner's responsibility to fulfill 
+the requirements of this article. 
+§ 168-5 Landlord registration statement. 
+A. Every owner of a rental property as above defined shall file with the Building Inspector, 
+within 60 days after the adoption of this Chapter, a landlord registration statement on forms to be 
+supplied by the Building Inspector, containing the following: 
+(1) A description of the premises by street number or block and lot number, including tax 
+identification number. 
+(2) The owner's name, residential address, and mailing address, together with his/her business 
+telephone number, home phone number, and fax number, or, if such owner is a corporation, the name 
+and address of such corporation and the name, residence, business address, together with the 
+residence, business telephone numbers, and fax numbers of at least two officers or princals 
+responsible for management ofthe premises. 
+(3) Designation of managing agent. In the event the owner does not reside in Schenectady 
+County, the owner must designate a managing agent. If a managing agent is required, then the owner 
+shall provide the following information to the Building Inspector and Office of Code Enforcement: 
+the name, residence, and business address and residence, business and telephone and fax numbers 
+ofa natural person, 18 years of age or over, who actually resides within the County of Schenectady, 
+New York, and who shall be designated by such owner as a managing agent responsible for and in 
+control ofthe maintenance and operation of such dwelling, and who shall be designated as the person 
+upon whom process may be served on behalf ofthe owner. The managing agent and/or owner shall 
+keep a cunent record of all the tenants, and their names and addresses, who are renting, leasing or 
+living in the premises. There shall be endorsed upon such statements a written consent to such 
+designation signed by such managing agent. An owner who is a natural person and who meets the 
+requirements of this subsection as to the location of the residence or place of transacting business 
+ofa managing agent may designate him/herself as such managing agent. 
+(4) The owner shall be obligated, at all times, to keep this information updated, and when there 
 
-(11) to exercise all other powers and fulfill all other duties conferred upon 
-the Code Enforcement Officer by this local law. 
-(b) The Code Enforcement Officer shall be appointed by the Mayor pursuant to 
-the Charter of the City and shall be designated as the Building Inspector, as provided by § 
-C5-7. of the Charter of the City of Schenectady. The Code Enforcement Officer shall 
-possess background experience related to building construction or fire prevention and 
-shall, within the time prescribed by law, obtain such basic training, in-service training, 
-advanced in-service training and other training as the State of New York shall require for 
-code enforcement personnel, and the Code Enforcement Officer shall obtain certification 
-from the State Fire Administrator pursuant to the Executive Law and the regulations 
-promulgated thereunder. 
-(c) In the event that the Code Enforcement Officer is unable to serve as such for 
-any reason, an individual shall be appointed by the Mayor to serve as Acting Code 
-Enforcement Officer. The Acting Code Enforcement Officer shall, during the term of his 
-or her appointment, exercise all powers and fulfill all duties conferred upon the Code 
-Enforcement Officer by this local law. 
-(d) One or more Inspectors may be appointed by the Mayor to act under the 
-supervision and direction of the Code Enforcement Officer and to assist the Code 
-Enforcement Officer in the exercise of the powers and fulfillment of the duties confened 
-upon the Code Enforcement Officer by this local law. Each Inspector shall, within the 
-time prescribed by law, obtain such basic training, in-service training, advanced in-
-service training and other training as the State of New York shall require for code 
-enforcement personnel, and each Inspector shall obtain certification from the State Fire 
-Administrator pursuant to the Executive Law and the regulations promulgated 
-thereunder. 
-(e) The compensation for the Code Enforcement Officer and Inspectors shali be 
-fixed from time to time by the Council of this City. 
-SECTION 4. BUILDING PERMITS. 
+is a change in ownership or a change in the managing agent, the owner shall be obligated to update 
+the infonnation by amending the landlord registration statement within 15 day^ from the date of any 
+such change. 
+(5) Nothing contained in this section shall be construed as preventing a corporation which is an 
+owner of real property from designating as its managing agent with respect thereto any officer of 
+such corporation who meets the requirements of this subsection as to location of the residence or the 
+place of transacting business of the managing agent. 
+(6) Any designation as managing agent made pursuant to the provisions of this section shall 
+remain in full force and effect until changed or terminated as herein after provided. 
+B. Upon completion and execution and submission of the landlord registration statement as 
+aforesaid, said registration shall be reviewed by the Building Inspector or its designee for adequacy. 
+Should the Building Inspector and/or its designee determine that said application is incomplete, 
+defective or untmthful for any reason, said application shall be marked "rejected" and retumed to 
+the filer. A rejected application shall not be deemed compliance with the requirements of this article. 
+C. It shall be the responsibility of each owner to timely notify the Building Inspector whenever 
+the information provided in the landlord registration statement has become outdated or for any 
+reason is no longer accurate. 
+D. A copy of the approved application shall be required and shall be a condition precedent 
+before the owner shall be entitled to rent any unit contained in the rental property. 
+E. In the event that the owner of the rental property or mixed use property does not reside in the 
+County of Schenectady, the owner shall be required to hire a managing agent. 
+F. Where, after filing of any landlord registration statement in relation to any rental property 
+under the appUcable provisions of this article, the owner of such property shall have granted or 
+transferred his/her right, title or interest therein or in any part thereof, the new owner shall file with 
+the Building Inspector within 15 days after such grant or transfer a written statement which, under 
+oath, shall contain the name and residence, business addresses, business and home telephone, and 
+, fax number ofthe new owner, transferee or other successor of such right, title or interest, or if such 
+grantee, transferee or successor is a corporation, the name and address of such corporation, including 
+the names of all officers, and the addresses, business and residence phone and fax numbers at least 
+two officers or principals responsible for management of the premises. 
+G. Where, after the filing of any landlord registration statement with the Building Inspector 
+pursuant to the applicable provisions of this article, any change other than a designation of a different 
+managing agent or a change of ownership or interest occurs in any name, residence or any business 
+address of a list of officers required to be included in such statement, the owner, within 15 days after 
+such change, shall file in duplicate, on forms to be furnished by the Building Inspector, a statement 
+under oath setting forth the particulars of such change so as to supply the infonnation necessary to 
+make cunently conect the last landlord registration statement filed pursuant to the applicable 
 
-(a) Building Permits Required. Except as otherwise provided in subdivision (b) of 
-this section, a Building Pennit shall be required for any work which must conform to the 
-Uniform Code and/or the Energy Code, including, but not hmited to, the construction, 
-enlargement, alteration, improvement, removal, relocation or demolition of any building 
-or structure or any portion thereof, and the installation of a solid fuel buming heating 
-appliance, chimney or flue in any dwelling unit. No Person shall commence any work for 
-which a Building Permit is required without first having obtained a Building Permit from 
-the Code Enforcement Officer. 
-(b) Exemptions. No Building Permit shall be required for work in any of the 
-following categories: 
-(1) construction or installation of one story detached structures associated 
-with one- or two-family dwellings or multiple single-family dwelhngs (townhouses) 
-which are used for tool and storage sheds, playhouses or similar uses, provided the gross 
-floor area does not exceed 144 square feet (13.88 square meters); 
-(2) installation of swings and other playground equipment associated with 
-a one- or two-family dwelling or multiple single-family dwelhngs (townhouses); 
-(3) installation of swimming pools associated with a one- or two-family 
-dwelhng or multiple single-family dwellings (townhouses) where such pools are designed 
-for a water depth of less than 24 inches and are installed entirely above ground; 
-(4) installation of fences which are not part of an enclosure sunounding a 
-swimming pool; 
-(5) construction of retaining walls unless such walls support a surcharge or 
-impound Class I, n or IIIA hquids; 
-(6) construction of temporary motion picture, television and theater stage 
-sets and scenery; 
+provisions of this section. 
+H. Any designation of the managing agent made pursuant to the appUcable provisions of this 
+section shall cease to be effective if such agent shall die or be judicially declared incompetent. 
+I. An owner may terminate such designation by filing with the Building Inspector a swom 
+written statement designating a new managing agent made in conformity with the provisions herein 
+above cited. 
+J. Any landlord registration statement or designation of a managing agent required to be filed 
+with the Building Inspector by any owner of a rental property under the provisions of this section 
+shall be signed by such owner, or if such owner is a corporation, by an officer thereof, or if such 
+owner is a partnership, by a partner thereof, and said statements must be sworn to under the penalties 
+of perjury. 
+K. Any such landlord registration statement or designation of a managing agent shall be deemed 
+prima facie proof of the statement therein contained, in any criminal or civil prosecution instituted 
+by the City of Schenectady or by any proper prosecutorial agency against the owner or managing 
+agent of a rental property. 
+ARTICLE II - PROPERTY INSPECTION 
+§ 168-6 Certificate required. 
+It shall be unlawfijl for any owner to permit the occupancy of any rental unit subject to this Chapter, 
+unless such unit has a cunent and valid rental certificate or temporary rental certificate. 
+§168-7 Required Postings 
+A. A rental certificate shall be conspicuously posted inside each rental unit at all times. It shall 
+be unlawful for any owner, tenant or occupant to remove or fail to post the cunent rental certificate. 
+B. The Department of PubUc Works' trash/refuse policies and procedures shall be conspicuously 
+posted in all rental buildings and units by the owner together with a cunent trash collection schedule. 
+§ 168-8 Application; standards; issuance; temporary certificate. 
+A. Rental certificate. 
+(1) This chapter shall apply to all buildings in the City of Schenectady which contain two 
+or more rental units, except rental units inspected and leased under contract with the Schenectady 
+Municipal Housing Authority and the United States Department of Housing and Urban 
+Development. 
 
-(7) installation of window awnings supported by an exterior wall of a one-
-or two-fanuly dwelling or multiple single-family dwellings (townhouses); 
-(8) installation of partitions or movable cases less than 5-9" in height; 
-(9) painting, wallpapering, tihng, carpeting, or other similar finish work; 
-(10) installation of hsted portable electrical, plumbing, heating, ventilation 
-or cooling equipment or appliances; 
-(11) replacement of any equipment provided the replacement does not 
-alter the equipment's listing or render it inconsistent with the equipment's original 
-specifications; or 
-(12) repairs, provided that such repairs do not involve (i) the removal or 
-cutting away of a loadbearing wall, partition, or portion thereof, or of any structural beam 
-or load bearing component; (ii) the removal or change of any required means of egress, or 
-the reanangement of parts of a structure in a manner which affects egress; (iii) the 
-enlargement, alteration, replacement or relocation of any building system; or (iv) the 
-removal from service of all or part of a fire protection system for any period of time. 
-(c) Exemption not deemed authorization to perform non-compliant work. The 
-exemption from the requirement to obtain a building permit for work in any category set 
-forth in subdivision (b) of this section shall not be deemed an authorization for work to be 
-performed in violation of the Unifonn Code or the Energy Code. 
-(d) Apphcations for Building Permits. Applications for a Building Permit shall be 
-made in writing on a form provided by or otherwise acceptable to the Code Enforcement 
-Officer. The apphcation shall be signed by the owner of tiie property where the work is to 
-be performed or an authorized agent of the owner. The apphcation shall include such 
-information as the Code Enforcement Officer deems sufficient to permit a determination 
-by the Code Enforcement Officer that the intended work complies with all apphcable 
+(2) Whenever a vacancy shall exist in a rental unit and a leasing is about to occur, or 
+whenever there is a change in occupancy, the owner shall submit a written application for a rental 
+certificate. This application shall indicate the name and address of the owner, the location of the 
+property and the identity of the rental unit by number or other suitable means. 
+(3) Within five working days of receipt of an application, the Building Inspector shall 
+inspect the rental unit to determine if the rental unit is in compliance with the following standards: 
+(a) Light and ventilation. 
+[1] Habitable space shall be provided with artificial light. 
+[2] Habitable space shall be provided with natural ventilation through openable 
+parts of windows or skylights or other openings in exterior walls which face 
+open space. 
+[3] Stairs and common areas shall be provided with artificial light to allow safe 
+passage. 
+[4] Nonhabitable space shall be provided with working fixtures for artificial light. 
+(b) Access and vertical travel. 
+[1] Stairs with more than three risers shall have handrails or railings on at least 
+one side. Where stairs are open on both sides, railings shall be provided on 
+both sides. 
+[2] Railings or parapet walls shall be provided at open sides of balconies, 
+porches and stairways. 
+(c) Exits. All exits from rental units shall provide safe, continuous and unobstructed 
+means of exit from the interior of the building to the exterior at grade level. In 
+addition to the primary exit of each rental unit, there shall be provided at least one 
+additional exit. 
+(d) Structural requirements. Buildings and parts thereof shall be maintained so as to be 
+capable of sustaining safely their own weight and the loads to which they may be 
+subject. 
+(e) Exterior protection. Exterior doors, windows, skylights and similar openings shall be 
+maintained weathertight. Roofing shall be maintained in water-tight condition so as 
+to prevent leakage into the building. 
+(f) Interior protection. Ceilings, walls, floors and stairways shall be maintained in a 
+sound condition so that parts which become loose do not constitute a hazard to 
+occupants. Ceilings, walls and floors shall be substantially free of cracks and holes 
+so that the substmcture is not exposed and so that drafts are prevented. 
+(g) Plumbing. Potable water from an approved source shali be available at all times. Hot 
 
-requirements of the Uniform Code and the Energy Code. The application shall include or 
-be accompanied by the following information and documentation: 
-(1) a description of the proposed work; 
-(2) the tax map number and the street address of the premises where the 
-work is to be performed; 
-(3) the occupancy classification of any affected building or structure; 
-(4) where applicable, a statement of special inspections prepared in 
-accordance with the provisions of the Uniform Code; and 
-(5) at least 2 sets of construction documents (drawings and/or 
-specifications) which (i) define the scope of the proposed work; (ii) are prepared by a 
-New York State registered architect or licensed professional engineer where so required 
-by the Education Law; (iii) indicate with sufficient clarity and detail the nature and extent 
-of the work proposed; (iv) substantiate that the proposed work will comply with the 
-Uniform Code and the Energy Code; and (v) where apphcable, include a site plan that 
-shows any existing and proposed buildings and structures on the site, the location of any 
-existing or proposed well or septic system, the location of the intended work, and the 
-distances between the buildings and structures and the lot lines. 
-(e) Construction documents. Construction documents will not be accepted as part 
-of an apphcation for a Building Permit unless they satisfy the requirements set forth in 
-paragraph (5) of subdivision (d) of this section. Construction documents which are 
-accepted as part of the application for a Building Permit shall be marked as accepted by 
-the Code Enforcement Officer in writing or by stamp. One set of the accepted 
-construction documents shall be retained by the Code Enforcement Officer, and one set 
-of the accepted construction documents shall be retumed to the applicant to be kept at the 
-work site so as to be available for use by the Code Enforcement Personnel. However, the 
-return of a set of accepted constmction documents to the applicant shall not be construed 
-as authorization to commence work, nor as an indication that a Building Permit will be 
-issued. Work shall not be commenced until and unless a Building Permit is issued. 
+water shall be suppUed at a minimum temperature of 130° F. The hot-water supply 
+system shall have a safety device to relieve hazardous pressures and temperatures. 
+Sewage and waste water drainage systems shall be maintained so as to function 
+properly, without breaks, obstmctions or leaks. 
+(h) Heating equipment. 
+[ 1 ] Rental units must have equipment capable of supplying heat of not less than 
+68" F. between the first day of October and the 31 st day of May, 
+[2] Fireplaces and wood stoves used for buming fuel shall be connected to 
+approved chimneys, and shall be installed so that adjacent combustible materials and 
+structural parts are free from fire hazard, and shall be maintained so as to be 
+structurally sound and to prevent the leakage of gases into the stmcture. 
+(i) Electrical. 
+[1] Electrical wiring and equipment shall be installed and maintained so as not 
+to be a source of electrical hazard. 
+[2] Electrical wiring shall not be exposed, and wiring and equipment shall be 
+firmly secured by suitable means. 
+[3] Electrical wiring and equipment shall be protected by properly rated over 
+cunent devices. 
+(j) Cooking and refrigeration equipment. Utility hookups for cooking and refrigerating 
+equipment shall be available in each unit, and, if provided, such equipment shall be 
+maintained in proper working condition. 
+(k) Fire protection, 
+[I ] Fire alarm equipment shall be maintained in proper working condition at all 
+times. 
+[2] Smoke detectors in operable condition shall be properly mounted in all 
+dwelling units. 
+(I) Maintenance requirements. Floors, walls, ceiUngs, fumishings and fixtures of rental 
+units shall be maintained in a clean and sanitary condition and shall be free of insect, 
+rodent and vemun harborage and infestation. 
+(m) Registration of rental unit. The rental unit must be a unit of record Usted with the 
+city's Building Inspection and Assessor's offices prior to the time of inspection. 
+(n) Exterior property areas. Yards, courts and lots shall be kept clean and free of garbage, 
+refuse and all other conditions which may threaten the health and safety of the 
+occupant. 
+(o) Prohibited storage. The accumulation or storage of garbage and refuse in halls, 
+stairways and residential units shall be prohibited. The accumulation or storage of 
 
-(f) Issuance of Building Permits. An apphcation for a Building Permit shall be 
-examined to ascertain whether the proposed work is in comphance with the applicable 
-requirements of the Uniform Code and Energy Code. The Code Enforcement Officer 
-shall issue a Building Permit if the proposed work is in comphance with the applicable 
-requirements of the Uniform Code and Energy Code. 
-(g) Building Permits to be displaved. Building permits shall be visibly displayed 
-at the work site and shall remain visible until the audiorized work has been completed. 
-(h) Work to be in accordance with construction documents. All work shall be 
-performed in accordance with the construction documents which were submitted with 
-and accepted as part of the application for the Building Permit. The Building Permit shall 
-contain such a directive. The Permit Holder shall immediately notify the Code 
-Enforcement Officer of any change occurring during the course of the work. The 
-Building Permit shall contain such a directive. If the Code Enforcement Officer 
-determines that such change wanants a new or amended Building Permit, such change 
-shall not be made until and unless a new or amended Building Permit reflecting such 
-change is issued. 
-(i) Time hmits. Building Permits shall become invalid unless the authorized work 
-is commenced within [6_] months following the date of issuance. Building Permits shall 
-expire fl2 I months after the date of issuance. A Building Permit which has become 
-invahd or which has expired pursuant to this subdivision may be renewed upon 
-application by the Permit Holder, payment of the applicable fee, and approval of the 
-application by the Code Enforcement Officer. 
-(j) Revocation or suspension of Building Permits. If the Code Enforcement 
-Officer determines that a Building Permit was issued in enor because of inconect, 
-inaccurate or incomplete infonnation, or that the work for which a Building Permit was 
-issued violates the Uniform Code or the Energy Code, the Code Enforcement Officer 
-shall revoke the Building Pennit or suspend the Building Permit until such time as the 
-Permit Holder demonstrates that (1) all work then completed is in compliance with all 
-apphcable provisions of the Uniform Code and the Energy Code and (2) all work then 
-proposed to be peiformed shall be in compliance with all applicable provisions of the 
-Uniform Code and the Energy Code. 
+such volatile and combustible materials as paints, paint thinners, liquid fuels and 
+other like materials in halls, stairways and residential units shall be prohibited. 
+(4) If the residential unit is in compliance with this article, then the Building Inspector 
+shall issue a rental certificate at the time of inspection. 
+(5) If violations are found to exist, the Building Inspector shall deny the application and 
+notify the owners of such denial with a notice of denial. 
+(a) A notice of denial is a written notice which specifies the alleged violations and which 
+advises the owner of his/her right to a hearing before the Building Inspector. 
+(b) Notice shall be served either personally or by registered mail to the owner at the 
+address given on the rental certificate application. 
+B. Temporary rental certificate. 
+(1) An owner may apply for a temporary rental certificate whenever the Building 
+Inspector is unable to inspect the unit within five (5) working days of receipt of an application for 
+a rental certificate. The application for a temporary rental certificate must be accompanied by a 
+swom affidavit of the owner that the rental unit substantially complies with the standards set forth 
+in this section. 
+(2) A temporary certificate of rental is valid for 60 days or until the unit is inspected by 
+the Building Inspector, whichever is less. 
+§ 168-9 Inspection. 
+A, During regular business hours or in an emergency, the Building Inspector or his 
+representative or any duly authorized City representative, upon the showing of proper credentials and 
+in the discharge of his duties, may enter any building or rental unit within a building. 
+B, At the request of the Building Inspector, the Corporation Counsel is authorized to 
+make application to the City Court of the City of Schenectady or any other court of competent 
+jurisdiction for the issuance of a search warrant to be executed by a police officer in order to conduct 
+an inspection of any premises believed to be subject to this Chapter. The Building Inspector may 
+seek a search warrant whenever the owner, managing agent or occupant fails to allow inspections 
+of any dwelling unit contained in the rental property where there is a reasonable cause to believe that 
+there is a violation of this Chapter, or a violation of the New York Unifonncd Fire Prevention 
+Building Code Act or of any code of the City of Schenectady or any applicable fire code. 
+§168-10 Term. 
+The rental certificate shall be valid until such time that there is a change in occupancy, unless the 
+Building Inspector revokes such pennit pursuant to § 168-11 of this Chapter. 
 
-(k) Fee. The fee specified in or determined in accordance with the provisions set 
-forth in section 16 (Fees) of this local law must be paid at the time of submission of an 
-application for a Building Permit, for an amended Building Permit, or for renewal of a 
-Building Permit. 
-SECTION 5. CONSTRUCTION INSPECTIONS 
-(a) Work to remain accessible and exposed. Work shall remain accessible and 
-exposed until inspected and accepted by the Code Enforcement Officer or by an Inspector 
-authorized by the Code Enforcement Officer. The Permit Holder shall notify the Code 
-Enforcement Officer when any element of work described in subdivision (b) of this 
-section is ready for inspection. 
-(b) Elements of work to be inspected. The following elements of the construction 
-process shall be inspected made, where applicable: 
-(1) work site prior to the issuance of a Building Pennit; 
-(2) footing and foundation; 
-(3) preparation for concrete slab; 
-(4) framing; 
-(5) building systems, including underground and rough-in; 
+§168-11. Revocation. 
+A. The Building Inspector may revoke a rental certificate after notice to the owner and an 
+opportunity for the owner to be heard upon a finding that the requirements of this article or any 
+conditions of said rental certificate have been violated or that the premises are not being maintained 
+in accordance with the requirements of this Chapter or any applicable law, mle or regulation. 
+B. Whenever the Building Inspector revokes the rental certificate, he shall serve the owner with 
+a written notice of revocation which shall include a statement ofthe grounds for revocation and a 
+statement of particulars specifying in what respect the rental unit or building in which it is located 
+is in violation. 
+§ 168-12 Transfer of title. 
+Within 10 days of transfer of legal or equitable title, the owner of the building must submit a written 
+appUcation for a rental certificate. 
+§ 168-13 Contents. 
+A rental certificate shall state the identity of the owner; the address of the premises and owners; the 
+identity of the unit by number or other suitable means; the identity of the existing or proposed 
+tenants; the date of inspection; the finding of the inspector conceming the habitability of the 
+premises, and signature of the inspector. 
+§ 168-14 Fees. 
+A. The fees for the inspection and the issuance of a rental certificate for each rental unit are as 
+follows: inspection; $50; reinspection: $25. During each calendar year, an owner shall be charged 
+for no more than two inspections for each rental unit and for as many reinspections as necessary, 
+regardless of the number of inspections requested. 
+B. The fee for the issuance of a rental certificate whenever an owner fails to submit an 
+appUcation for a rental certificate as required by this article prior to renting a unit is $100. 
+§ 168-15 Public to have access to records. 
+Nothing in this article shall prevent any member of the public, prospective tenant or any resident of 
+the City of Schenectady from determining whether any particular rental property has been registered, 
+inspected and certified as habitable pursuant to this Article. The general public shall have full access 
+to said landlord registration statements and rental certificates upon filing of the proper Freedom of 
 
-(6) fire resistant constmction; 
-(7) fire resistant penetrations; 
-(8) solid fuel buming heating apphances, chimneys, flues or gas vents; 
-(9) Energy Code comphance; and 
-(10) a final inspection after all work authorized by the Building Permit has 
-been completed. 
-(c) Inspection results. After inspection, the work or a portion thereof shall be 
-noted as satisfactory as completed, or the Pennit Holder shall be notified as to where die 
-work fails to comply with the Uniform Code or Energy Code. Work not in compliance 
-with any apphcable provision of the Uniform Code or Energy Code shall remain exposed 
-until such work shall have been brought into comphance with all apphcable provisions of 
-the Uniform Code and the Energy Code, reinspected, and found satisfactory as 
-completed. 
-(d) Fee. The fee specified in or determined in accordance with the provisions set 
-forth in section 16 (Fees) of this local law must be paid prior to or at the time of each 
-inspection performed pursuant to this section. 
-SECTION 6. STOP WORK ORDERS. 
-(a) Authority to issue. The Code Enforcement Officer is authorized to issue Stop 
-Work Orders pursuant to this section. The Code Enforcement Officer shall issue a Stop 
-Work Order to halt: 
+Infonnation Act application. 
+ARTICLE HI - ENFORCEMENT 
+§ 168-16 Enforcement 
+The City of Schenectady shall have a choice of enforcing this article by seeking civil penalties or by 
+instituting a criminal proceeding or may choose to do both. 
+A. Criminal proceeding. A summons or appearance ticket for any violation of this article may 
+be served in the County of Schenectady, New York as defined within the meaning of New York 
+Criminal Procedure Law, § 150.40. In the event that the owner docs not reside in the County of 
+Schenectady, then the owner shall be obligated to designate a managing agent, who maintains a bona 
+fide residence in the County of Schenectady. 
+B. A designating managing agent of an owner may be served with a notice of violation, order 
+of remedy, order of violation, an appearance ticket or other service of process, whether criminal or 
+civil, pursuant to and subject to the provisions oflaw as if actually served upon the owner. 
+C. No owner who designates a managing agent pursuant to the provisions of this article may 
+assert the defense of lack of notice or lack of in personam jurisdiction based solely upon the service 
+of process upon his designated agent. 
+D. Nothing contained in this section shall Umit the discretion of the Building Inspector or 
+Corporation Counsel from seeking an anest wanant from a Court of competent jurisdiction where 
+pennitted by law and as the circumstances may require. 
+§ 168-17 Service of papers - notice of violations 
+Service of papers, notice of violations shall be: 
+A. By delivering to and leaving a copy of the same with any person or persons violating, or who 
+may be liable under any of the several provisions of this Chapter; and 
+B. By registered or certified mail to the most current address on file in the landlord registration 
+statement upon the owner and/or managing agent; or 
+C. If none is on file to the most cunent address in the City Assessors Office by registered or 
+certified mail to the owner and/or managing agent; and if such person or persons cannot be served 
+by any of the aforesaid methods after diligent search shall have been made for him/her or them, then 
+such notice or order may be served by posting the same in a conspicuous place upon the rental 
+property where such violation is alleged to exist, or to which such notice may refer, or which may 
+be deemed unsafe or dangerous, which shall be the equivalent of personal service of said notice upon 
+all parties, including the owner and/or managing agent for whom such search shall have been made; 
 
-(1) any work that is determined by the Code Enforcement Officer to be 
-contrary to any apphcable provision of the Uniform Code or Energy Code, without regard 
-to whether such work is or is not work for which a Building Permit is required, and 
-without regard to whether a Building Permit has or has not been issued for such work, or 
-(2) any work that is being conducted in a dangerous or unsafe manner in 
-the opinion of the Code Enforcement Officer, without regard to whether such work is or 
-is not work for which a Building Permit is required, and without regard to whether a 
-Building Permit has or has not been issued for such work, or 
-(3) any work for which a Building Permit is required which is being 
-perfonned without the required Building Permit, or under a Building Permit that has 
-become invalid, has expired, or has been suspended or revoked. 
-(b) Content of Stop Work Orders. Stop Work Orders shall (1) be in writing, (2) be 
-dated and signed by the Code Enforcement Officer, (3) state the reason or reasons for 
-issuance, and (4) if apphcable, state the conditions which must be satisfied before work 
-will be permitted to resume. 
-(c) Service of Stop Work Orders. The Code Enforcement Officer shall cause the 
-Stop Work Order, or a copy thereof, to be served on the owner of the affected property 
-(and, if the owner is not the Permit Holder, on the Permit Holder) personally or by 
-registered mail or certified mail, retum receipt requested. The Code Enforcement Officer 
-shall be permitted, but not required, to cause the Stop Work Order, or a copy thereof, to 
-be served on any builder, architect, tenant, contractor, subcontractor, construction 
-superintendent, or their agents, or any other Person taking part or assisting in work 
-affected by the Stop Work Order, personally or by registered mail or certified mail, 
-retum receipt requested; provided, however, that failure to serve any Person mentioned in 
-this sentence shall not affect the efficacy of the Stop Work Order. 
-(d) Effect of Stop Work Order. Upon the issuance of a Stop Work Order, the 
-owner of the affected property, the Permit Holder and any other Person performing, 
-taking part in or assisting in the work shall immediately cease all work which is the 
-subject of the Stop Work Order. 
+or 
+D. By any other method or service authorized pursuant to Article III of the New York State Civil 
+Practice Law and Rules. 
+E. Notice by mail to owners residing out of state. If the person or persons or any of them to 
+whom said notice is directed, do not reside in the State of New York and have no known place of 
+business therein, the same may be served by delivering to or leaving with such person or persons or 
+either of them a copy of said notice. If said person or persons cannot be found with a due diligence 
+search, then by posting a copy of the same in a manner aforesaid and depositing a copy thereof in 
+a post office in the City of Schenectady, enclosed in a sealed wrapper addressed to said person or 
+persons at his/her last known place of residence with the postage paid thereon, and said posting and 
+mailing a copy of said notice shall be equivalent to personal service of said notice. 
+§ 168-18 Penalties for offenses 
+A. Violations of Article 1: 
+(1) A violation of Article 1 of this Chapter will constitute an offense within the meaning 
+of the Penal Law of the State of New York, punishable as provided for herein. In 
+addition, a violation of any provision of this article shall constitute a municipal 
+infraction and will be subject to applicable penalties under this article, and the City 
+of Schenectady may choose to enforce this article as a criminal or civil matter, or 
+both. Any owner who violates, disobeys, neglects or refuses to comply with any of 
+the tenns of this artiele shah be subject to a fine of not less than $100.00 and not 
+more than $500. Each week a violation continues shall be deemed a separate offense. 
+B. Violations of Article II: 
+(1) A violation of Article II of this Chapter shaU be an offense and shall be punishable 
+by a fine of not less than $150 and not exceeding $250, or by a civil penalty of not 
+less tiian $250. A separate offense shall be deemed committed on each day on which 
+a violation occurs or continues. 
+(2) A second, independent violation of Article II during an eighteen month period, and 
+any wilful, intentional and knowingly made violation of Article II, shall be a Class 
+A misdemeanor and shall be punishable by a fine of not less than $500.00 and not 
+exceeding $1000,00 and a period of incarceration of not less than ten (15) days, nor 
+exceeding one (1) year. A separate offense shall be deemed committed on each day 
+on which a violation occurs or continues. 
 
-(e) Remedy not exclusive. The issuance of a Stop Work Order shall not be the 
-exclusive remedy available to address any event described in subdivision (a) ofthis 
-section, and the authority to issue a Stop Work Order shall be in addition to, and not in 
-substitution for or hmitation of, the right and authority to pursue any other remedy or 
-impose any other penalty under section 15 (Violations) of this local law or under any 
-other applicable local law or State law. Any such other remedy or penalty may be 
-pursued at any time, whether prior to, at the time of, or after the issuance of a Stop Work 
-Order. 
-SECTION 7. [CERTIFICATES OF OCCUPANCY / CERTIFICATES OF 
-COMPUANCE] 
-(a) Certificates of Occupancv / Certificates of Compliance required. A Certificate 
-of Occupancy / Certificate of Comphance shall be required for any work which is the 
-subject of a Building Pennit and for all structures, buildings, or portions thereof, which 
-are converted from one use or occupancy classification or subclassification to another. 
-Permission to use or occupy a building or stmcture, or portion thereof, for which a 
-Building Permit was previously issued shall be granted only by issuance of a Certificate 
-of Occupancy / Certificate of Comphance. 
-(b) Issuance of Certificates of Occupancv / Certificates of Compliance. The Code 
-Enforcement Officer shall issue a Certificate of Occupancy / Certificate of Comphance if 
-the work which was the subject of the Building Permit was completed in accordance with 
-all apphcable provisions of the Uniform Code and Energy Code and, if applicable, that 
-the stmcture, building or portion thereof that was converted from one use or occupancy 
-classification or subclassification to another comphes with all apphcable provisions of 
-the Uniform Code and Energy Code. The Code Enforcement Officer or an Inspector 
-authorized by the Code Enforcement Officer shall inspect the building, structure or work 
-prior to the issuance of a Certificate of Occupancy / Certificate of Compliance. In 
-addition, where applicable, the following documents, prepared in accordance with the 
-provisions of the Uniform Code by such person or persons as may be designated by or 
-otherwise acceptable to the Code Enforcement Officer, at the expense of the applicant for 
-the Certificate of Occupancy / Certificate of CompUance, shall be provided to the Code 
-Enforcement Officer prior to the issuance of the Certificate of Occupancy / Certificate of 
-Compliance: 
-(1) a written statement of structural observations and/or a final report of 
-special inspections, and 
-
-(2) flood hazard certifications. 
-(c) Contents of Certificates of Occupancv / Certificates of Compliance. A 
-Certificate of Occupancy / Certificate of Comphance shall contain die following 
-information: 
-(1) the Building Permit number, if any; 
-(2) the date of issuance of the Building Permit, if any; 
-(3) the name, address and tax map number of the property; 
-(4) if the Certificate of Occupancy / Certificate of Comphance is not 
-applicable to an entire structure, a description of that portion of the stmcture for which 
-the Certificate of Occupancy / Certificate of Comphance is issued; 
-(5) the use and occupancy classification of the stmcture; 
-(6) the type of constmction of the stmcture; 
-(7) the assembly occupant load of the stmcture, if any; 
-(8) if an automatic sprinkler system is provided, a notation as to whether 
-the sprinkler system is required; 
-
-(9) any special conditions imposed in connection with the issuance of the 
-Building Permit; and 
-(10) the signature of the Code Enforcement Officer issuing the Certificate 
-of Occupancy / Certificate of Comphance and the date of issuance. 
-(d) Temporary Certificate. The Code Enforcement Officer shall be permitted to 
-issue a Temporary Certificate allowing the temporary occupancy of a building or 
-structure, or a portion thereof, prior to completion of the work which is the subject of a 
-Building Pennit. However, in no event shall the Code Enforcement Officer issue a 
-Temporary Certificate unless the Code Enforcement Officer determines (1) that the 
-building or structure, or the portion thereof covered by the Temporary Certificate, may be 
-occupied safely, (2) that any fire- and smoke-detecting or fire protection equipment 
-which has been installed is operational, and (3) that all required means of egress from the 
-building or structure have been provided. The Code Enforcement Officer may include in 
-a Temporary Certificate such terms and conditions as he or she deems necessary or 
-appropriate to ensure safety or to further the purposes and intent of the Uniform Code. A 
-Temporary Certificate shall be effective for a period of time, not to exceed [_6J months, 
-which shall be determined by the Code Enforcement Officer and specified in the 
-Temporary Certificate. During the specified period of effectiveness of the Temporary 
-Certificate, the Permit Holder shall undertake to bring the building or stmcture into full 
-comphance with all applicable provisions of the Uniform Code and the Energy Code. 
-(e) Revocation or suspension of certificates. If the Code Enforcement Officer 
-determines that a Certificate of Occupancy / Certificate of Compliance or a Temporary 
-Certificate was issued in enor because of inconect, inaccurate or incomplete information, 
-and if the relevant deficiencies are not conected to the satisfaction of the Code 
-Enforcement Officer within such period of time as shall be specified by the Code 
-Enforcement Officer, the Code Enforcement Officer shall revoke or suspend such 
-certificate. 
-(f) Fee. The fee specified in or determined in accordance with the provisions set 
-forth in section 16 (Fees) of this local law must be paid at the time of submission of an 
-apphcation for a Certificate of Occupancy / Certificate of Compliance or for Temporary 
-Certificate. 
-
-SECTION 8. NOTIFICATION REGARDING FIRE OR EXPLOSION. 
-The chief of any fire department providing fire fighting services for a property 
-within this City shall promptly notify the Code Enforcement Officer of any fire or 
-explosion involving any stmctural damage, fuel buming appliance, chimney or gas vent. 
-SECTION 9. UNSAFE BUILDING AND STRUCTURES 
-Unsafe stmctures and equipment in this City shall be identified and addressed in 
-accordance with the procedures established by Chapter 138 of the Code of the City of 
-Schenectady, as now in effect or as hereafter amended from time to time. 
-SECTION 10. OPERATING PERMITS. 
-(a) Operation Pemiits required. Operating Permits shall be required for 
-conducting the activities or using the categories of buildings hsted below: 
-(1) manufacturing, storing or handhng hazardous materials in quantities 
-exceeding those hsted in Tables 2703.1.1(1), 2703.1.1(2), 2703.1.1(3) or 2703.1.1(4) in 
-the publication entitled "Fire Code of New York State" and incorporated by reference in 
-19 NYCRR section 1225.1; 
-(2) hazardous processes and activities, including but not limited to, 
-commercial and industrial operations which produce combustible dust as a byproduct, 
-fmit and crop ripening, and waste handling; 
-(3) use of pyrotechnic devices in assembly occupancies; 
-
-(4) buildings containing one or more areas of pubhc assembly with an 
-occupant load of 100 persons or more; and 
-(5) buildings whose use or occupancy classification may pose a substantial 
-potential hazard to pubhc safety, as detennined by resolution adopted by the Council of 
-this City. 
-Any person who proposes to undertake any activity or to operate any type of building 
-listed in this subdivision (a) shall be required to obtain an Operating Permit prior to 
-commencing such activity or operation. 
-(b) Apphcations for Operating Permits. An apphcation for an Operating Permit 
-shall be in writing on a form provided by or otherwise acceptable to the Code 
-Enforcement Officer. Such application shall include such information as the Code 
-Enforcement Officer deems sufficient to permit a determination by the Code 
-Enforcement Officer that quantities, materials, and activities conform to the requirements 
-of the Uniform Code. If the Code Enforcement Officer determines that tests or reports are 
-necessary to verify conformance, such tests or reports shall be peiformed or provided by 
-such person or persons as may be designated by or otherwise acceptable to the Code 
-Enforcement Officer, at the expense of the applicant. 
-(c) Inspections. The Code Enforcement Officer or an Inspector authorized by the 
-Code Enforcement Officer shall inspect the subject premises prior to the issuance of an 
-Operating Permit. 
-(d) Multiple Activities. In any circumstance in which more than one activity hsted 
-in subdivision (a) of this section is to be conducted at a location, the Code Enforcement 
-Officer may require a separate Operating Permit for each such activity, or the Code 
-Enforcement Officer may, in his or her discretion, issue a single Operating Permit to 
-apply to all such activities. 
-ALTERNATIVE 1: (e) Duration of Operating Pennits. Operating permits shall be 
-issued for such period of time, not to exceed one year in the case of any Operating Permit 
-issued for an area of public assembly and not to exceed three years in any other case, as 
-
-shall be determined by the Code Enforcement Officer to be consistent with local 
-conditions. The effective period of each Operating Permit shall be specified in the 
-Operating Permit. An Operating Permit may be reissued or renewed upon apphcation to 
-the Code Enforcement Officer, payment of the appUcable fee, and approval of such 
-application by the Code Enforcement Officer. 
-ALTERNATIVE 2: (e) Duration of Operating Permits. Operating Permits shall 
-remain in effect until reissued, renewed, revoked, or suspended. 
-(f) Revocation or suspension of Operating Permits. If the Code Enforcement 
-Officer determines that any activity or building for which an Operating Permit was issued 
-does not comply with any applicable provision of the Uniform Code, such Operating 
-Permit shall be revoked or suspended. 
-(g) Fee. The fee specified in or detennined in accordance with the provisions set 
-forth in section 16 (Fees) of this local law must be paid at the time submission of an 
-application for an Operating Permit, for an amended Operating Permit, or for reissue or 
-renewal of an Operating Permit. 
-SECTION 11. FIRE SAFETY AND PROPERTY MAINTENANCE INSPECTIONS 
-(a) Inspections required. Fhe safety and property maintenance inspections of 
-buildings and stmctures shall be performed by the Code Enforcement Officer or an 
-Inspector designated by the Code Enforcement Officer at the following intervals: 
-(1) Fire safety and property maintenance inspections of buildings or 
-stmctures which contain an area of public assembly shall be performed at least once 
-every twelve (12) months. 
-(2) Fire safety and property maintenance inspections of buildings or 
-structures being occupied as dormitories shall be peiformed at least once every twelve 
-(12) months. 
-
-(3) Fire safety and property maintenance inspections of all multiple 
-dwellings not included in paragraphs (1) or (2) of this subdivision, and all non-residential 
-buildings, structures, uses and occupancies not included in paragraphs (1) or (2) of this 
-subdivision, shall be performed at least once every thirty-six (36) months. 
-(b) Inspections permitted. In addition to the inspections required by subdivision 
-(a) of this section, a fire safety and property maintenance inspection of any building, 
-stnicture, use, or occupancy, or of any dwelhng unit, may also be performed by the Code 
-Enforcement Officer or an Inspector designated by the Code Enforcement Officer at any 
-time upon: 
-(1) the request of the owner of the property to be inspected or an 
-authorized agent of such owner; 
-(2) receipt by the Code Enforcement Officer of a written statement 
-alleging that conditions or activities failing to comply with the Uniform Code or Energy 
-Code exist; or 
-(3) receipt by the Code Enforcement Officer of any other information, 
-reasonably beheved by the Code Enforcement Officer to be reliable, giving rise to 
-reasonable cause to beheve that conditions or activities failing to comply with the 
-Uniform Code or Energy Code exist; 
-provided, however, that nothing in this subdivision shall be construed as permitting an 
-inspection under any circumstances under which a court order or wanant pennitting such 
-inspection is required, unless such court order or wanant shall have been obtained. 
-(c) OFPC Inspections. Nothing in this section or in any other provision of this 
-local law shall supersede, limit or impair the powers, duties and responsibilities of the 
-New York State Office of Fire Prevention and Control ("OFPC") and the New York State 
-Fire Administrator under Executive Law section 156-e and Education Law section 807-b. 
-
-(d) Fee. The fee specified in or determined in accordance with the provisions set 
-forth in section 16 (Fees) of this local law must be paid prior to or at the time each 
-inspection perfonned pursuant to this section. This subdivision shall not apply to 
-inspections performed by OFPC. 
-SECTION 12. COMPLAINTS 
-The Code Enforcement Officer shall review and investigate complaints which 
-allege or assert the existence of conditions or activities that fail to comply with the 
-Uniform Code, the Energy Code, this local law, or any other local law L ordinance] or 
-regulation adopted for administration and enforcement of the Uniform Code or the 
-Energy Code. The process for responding to a complaint shall include such of the 
-following steps as the Code Enforcement Officer may deem to be appropriate: 
-(a) performing an inspection of the conditions and/or activities alleged to be in 
-violation, and documenting the results of such inspection; 
-(b) if a violation is found to exist, providing the owner of the affected property 
-and any other Person who may be responsible for the violation with notice of the 
-violation and opportunity to abate, conect or cure the violation, or otherwise proceeding 
-in the manner described in section 15 (Violations) of this local law; 
-(c) if appropriate, issuing a Stop Work Order; 
-(d) if a violation which was found to exist is abated or conected, performing an 
-inspection to ensure that the violation has been abated or conected, preparing a final 
-written report reflecting such abatement or conection, and filing such report with the 
-complaint. 
-SECTION 13. RECORD KEEPING. 
-
-(a) The Code Enforcement Officer shall keep permanent official records of all 
-transactions and activities conducted by all Code Enforcement Personnel, including 
-records of: 
-(1) all apphcations received, reviewed and approved or denied; 
-(2) all plans, specifications and constmction documents approved; 
-(3) all Building Pennits, Certificates of Occupancy / Certificates of 
-CompUance, Temporary Certificates, Stop Work Orders, and Operating Permits issued; 
-(4) all inspections and tests performed; 
-(5) all statements and reports issued; 
-(6) all complaints received; 
-(7) all investigations conducted; 
-(8) all other features and activities specified in or contemplated by 
-sections 4 through 12, inclusive, of this local law, including; and 
-(9) all fees charged and collected. 
-
-(b) All such records shall be public records open for public inspection during 
-normal business hours. All plans and records pertaining to buildings or stmctures, or 
-appurtenances thereto, shall be retained for at least the minimum time period so required 
-by State law and regulation. 
-SECTION 14. PROGRAM REVIEW AND REPORTING 
-(a) The Code Enforcement Officer shall annually submit to the Mayor and City 
-Council a written report and summary of all business conducted by the Code 
-Enforcement Officer and the Inspectors, including a report and summary of all 
-transactions and activities described in section 13 (Record Keeping) of tiiis local law and 
-a report and summary of all appeals or litigation pending or concluded. 
-(b) The Code Enforcement Officer shall annually submit to the Secretary of State, 
-on behalf of this City, on a form prescribed by the Secretary of State, a report of the 
-activities of this City relative to administration and enforcement of the Uniform Code. 
-(c) The Code Enforcement Officer shall, upon request of the New York State 
-Department of State, provide to the New York State Department of State, from the 
-records and related materials this City is required to maintain, excerpts, summaries, 
-tabulations, statistics and other infonnation and accounts of the activities of this City in 
-connection with administration and enforcement of the Uniform Code. 
-SECTION 15: VIOLATIONS 
-(a) Compliance Orders. The Code Enforcement Officer is authorized to order in 
-writing the remedying of any condition or activity found to exist in, on or about any 
-building, stmcture, or premises in violation of the Uniform Code, the Energy Code, or 
-this local law. Upon finding that any such condition or activity exists, the Code 
-Enforcement Officer shall issue a Compliance Order. The CompUance Order shall (1) be 
-in writing; (2) be dated and signed by the Code Enforcement Officer; (3) specify the 
-condition or activity that violates the Uniform Code, the Energy Code, or this local law; 
-(4) specify the provision or provisions of the Unifonn Code, the Energy Code, or this 
-local law which is/are violated by the specified condition or activity; (5) specify the 
-
-period of time which the Code Enforcement Officer deems to be reasonably necessary for 
-achieving compliance; (6) direct that compUance be achieved within the specified period 
-of time; and (7) state that an action or proceeding to compel comphance may be instituted 
-if compliance is not achieved within the specified period of time. The Code Enforcement 
-Officer shall cause the Compliance Order, or a copy thereof, to be served on the owner of 
-the affected property personally or by registered mail or certified mail retum receipt 
-requested. The Code Enforcement Officer shall be permitted, but not required, to cause 
-the Compliance Order, or a copy thereof, to be served on any builder, architect, tenant, 
-contractor, subcontractor, constmction superintendent, or their agents, or any other 
-Person taking part or assisting in work being performed at the affected property 
-personally or by registered mail or certified mail return receipt requested; provided, 
-however, that failure to serve any Person mentioned in this sentence shall not affect the 
-efficacy of the Compliance Order. 
-(b) Appearance Tickets. The Code Enforcement Officer and each Inspector are 
-authorized to issue appearance tickets for any violation of the Uniform Code. 
-(c) Civil Penalties. In addition to those penalties proscribed by State law, any 
-Person who violates any provision of the Uniform Code, the Energy Code or tiiis local 
-law, or any term or condition of any Building Permit, Certificate of Occupancy / 
-Certificate of Compliance, Temporary Certificate, Stop Work Order, Operating Pennit or 
-other notice or order issued by the Code Enforcement Officer pursuant to any provision 
-of this local law, shall be Uable to a civil penalty of not more than $200 for each day or 
-part thereof during which such violation continues. The civil penalties provided by this 
-subdivision shall be recoverable in an action instituted in the name of this City. 
-(d) Injunctive ReUef An action or proceeding may be instituted in the name of 
-this City, in a court of competent jurisdiction, to prevent, restrain, enjoin, conect, or abate 
-any violation of, or to enforce, any provision of the Uniform Code, tlie Energy Code, this 
-local law, or any term or condition of any Building Permit, Certificate of Occupancy / 
-Certificate of Compliance, Temporary Certificate, Stop Work Order, Operating Pemiit, 
-CompUance Order, or other notice or order issued by the Code Enforcement Officer 
-pursuant to any provision of this local law. In particular, but not by way of limitation, 
-where the construction or use of a building or stmcture is in violation of any provision of 
-the Uniform Code, the Energy Code, this local law, or any Stop Work Order, Compliance 
-Order or other order obtained under the Uniform Code, the Energy Code or this local law, 
-an action or proceeding may be commenced in the name of this City, in the Supreme 
-Court or in any other court having the requisite jurisdiction, to obtain an order directing 
-the removal of the building or stmcture or an abatement of the condition in violation of 
-such provisions. No action or proceeding described in this subdivision shall be 
-
-commenced without the appropriate authorization from the Corporation Counsel of this 
-City. 
-(e) Remedies Not Exclusive. No remedy or penalty specified in this section shall 
-be the exclusive remedy or remedy available to address any violation described in this 
-section, and each remedy or penalty specified in this section shall be in addition to, and 
-not in substitution for or limitation of, the other remedies or penalties specified in this 
-section, in section 6 (Stop Work Orders) of this local law, in any other section of this 
-local law, or in any other appUcable law. Any remedy or penalty specified in this section 
-may be pursued at any time, whether prior to, simultaneously with, or after the pursuit of 
-any other remedy or penalty specified in this section, in section 6 (Stop Work Orders) of 
-this local law, in any other section of this local law, or in any other applicable law. In 
-particular, but not by way of limitation, each remedy and. penalty specified in this section 
-shall be in addition to, and not in substitution for or limitation of, the penalties specified 
-in subdivision (2) of section 381 of the Executive Law, and any remedy or penalty 
-specified in this section may be pursued at any time, whether prior to, simultaneously 
-with, or after the pursuit of any penalty specified in subdivision (2) of section 381 of the 
-Executive Law. 
-SECTION 16: FEES 
-A fee schedule shall be established by resolution of the Council of this City. Such 
-fee schedule may thereafter be amended from time to time by like resolution. The fees set 
-forth in, or determined in accordance with, such fee schedule or amended fee schedule 
-shall be charged and collected for the submission of applications, the issuance of 
-Building Permits, amended Building Permits, renewed Building Permits, Certificates of 
-occupancy / Certificates of Compliance, Temporary Certificates, Operating Permits, fire 
-safety and property maintenance inspections, and other actions of the Code Enforcement 
-Officer described in or contemplated by this local law. 
-SECTION 17. INTERMUNICIPAL AGREEMENTS 
-The Council of this City may, by resolution, authorize the Mayor of this City to 
-enter into an agreement, in the name of this City, with other govemments to carry out the 
-terms of this local law, provided that such agreement does not violate any provision of 
-
-the Uniform Code, tiie Energy Code, Part 1203 of Titie 19 of the NYCRR, or any other 
-applicable law. 
-SECTION 18. PARTIAL INVALIDITY 
-If any section of this local law shall be held unconstitutional, invalid, or 
-ineffective, in whole or in part, such determination shall not be deemed to affect, impair, 
-or invalidate' the remainder of this local law. 
-SECTION 19. EFFECTIVE DATE 
-This local law shall take effect immediately upon filing in the office of the New 
-York State Secretary of State in accordance with section 27 of the Municipal Home Rule 
-Law. 
+§ 168 19 Fines to be received in dedicated fund. 
+All fines and penalties collected under this Chapter shall be received in a dedicated fund for the 
+purpose of offsetting personnel costs of Code Enforcement Officers employed by the City of 
+Schenectady. 
+Section 2: Chapter 167, Article X, §§ 167-56 through 167-70 are hereby repealed. 
+Section 3: This local shall be effective upon the filing of this local law with the offices of the 
+New York State Secretary of State and compliance with the relevant provisions of the General 
+Municipal Law. 
 APPROVED AS TO FORM 
-tilis 26tii day of December, 2006 
-ALFRED L. GOLDBERGER 
-Corporation Counsel 
-vofing in the afRrmatiwMil^if 
-DEC 2 6 2006 
-ADOPTED unanimously^— M ii iiiin' 
-Approved by Mayor,,, ^» 0 LUU 
-Vetoed by Mayor — 
+this 10'^ day pf September, 2007 
+fOSN/VAN NORDEN, ESQ. 
+CORPORATION COUNSEL 
+_Council Msmfaar 
+OCT 0^2007 
+Allen 
+Maurlzfo 
+McCartlr 
+jlanchard 
+BlancMeM 
+fiy 
+TOTAL 
+5 
+7^ 
+77 
+MOPIEDi 
+AppiovMlliy Mayor, 
+VMoMlylibvgr, 
+UtCALUttf 
 
-(Complete the certification In the paragraph that applies to the filing ofthis local law and 
-strike out that which is not applicable.) 
-1, (Final adoption bv local legislative body only.) 
-I hereby certify that the lobal law annexed hereto, designated as local lawj^ of 20-
-of the (County)(City)(Town)^^llage) of .^^^^yf.. was duly passed by the 
-on 20 --;:^,'^accordance with the applicable provisions of law. 
-(Name ofLegisIative Body) 
-2, (Passage by local legislative bodvwtth a|>^roval, no disapprova] or repassage after disapproval 
-by the Elective Chief Executiy^fficer*.) 
-I faereby certify that the loiesfl law annexed hereto, designated as local law No - of 20-
-of the (County)(CityJy^6wn)(Village) of -^^s^- was duly passed by the 
-(Name ofLegisIative Body) 
--y-
-y 
-on 20sr", and was (approved)(not approved)(repassed after 
-disapproyaffby the andS^as deemed duly adopted on 20-—, 
-(Elective Ckief Extcutivt Officer*) 
-^^ij^€cordance with the applicable provisions of law. 
-3. (Final adoption by referendum.) 
-I hereby certify that the local law annexed^rejlo, design^tedyas local law No ^. of 20i2-(? 
-ofthe|^^rty)(^ ' " 
-(Name cf Legislati^Body) 
--diiftppm^al) by the .-LLuMfJ::. - 6 
-(Elective Chief Bctcutivt Officer*) 
-nMeofls 
-re) of .UQp^etjf.S.-^^^^ _ was duly passed by the 
-ifoQi^, and was (approved)(-! 
-Such local law was submitted 
-to the peonlt by reas0^f aj(inafidatory)(p9^ refer^dinzf, and recei/^ed the affirmat)ve_yotift of a^«jajoritx^f/^ 
-the qu^lined electo^C^pHftg thereon at t]^^^(genei:al)(specia election hc4d^ - Sr-^ 
-accoraance withthe applicable provisusms law. y 
-4. (Subject to^rmisslve referendum and final adoption because no valid petition was filed requesting 
-referendum.) 
-I hereby certify that the localTaw annexed hereto,.designated as local law No. of 20 
-of the (County)(City)(Town)(Villa^e)i^f -j/^- was duly passed by the 
-20-— , and was (approved)(not approved)(repassed after 
-(Name of Ltgislative Body) " 
-20 disapproval) by the -.N^. on 
-(Elective ChiefExecutive O^cer*) 
-permissive referendum and no valid petition requesting^uch referendum was filed as of 20 
-accordance whh the applicable provisions of law. 
-Such local law was subject to 
-,in 
-* Elective ChiefExecutive Officer means or Includes the chiefexecutive officer ofa county elected on a county-
-wide basis or, ifthere be none, the chairperson ofthe county legislative body, the mayor ofa city or village, or 
-the supervisor ofa town where such officer Is vested with the power to approve or veto local laws or ordinances. 
-(2) 
+(Complete the certification in the paragraph that applies to the filing ofthis local taw and 
+strike out tiiat which is not applicable.) 
+ir^-^€inal adoption by local legislative body only.) 
+I hereby^&ect!^ that the local law annexed hereto, designated as locai taw No. 
+the (CountyKCilyX^<ii^)(Village) of ^____^_^ . 
+on 
+of 
+(Name of Legislative Body) 
+provisions of law. 
+was duly passed by the 
+in accordance with the applicable 
+2. (Passage by local legislative body with app 
+Chief Executive Officer'.) 
+I hereby certify that the local law annexedxhereto, designated as local law No 
+the (County)(City)(Town)(Village) ol 
+, no disappfov^or repassage after disapproval by the Elective 
+of 20 of 
+on 20 (Name of Legislative 
+(repassed aftetcK^proval) by the 
+and 
+„ andwasdeeme< 
+was duly passed by the 
+ved)(not approved) 
+looted 
+(Elective ChiefExecutive Officer*) 
+in accordance w ith the applicable provisions of law. 
+3. (Finai adoption by referendum.) 
+I hereby certify that the local law annexed ^PMetp, designated asrlocal law No. 
+the •(pKyjnty)(Crtyl(Tpwn)(VillagG) of 
+Lm vc{p)icil on 
+mm 
+xiNe Chief { 
+of 20 (TL of 
+was duly passed by the 
+and was (approved)(-iwHippFoved) , 
+_on (kf ll^20n^. 
+(Name of Legislative Body) 
+(repasspfl aftpr disapproval) by the 
+(Elective ChiefExecutive Officer*) 
+Such local law was submitted to the people by reason of a (mandatory)(pennissive) referendum, and received the affirmative 
+vote of a majority of the qualified electors voting thereon at the (general) (special)(annual) election held on 
+20 in accordance with the applicable provisions of law. 
+;t to permissive referendum and final adoption because no valid petition was filed lequesting referendum.) 
+I hereby certrTy1hat-the4ocaUiw^^ hereto, designated as local law No. of 20 of 
+the (County)(City)(Town)(Village) of 
+(Name of Legislative Body) 
+(repassed after disapproval) by the 
+(Ele^iyt im/e Officer*) 
+lawwas subjecUapafRitsslVeTeferendum and no valid petition requesting such referendum was filed as of 
+20,.^-'--'^in accordance with the applicable provisions of law. 
+)(not approved) 
+Such local 
+Elective ChiefExecutive Officer means or includes the chief executive officer ofa county elected on a county-wide basis or, ifthere be none, 
+the chairpeison ofthe counly legislative body, the mayor of a city or village, or the supervisor ofa town where sudi officer is vested wifli the* 
+power to fqsprove OT veto local laws OT OTdinances. 
+DOS-239 (Rev. 05/05) Page 2 of 3 
 
 5. (City local law conceming Charter revision proposed by petition.) 
-I hereby certify that the local law annexed hereto, designated as local law No - of 20-
-of the City of having been submitted to referendum pursuant to the provisions of 
-section (36)(37) ofthe Municipal Home Rule Law, and having received the affirmative vote ofa majority of the 
-qualified electors of such city voting thereon at the (special)(general) election held pri- 20- , 
-became operative. y 
-y 
-6. (County local law conceming adoption of Charter.) 
-I hereby certify that the local law annexed hereto, designafed^focal law No of 20-
-of the County of -/Stkt^f New York, having been submitted to the electors 
-at the General Election of November ^ 2€.—, pur^imit to subdivisions 5 and 7 of section 33 of the 
-Municipal Home Rule ^aw, and having received the affinnative vote oftk^dority of the qualified electors of the cit­
-ies of said county as a unit and a majority ofthe qu^ified electors ofthe townof said county considered as a unit 
-voting at said general election, became operativ^^ 
-/••' 
-(If any other authorized form of final a^<^pfion has been followed, please provide aV^ppropriate certification.) 
-/' 
-I further certify that I have comparc^^hc preceding local law with the original on file in this'officc and that the same 
-is a correct transcript therefrom ana of (he whole of such original local law, and was finally adopted in the manner in­
-dicated in paragraph-— ^j^^^oo\t. g ^/ 
-r 
-Qerk of the Connly l^islative bo<fy. City. Ibwn or Village Clert 
-or officer designated local legidatiye body 
-(Seal) Date: 'J^/?^^ ^ 6?O0 
-(Certincation to be executed by County Attorney, Corporation Counsel, Ibwn Attorney, Village Attorney or 
-other authorized attomey of locality.) 
-STATE OF p ecicJ-i 
-COUNTYOF ^"-y / ^ nt f (^t^c/ y 
-I, the undersigned, hereby certify that tbe foregoing local law cohtains the correct text and that all proper proceedings 
-have been had or taken for tbe enactment ofthe local law annexcfd hereto. 
+I hereby certity that the local law annexed hereto, designated as local law No.__ ______„__ _ of 20 ________ of 
+the City of — having been submitted to referendum pursuant to the provisions of section (36)(37) of 
+the Municipal Home Rule Law, and having received tiie afRnmative vole of a majority of the qualified electors of such cily voting 
+thereon at the (special)(general) election held on ^_____ 20_______, became operative. 
+^ (County local law conceming adoption of Charter.) 
+I nfenshjicertlfy that the local law annexed hereto, designated as local law No. ^--^GflQ of 
+the CQunty"&f^ State of New Yori<, having been submitted toJbe-efeCforTat the General Election of 
+November ^"""^.gO , pursuantto subdivisions 5 and 7 of sectipp^^'Sfthe Municipal Home Rule Law, and having 
+received the affirmative vofe-ot<majority of the qualified electjics-^ftfiedties of said county as a unit and a majority of the 
+qualified electors ofthe towns of sai^'GountyjxmsidgcseHaSTiinit votirtg at said general election, became operative. 
+(tf any otiier auttisucfizediofrn of final adoption has been folidwed,.^ase provide an appropriate certification.) 
+1 further^i^ertif^lhat I have compared the preceding locat law with thedngtnatQnfile in this office and that the same is a 
+gorr^ct transcript therefrom and of the whole of such origmal locaUe^and was^finajl^^^dopt^d in the manner indicated in 
+paragraph , above. f (/' // ' , . 
+(Seal) 
+Clerfc ofthe county legislative body, City, Town or Village Clem or 
+officer designft^ bv local legislafive body 
+Date: 
+(Certification to be executed by County Attomey, Corporation Counsel, Town Attomey, Village Attomey or other 
+authorized attomey of locality.) 
+STATE OF 
+COUNTY OF 
+1, the undersigned, hereby certify that the foregoing local law contains the correct ^ext apd that all proper proceedings have been 
+had or taken ibr the enactment of the local law annexed hereto. 
 Signature 
-Title 
-Date 
-(3)
+Trtle 
+-Oounty 
+"Towft" 
+Village 
+Date; 
+DOS-239 (Rev. 05/05) Page 3 of 3
