@@ -1,5 +1,6 @@
 # Relates to the method of abandonment for the purposes of the canal system
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -60,3 +61,4 @@ lands  so abandoned. Any money realized from the sale of such land shall
 be deposited into the canal fund.
   S  2.  This  act shall take effect on the thirtieth day after it shall
 have become a law.
+```
