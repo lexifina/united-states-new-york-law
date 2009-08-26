@@ -1,0 +1,55 @@
+# Authorizes the issuance of an alcoholic beverage license to sell liquor at certain premises
+
+```
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                  8823
+
+                       2009-2010 Regular Sessions
+
+                          I N  A S S E M B L Y
+
+                              June 10, 2009
+                               ___________
+
+Introduced by M. of A. WRIGHT -- read once and referred to the Committee
+  on Economic Development, Job Creation, Commerce and Industry
+
+AN  ACT  to  amend  the  alcoholic  beverage control law, in relation to
+  licenses to sell liquors at retail for consumption on certain premises
+
+  THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section  1.  Subdivision  7  of section 64-a of the alcoholic beverage
+control law is amended by adding  a  new  paragraph  (c-1)  to  read  as
+follows:
+  (C-1)  NOTWITHSTANDING THE PROVISIONS OF SUBPARAGRAPH (I) OF PARAGRAPH
+(A) OF THIS SUBDIVISION, THE AUTHORITY MAY ISSUE A  RETAIL  LICENSE  FOR
+ON-PREMISES CONSUMPTION FOR A PREMISES WHICH SHALL BE WITHIN TWO HUNDRED
+FEET  OF  A BUILDING OCCUPIED EXCLUSIVELY AS A SCHOOL, CHURCH, SYNAGOGUE
+OR OTHER PLACE OF WORSHIP, PROVIDED SUCH PREMISES CONSTITUTES A PREMISES
+FOR THE SALE OF FOOD OR BEVERAGES AT RETAIL FOR CONSUMPTION ON THE PREM-
+ISES AND/OR AN OVERNIGHT LODGING  FACILITY  LOCATED  WHOLLY  WITHIN  THE
+BOUNDARIES  OF  THE  BOROUGH  OF MANHATTAN IN THE CITY AND COUNTY OF NEW
+YORK, BOUNDED AND DESCRIBED AS FOLLOWS:
+BEGINNING AT A POINT ON THE EASTERLY SIDE OF 7TH AVENUE, DISTANT 25 FEET
+NORTHERLY FROM THE NORTHEASTERLY CORNER OF 7TH AVENUE AND 132ND  STREET;
+RUNNING THENCE EASTERLY PARALLEL WITH THE NORTHERLY SIDE OF 132ND STREET
+AND  PART OF THE DISTANCE OF THE DISTANCE THROUGH A PARTY WALL, 75 FEET;
+THENCE NORTHERLY PARALLEL WITH 7TH AVENUE, 49  FEET  11  INCHES;  THENCE
+WESTERLY  PARALLEL WITH 132ND STREET 75 FEET TO THE EASTERLY SIDE OF 7TH
+AVENUE; THENCE SOUTHERLY ALONG THE EASTERLY SIDE OF 7TH AVENUE, 49  FEET
+11  INCHES  TO  THE POINT OR PLACE OF BEGINNING, BEING THE SAME PREMISES
+LOCATED AT 2247 ADAM CLAYTON POWELL, JR.   BOULEVARD  (SEVENTH  AVENUE),
+BLOCK 1917, LOT 2 DESCRIBED IN DEED MADE BY 2247-49 ACP SOUTH REALTY LLC
+TO AIMCO 2247-2253 ACP, LLC, DATED JUNE TWENTY-NINTH, TWO THOUSAND SEVEN
+AND  RECORDED JULY SEVENTH, TWO THOUSAND SEVEN IN THE OFFICE OF THE CITY
+REGISTER, NEW YORK COUNTY AS DOCUMENT NUMBER 2007071001657001.
+  S 2. This act shall take effect immediately.
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD10916-02-9
+```
