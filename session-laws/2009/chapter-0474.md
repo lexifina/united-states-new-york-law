@@ -1,0 +1,57 @@
+# Provides a residential membership exemption for volunteer firefighters in Rockland Lake fire district in Rockland County
+
+```
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                  8815
+
+                       2009-2010 Regular Sessions
+
+                          I N  A S S E M B L Y
+
+                              June 10, 2009
+                               ___________
+
+Introduced  by  M.  of  A.  ZEBROWSKI  --  read once and referred to the
+  Committee on Local Governments
+
+AN ACT to amend the town law, in relation  to  providing  a  residential
+  membership  exemption for volunteer firefighters in Rockland Lake fire
+  district in Rockland County
+
+  THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section  1.  Subdivision  7 of section 176-b of the town law, as sepa-
+rately amended by chapters 358, 378, 380 and 645 of the laws of 2008, is
+amended to read as follows:
+  7. The membership of any volunteer firefighter shall not be  continued
+pursuant  to  subdivision five of this section, and persons shall not be
+elected to membership pursuant to subdivision six of this  section,  if,
+by  so  doing,  the  percentage of such non-resident members in the fire
+company would exceed forty-five per centum of the actual  membership  of
+the fire company, provided however, that the provisions of this subdivi-
+sion  shall  not  apply to the memberships of the Shelter Island Heights
+fire district, the Cherry Grove fire district,  the  Fire  Island  Pines
+fire  district,  the  Davis  Park  fire  department, and the Cold Spring
+Harbor fire district in Suffolk county, the New Hampton  fire  district,
+the  Mechanicstown  fire  district  and  the  Good Will fire district in
+Orange county, the Jericho fire district and the Westbury fire  district
+in  Nassau  county, the Orangeburg fire district in Rockland county, the
+South Lockport Fire Company  and  the  Terry's  Corners  volunteer  fire
+company  in  Niagara  County, the Taunton fire district and the Onondaga
+Hill fire department in  Onondaga  county,  the  Town  of  Batavia  fire
+department in Genesee County, the Schuyler Heights fire district and the
+Slingerlands  fire  district  I in Albany county, the town of Providence
+fire district in Saratoga county, the River Road fire district, No. 3 in
+Erie county or the  memberships  of  the  Millwood  fire  district,  the
+Purchase  Fire  District, the North Castle South Fire District, No. 1 in
+Westchester county, [and] the Thornwood fire company, No. 1 in Westches-
+ter county AND THE ROCKLAND LAKE FIRE DISTRICT IN ROCKLAND COUNTY.
+  S 2. This act shall take effect immediately.
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD14157-01-9
+```
