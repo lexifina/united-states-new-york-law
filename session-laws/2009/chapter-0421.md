@@ -1,5 +1,6 @@
 # Prohibits any person, firm or corporation from deceptively soliciting vehicle warranty policies by written solicitation or telemarketing to owners of motor vehicles
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -83,3 +84,4 @@ remainder of this section or the application thereof to other persons or
 circumstances.
   S 3. This act shall take effect on the sixtieth  day  after  it  shall
 have become a law.
+```
