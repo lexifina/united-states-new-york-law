@@ -1,5 +1,6 @@
 # Enacts Nursing Care Quality Protection Act
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -89,3 +90,4 @@ ly, the addition, amendment and repeal of any rule or regulation  neces-
 sary  for  the  implementation  of  this  act  on its effective date are
 authorized and directed to be made  and  completed  on  or  before  such
 effective date.
+```
