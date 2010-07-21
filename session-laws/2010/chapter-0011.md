@@ -1,5 +1,6 @@
 # Requires report due the governor and legislature to include the incidence of misrepresentation by insured of the principal place where vehicles are driven and stored
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -43,3 +44,4 @@ it shall have become a law.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD02316-02-0
+```
