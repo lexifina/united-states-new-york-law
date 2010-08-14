@@ -1,5 +1,6 @@
 # Relates to notice requirements pertaining to residential utility service to residential health care facilities
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -63,3 +64,4 @@ be repeated not more than four days nor less than two days prior to such
 discontinuance.
   S 2. This act shall take effect on the thirtieth day  after  it  shall
 have become a law.
+```
