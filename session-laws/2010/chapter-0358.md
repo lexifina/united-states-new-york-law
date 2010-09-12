@@ -1,5 +1,6 @@
 # Requires the required notice of foreclosure to tenants to include a notice of the rights of rent-regulated tenants
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -82,3 +83,4 @@ ing Department's toll-free helpline at  1-877-BANK-NYS  (1-877-226-5697)
 or visit the Department's website at http://www.banking.state.ny.us.
   S  2.  This  act shall take effect on the thirtieth day after it shall
 have become a law.
+```
