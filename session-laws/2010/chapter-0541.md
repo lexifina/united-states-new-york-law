@@ -1,0 +1,64 @@
+# Enacts the "hospital closure planning act"
+
+```
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                 7483--A
+
+                            I N  S E N A T E
+
+                             April 14, 2010
+                               ___________
+
+Introduced  by Sens. HUNTLEY, ESPADA, THOMPSON -- read twice and ordered
+  printed, and when printed to be committed to the Committee  on  Health
+  --  committee  discharged,  bill amended, ordered reprinted as amended
+  and recommitted to said committee
+
+AN ACT to amend the public health  law,  in  relation  to  enacting  the
+  "hospital closure planning act"
+
+  THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section 1. Short title. This act shall be known and may  be  cited  as
+the "hospital closure planning act".
+  S  2.  The public health law is amended by adding a new section 2801-g
+to read as follows:
+  S 2801-G. COMMUNITY FORUM ON HOSPITAL CLOSURE. 1. NO LATER THAN THIRTY
+DAYS AFTER THE CLOSURE OF A GENERAL  HOSPITAL,  THE  COMMISSIONER  SHALL
+HOLD  A PUBLIC COMMUNITY FORUM FOR THE PURPOSE OF OBTAINING PUBLIC INPUT
+CONCERNING THE ANTICIPATED IMPACT OF THE GENERAL HOSPITAL'S  CLOSURE  ON
+ACCESS  TO HEALTH CARE SERVICES BY MEMBERS OF THE SURROUNDING COMMUNITY,
+INCLUDING BUT NOT LIMITED TO RECIPIENTS OF MEDICAL ASSISTANCE FOR  NEEDY
+PERSONS,  THE  UNINSURED,  AND  UNDERSERVED POPULATIONS, AND OPTIONS AND
+PROPOSALS TO AMELIORATE SUCH ANTICIPATED IMPACT.  THE COMMISSIONER SHALL
+AFFORD COMMUNITY MEMBERS, HEALTH CARE PROVIDERS, LABOR  UNIONS,  PAYERS,
+BUSINESSES  AND  CONSUMERS A REASONABLE OPPORTUNITY TO SPEAK ABOUT RELE-
+VANT MATTERS AT SUCH COMMUNITY FORUM.
+  2. NO LATER THAN SIXTY DAYS AFTER HOLDING A COMMUNITY  FORUM  PURSUANT
+TO  SUBDIVISION  ONE OF THIS SECTION, THE COMMISSIONER SHALL MAKE AVAIL-
+ABLE TO THE PUBLIC ON THE DEPARTMENT'S WEBSITE INFORMATION REGARDING:
+  (A) THE ANTICIPATED IMPACT OF THE GENERAL HOSPITAL'S CLOSURE ON ACCESS
+TO HEALTH CARE SERVICES BY MEMBERS OF THE SURROUNDING COMMUNITY, INCLUD-
+ING BUT NOT LIMITED  TO  RECIPIENTS  OF  MEDICAL  ASSISTANCE  FOR  NEEDY
+PERSONS, THE UNINSURED, AND UNDERSERVED POPULATIONS;
+  (B)  SPECIFIC  MEASURES THE DEPARTMENT AND OTHER PARTIES HAVE TAKEN OR
+WILL TAKE TO AMELIORATE SUCH ANTICIPATED IMPACT; AND
+  (C) ANY  FURTHER  RECOMMENDATIONS  REGARDING  ACCESS  TO  HEALTH  CARE
+SERVICES IN COMMUNITIES IMPACTED BY THE GENERAL HOSPITAL'S CLOSURE.
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD11426-16-0
+
+S. 7483--A                          2
+
+  3.  A COMMUNITY FORUM CONDUCTED PURSUANT TO THIS SECTION SHALL BE HELD
+AT A LOCATION WITHIN A REASONABLE  PROXIMITY  TO  THE  GENERAL  HOSPITAL
+SUBJECT  TO  CLOSURE, AND SHALL BE ANNOUNCED NO LESS THAN TEN DAYS PRIOR
+TO THE DATE OF SUCH COMMUNITY FORUM.
+  S  3.  This  act shall take effect immediately and shall apply only to
+general hospitals that close on or after such effective date.
+```
