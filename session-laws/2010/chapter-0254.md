@@ -1,5 +1,6 @@
 # Requires automobile dealers to pay a specified amount on the prior credit or lease balance owing on the vehicle purchased or obtained in trade within 21 calendar days
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -161,3 +162,4 @@ a dealer's registration, which was suspended or revoked by  the  commis-
 sioner.
   S  4.  This  act shall take effect on the ninetieth day after it shall
 have become a law.
+```
