@@ -1,5 +1,6 @@
 # Provides that an approved policy form that has been revised may continue to be delivered or issued for delivery in New York state without further approval
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -51,3 +52,4 @@ have become a law.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD11294-07-0
+```
