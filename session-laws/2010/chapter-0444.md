@@ -1,5 +1,6 @@
 # Creates a provision for the disposition of a veteran's cremated remains
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -133,3 +134,4 @@ INSTRUCTED  BY  SUCH PERSON IN CONTROL, OR HAD A REASONABLE BELIEF, THAT
 THE DECEDENT DID NOT DESIRE ANY FUNERAL OR  BURIAL-RELATED  SERVICES  OR
 CEREMONIES RECOGNIZING SUCH DECEDENT'S SERVICE AS A VETERAN.
   S 3. This act shall take effect November 11, 2010.
+```
