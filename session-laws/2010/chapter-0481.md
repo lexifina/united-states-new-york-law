@@ -1,5 +1,6 @@
 # Relates to provisions regarding domestic workers and such workers' employment regulations, employment restrictions and employment contracts
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -282,3 +283,4 @@ ers. Such material shall cover employment benefits,  tax  and  insurance
 laws.
   S  11.  This act shall take effect on the ninetieth day after it shall
 have become a law.
+```
