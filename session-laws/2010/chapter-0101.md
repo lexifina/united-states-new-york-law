@@ -1,5 +1,6 @@
 # Relates to the establishment, organization, and administration of charter schools
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -751,3 +752,4 @@ take  effect January 1, 2011; provided, further, however that the amend-
 ments to paragraph (a) of subdivision 15 of section 2590-h of the educa-
 tion law made by section twenty-six of this act  shall  not  affect  the
 expiration of such section and shall expire therewith.
+```
