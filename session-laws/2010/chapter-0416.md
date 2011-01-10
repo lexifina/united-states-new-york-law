@@ -1,5 +1,6 @@
 # Requires energy services companies to provide customers with a consumers bill of rights
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -182,3 +183,4 @@ diately  authorized  and directed to take any and all actions, including
 but not limited to the promulgation of any necessary  guidelines,  prac-
 tices,  policies,  rules  and  regulations,  necessary  to implement the
 provisions of this act on its effective date.
+```
