@@ -1,5 +1,6 @@
 # Relates to disclosures required for certain solicitations by container
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -125,3 +126,4 @@ WHICH ANY PERSON MAY HAVE UNDER ANY OTHER STATUTE OR THE COMMON LAW.
 it  shall have become a law and shall apply to all collection containers
 in place on the effective date of this act and all collection containers
 placed subsequent to the effective date of this act.
+```
