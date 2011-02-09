@@ -1,5 +1,6 @@
 # Authorizes limited licenses to self-service storage companies for the sale of insurance on personal property stored at the facility
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -377,3 +378,4 @@ it shall have become a law; provided, however, effective immediately the
 superintendent of insurance may promulgate  any  rules  and  regulations
 necessary  to  implement  the  provisions  of this act on such effective
 date.
+```
