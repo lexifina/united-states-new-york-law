@@ -1,5 +1,6 @@
 # Relates to open meetings of public bodies
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -49,3 +50,4 @@ WRITTEN COPIES SHALL BE PROVIDED UPON REQUEST TO THOSE IN ATTENDANCE.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD16280-01-0
+```
