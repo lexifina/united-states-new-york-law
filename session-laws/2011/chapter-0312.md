@@ -1,5 +1,6 @@
 # Designates a portion of the state highway system as the "Police Officer Michael J. Califano Memorial Bridge"
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -47,3 +48,4 @@ have become a law.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD11430-03-1
+```
