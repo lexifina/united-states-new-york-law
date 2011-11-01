@@ -1,5 +1,6 @@
 # Establishes the offense of obstruction of governmental duties by means of a bomb, destructive device, explosive, or hazardous substance
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -49,3 +50,4 @@ have become a law.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD05741-11-1
+```
