@@ -1,5 +1,6 @@
 # Permits insurers to make available multiple rating programs for private passenger motor vehicle insurance within the same company
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -51,3 +52,4 @@ have become a law.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD08794-02-1
+```
