@@ -1,5 +1,6 @@
 # Relates to prostitution offenses occurring within one thousand feet of school grounds
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -68,3 +69,4 @@ ZONE" AS DEFINED IN SUBDIVISION TWO OF SECTION 230.03 OF THIS ARTICLE.
   PROMOTING PROSTITUTION IN A SCHOOL ZONE IS A CLASS E FELONY.
   S 3. This act shall take effect on the one hundred twentieth day after
 it shall have become a law.
+```
