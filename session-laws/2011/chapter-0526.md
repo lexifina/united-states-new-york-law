@@ -1,5 +1,6 @@
 # Requires lawn care companies to provide certain information to property owners prior to any commercial lawn application
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -64,3 +65,4 @@ copies of all contracts required pursuant to  subdivision  one  of  this
 section.
   S  2.  This  act  shall take effect on the sixtieth day after it shall
 have become a law.
+```
