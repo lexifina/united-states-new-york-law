@@ -1,5 +1,6 @@
 # Relates to certain notices and stipulations in certain domestic violence actions and proceedings
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -110,3 +111,4 @@ U.S.C. 922.
   S 3. This act shall take effect on the one hundred twentieth day after
 it shall have become a law and shall apply to  crimes  committed  on  or
 after such date.
+```
