@@ -1,5 +1,6 @@
 # Requires insurance coverage for prescription fertility drugs purchased at non-mail order pharmacies to be the same as for prescription fertility drugs purchased at mail order pharmacies
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -69,3 +70,4 @@ id.
   S 5. This act shall take effect on the thirtieth day  after  it  shall
 have  become a law and shall apply to all policies and contracts issued,
 renewed, modified, altered or amended on or after such effective date.
+```
