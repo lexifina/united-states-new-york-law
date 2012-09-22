@@ -1,5 +1,6 @@
 # Authorizes recording officers to accept conveyance of real property presented for recording as electronic records
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -201,3 +202,4 @@ after  it shall have become a law; provided, however that the electronic
 facilitator shall be authorized to promulgate rules, regulations, guide-
 lines, standards and policies to  effectuate  this  act  prior  to  such
 effective date.
+```
