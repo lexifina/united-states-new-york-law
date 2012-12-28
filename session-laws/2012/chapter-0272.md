@@ -1,5 +1,6 @@
 # Establishes seagrass protection act
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -83,3 +84,4 @@ SEAGRASS  PROTECTION  AND  THE  STATUS  OF  SEAGRASS RESTORATION EFFORTS
 AVAILABLE ON THE DEPARTMENT WEBSITE.
   S 2. This act shall take effect on the one hundred fiftieth day  after
 it shall have become a law.
+```
