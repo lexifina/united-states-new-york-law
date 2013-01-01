@@ -1,5 +1,6 @@
 # Authorizes an attorney to attach a lien to awards and settlement proceeds received by his or her client through alternative dispute resolution or settlement
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -74,3 +75,4 @@ enforced  in  the  same  manner  as  a  lien obtained under section four
 hundred seventy-five of this [chapter] ARTICLE.
   S 3. This act shall take effect on the ninetieth day  after  it  shall
 have become a law.
+```
