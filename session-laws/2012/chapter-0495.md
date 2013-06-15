@@ -1,5 +1,6 @@
 # Relates to unclaimed life insurance benefits
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -236,3 +237,4 @@ LATIONS NECESSARY TO IMPLEMENT THE PROVISIONS OF THIS SECTION IN ACCORD-
 ANCE WITH THE PROVISIONS OF THE STATE ADMINISTRATIVE PROCEDURE ACT.
   S 2. This act shall take effect on the one hundred eightieth day after
 it shall have become a law.
+```
