@@ -1,5 +1,6 @@
 # Relates to denial of health insurance claims
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -136,3 +137,4 @@ SOLELY ON A CODING DETERMINATION. NOTHING IN THIS SUBSECTION SHALL APPLY
 TO THOSE INSTANCES IN WHICH THE INSURER OR ORGANIZATION, OR  CORPORATION
 HAS A REASONABLE SUSPICION OF FRAUD OR ABUSE.
   S 5. This act shall take effect July 1, 2013.
+```
