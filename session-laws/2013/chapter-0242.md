@@ -1,5 +1,6 @@
 # Authorizes students and camp attendees to carry and use topical sunscreen products in school with the written permission of their parents
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -65,3 +66,4 @@ UNLICENSED PERSONNEL WHEN DIRECTED TO DO SO BY THE CHILD,  IF  PERMITTED
 BY A PARENT OR GUARDIAN AND AUTHORIZED BY THE CAMP.
   S  3.  This  act shall take effect on the thirtieth day after it shall
 have become a law.
+```
