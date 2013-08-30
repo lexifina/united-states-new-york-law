@@ -1,5 +1,6 @@
 # Relates to financial assistance provided by the Auburn industrial development authority
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -100,3 +101,4 @@ and liabilities thereof vested in or possessed by  the  authority  shall
 thereupon vest in and be possessed by the city of Auburn.
   S  3.  This  act shall take effect on the thirtieth day after it shall
 have become a law.
+```
