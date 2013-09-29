@@ -1,5 +1,6 @@
 # Requires license and renewal applicants to indicate the type of establishment to be operated
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -75,3 +76,4 @@ have become a law; provided, however,  the  addition,  amendment  and/or
 repeal  of  any  rule  or regulation necessary for the implementation of
 this act on its effective date are authorized and directed  to  be  made
 and completed on or before such effective date.
+```
