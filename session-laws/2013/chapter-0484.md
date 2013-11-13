@@ -1,0 +1,54 @@
+# Enacts provisions relating to reduction of positions based upon seniority for sworn members of the division of correction of the Nassau county sheriff's department
+
+```
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                  7125
+
+                       2013-2014 Regular Sessions
+
+                          I N  A S S E M B L Y
+
+                               May 1, 2013
+                               ___________
+
+Introduced by M. of A. ABBATE -- read once and referred to the Committee
+  on Governmental Employees
+
+AN ACT to amend the civil service law, in relation to reduction of posi-
+  tions based upon seniority with an employer
+
+  THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section 1. Section 80 of the civil service law is amended by adding  a
+new subdivision 1-e to read as follows:
+  1-E.  NOTWITHSTANDING  THE  PROVISIONS  OF  SUBDIVISION  ONE  OF  THIS
+SECTION, THE SWORN MEMBERS OF THE DIVISION OF CORRECTION  OF  THE  SHER-
+IFF'S DEPARTMENT OF THE COUNTY OF NASSAU SHALL BE SUBJECT TO THE FOLLOW-
+ING  PROCEDURE. WHERE, BECAUSE OF ECONOMY, CONSOLIDATION OR ABOLITION OF
+FUNCTIONS, CURTAILMENT OF ACTIVITIES  OR  OTHERWISE,  POSITIONS  IN  THE
+COMPETITIVE  CLASS  ARE  ABOLISHED  OR  REDUCED IN RANK OR SALARY GRADE,
+SUSPENSION OR DEMOTION, AS THE CASE MAY BE, AMONG INCUMBENTS HOLDING THE
+SAME OR SIMILAR POSITIONS SHALL BE MADE IN THE INVERSE ORDER OF THE TIME
+SERVED IN THE GRADE OR TITLE IN THE SERVICE OF THE  GOVERNMENTAL  JURIS-
+DICTION  IN  WHICH  SUCH  ABOLITION  OR  REDUCTION  OF POSITIONS OCCURS,
+SUBJECT TO THE PROVISIONS OF SUBDIVISION SEVEN OF SECTION EIGHTY-FIVE OF
+THIS CHAPTER.  PROVIDED, HOWEVER, TIME IN RANK OR GRADE FOR THE PURPOSES
+OF THIS SUBDIVISION SHALL ONLY ACCRUE PROSPECTIVELY FROM  THE  EFFECTIVE
+DATE  OF  THIS  SUBDIVISION, AND WHERE TIME IN RANK AND GRADE FOR TWO OR
+MORE INDIVIDUALS IS IDENTICAL, TIME IN SERVICE SHALL  BE  USED  FOR  THE
+PURPOSES  OF  THIS  PROCEDURE.    NOTWITHSTANDING THE PROVISIONS OF THIS
+SUBDIVISION, HOWEVER, UPON THE  ABOLITION  OR  REDUCTION  OF  POSITIONS,
+THOSE  EMPLOYEES WHO HAVE NOT COMPLETED THEIR PROBATIONARY SERVICE SHALL
+BE SUSPENDED OR DEMOTED, AS THE CASE MAY BE, BEFORE ANY PERMANENT INCUM-
+BENTS, AND AMONG SUCH PROBATIONARY EMPLOYEES THE ORDER OF SUSPENSION  OR
+DEMOTION  SHALL BE DETERMINED AS IF SUCH EMPLOYEES WERE PERMANENT INCUM-
+BENTS.
+  S 2. This act shall take effect immediately.
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD08684-01-3
+```
