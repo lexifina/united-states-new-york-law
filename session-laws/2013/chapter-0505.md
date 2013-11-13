@@ -1,90 +1,116 @@
-# Authorizes certain wholesalers authorized to sell beer at retail for off premises consumption to also sell certain grocery items
+# Exempts the Hopewell Volunteer Fire Department, Inc. from the law requiring that the percentage of non-resident members not exceed 45%
 
 ```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
-                                 5565--A
+                                  4603
 
-                       2011-2012 Regular Sessions
+                       2013-2014 Regular Sessions
 
-                          I N  A S S E M B L Y
+                            I N  S E N A T E
 
-                            February 23, 2011
+                             April 15, 2013
                                ___________
 
-Introduced by M. of A. HEASTIE, MONTESANO, J. MILLER, McDONOUGH, MURRAY,
-  FITZPATRICK,  JAFFEE,  CASTRO, BENEDETTO, CRESPO -- Multi-Sponsored by
-  -- M. of A.   ARROYO,  CROUCH,  GOLDFEDER,  V. LOPEZ,  MORELLE,  MOYA,
-  RAMOS,  P. RIVERA,  RUSSELL,  SIMANOWITZ, SMARDZ, SWEENEY -- read once
-  and referred to the Committee on Economic Development -- reported  and
-  referred  to  the  Committee  on  Codes  -- committee discharged, bill
-  amended, ordered reprinted as amended and recommitted to said  commit-
-  tee
+Introduced  by Sen. NOZZOLIO -- read twice and ordered printed, and when
+  printed to be committed to the Committee on Corporations,  Authorities
+  and Commissions
 
-AN  ACT  to  amend  the  alcoholic  beverage control law, in relation to
-  permitting the holder of a wholesaler's license to sell  certain  food
-  and  seasonal  specialty  items  and  to install and operate automated
-  teller machines
+AN  ACT  to  amend  the  not-for-profit  corporation law, in relation to
+  exempting Hopewell Volunteer Fire Department, Inc. from  the  require-
+  ment  that  the percentage of non-resident fire department members not
+  exceed forty-five percent of the membership
 
   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
 BLY, DO ENACT AS FOLLOWS:
 
-  Section  1. Paragraph (a) of subdivision 1 of section 104 of the alco-
-holic beverage control law, as amended by chapter 223  of  the  laws  of
-2002, is amended to read as follows:
-  (a)  No wholesaler shall be engaged in any other business on the prem-
-ises to be licensed; except that nothing contained in this chapter shall
-(1) prohibit a beer wholesaler from (i) acquiring,  storing  or  selling
-non-alcoholic  snack foods, as defined in paragraph (b) of this subdivi-
-sion, (ii) manufacturing, bottling, storing,  or  selling  non-alcoholic
-carbonated  beverages, (iii) manufacturing, storing or selling non-alco-
-holic non-carbonated soft drinks, mineral waters, spring waters,  drink-
-ing  water, non-taxable malt or cereal beverages, juice drinks, fruit or
-vegetable juices, ice, liquid beverage mixes and dry or frozen  beverage
-mixes, (iv) acquiring, storing or selling wine products, (v) the sale of
-promotional items on such premises, or (vi) the sale of tobacco products
-at  retail  by  wholesalers  who  are  licensed  to  sell beer and other
-products at retail, (2) prohibit a wholesaler authorized  to  sell  wine
-from manufacturing, acquiring or selling wine merchandise, as defined in
+  Section  1.  Subparagraph  3  of  paragraph (c) of section 1402 of the
+not-for-profit corporation law, as amended by chapter 472 of the laws of
+2011, is amended to read as follows:
+  (3) In towns outside of villages and fire districts, the consent of  a
+majority  of  the  members  of the town board to the formation of a fire
+corporation shall constitute an appointment of the persons named in  the
+certificate  of  incorporation  as  town firefighters. Thereafter, other
+eligible persons may be elected as members pursuant to  the  by-laws  of
+the  fire  corporation, but the election of a member must be approved by
+the town board of each town which consented to the formation of the fire
+corporation. Such a person shall be a resident of the  territory  speci-
+fied  in  the  certificate of incorporation or of territory outside such
+boundaries which is afforded fire protection  by  the  fire  corporation
+pursuant  to a contract for fire protection under which a cash consider-
+ation is received by the  corporation  or  for  which  negotiations  for
+renewal  of such a contract are pending. The membership of any volunteer
+member shall terminate when he or she ceases to be a  resident  of  such
+inside  or  outside territory, except that the corporation may authorize
+his or her continued membership where he or she notifies  the  secretary
+of  the  fire  corporation (a) that he or she plans to change his or her
+residence to a territory which is not in such inside or outside territo-
+ry, and (b) that by reason of his or her residence in  the  vicinity  or
+his or her usual occupation he or she will be available to render active
+service as a volunteer firefighter in either such inside or such outside
+territory.  Voting  for  such  authorization  shall  be  pursuant to the
 
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
-                                                           LBD03357-02-2
+                                                           LBD09239-01-3
 
-A. 5565--A                          2
+S. 4603                             2
 
-paragraph  (d) of this subdivision, or (3) prohibit a licensed winery or
-licensed farm winery from engaging in the business of a wine  wholesaler
-for  New  York  state  labeled  wines produced by any licensed winery or
-licensed  farm  winery  or prohibit such wine wholesaler from exercising
-any of its rights pursuant to sections seventy-six and seventy-six-a  of
-this  chapter  provided  that the operation of such beer and wine whole-
-salers business shall be subject to such rules and  regulations  as  the
-liquor  authority may prescribe.  (4) THE SALE OF THE FOLLOWING PRODUCTS
-AT RETAIL SHALL NOT CONSTITUTE ENGAGING IN ANOTHER BUSINESS  WITHIN  THE
-MEANING  OF  THIS  SUBDIVISION:  (I) CANDY, CHEWING GUM AND COUGH DROPS;
-(II) NON-REFRIGERATED SALSA; (III) CIGARETTE  LIGHTERS,  LIGHTER  FLUID,
-MATCHES  AND  ASHTRAYS;  (IV)  BARBECUE  AND PICNIC-RELATED PRODUCTS AND
-SUPPLIES, WHICH SHALL INCLUDE, BUT NOT BE LIMITED TO, CHARCOAL,  GRILLS,
-PROPANE  GAS,  PLASTIC  AND PAPER CUPS; PAPER OR PLASTIC TABLECLOTHS AND
-COOLERS; (V) BEER MAKING AND BREWING SUPPLIES  AND  PUBLICATIONS,  WHICH
-SHALL  INCLUDE,  BUT  NOT BE LIMITED TO, BOOKS, MAGAZINES, EQUIPMENT AND
-INGREDIENTS; (VI) STEINS, MUGS AND OTHER GLASSWARE APPROPRIATE  FOR  THE
-CONSUMPTION OF BEER, MALT BEVERAGES AND WINE PRODUCTS; (VII) ITEMS TYPI-
-CALLY  USED  TO SERVE BEER AND MALT BEVERAGES INCLUDING, BUT NOT LIMITED
-TO, TAPS, KEGERATORS, COZIES AND BEER SOCKS; (VIII)  LEMONS,  LIMES  AND
-ORANGES, PROVIDED THAT NO MORE THAN TWO DOZEN OF EACH SHALL BE DISPLAYED
-AT  ANY  ONE  TIME; (IX) ROCK SALT, ICE AND SNOW MELTING COMPOUNDS, SNOW
-SHOVELS; WINDSHIELD WASHER SOLVENT; FIREWOOD; BEACH UMBRELLAS; SUNGLASS-
-ES AND SUN BLOCK; AND (X) PREPAID TELEPHONE CARDS. (5) THE  INSTALLATION
-AND  OPERATION  OF  A  SINGLE  AUTOMATED TELLER MACHINE IN EACH LICENSED
-PREMISES SHALL NOT CONSTITUTE ENGAGING IN ANOTHER  BUSINESS  WITHIN  THE
-MEANING  OF  THIS  SUBDIVISION.    FOR THE PURPOSES OF THIS SUBDIVISION,
-"AUTOMATED TELLER MACHINE"  MEANS  A  DEVICE  WHICH  IS  LINKED  TO  THE
-ACCOUNTS  AND RECORDS OF A BANKING INSTITUTION AND WHICH ENABLES CONSUM-
-ERS TO CARRY OUT BANKING TRANSACTIONS, INCLUDING  BUT  NOT  LIMITED  TO,
-ACCOUNT  TRANSFERS,  DEPOSITS,  CASH  WITHDRAWALS, BALANCE INQUIRIES AND
-LOAN PAYMENTS.
+by-laws. Such authorization shall not become effective  unless  approved
+by  resolution  of  the  town  board of each town which consented to the
+formation of the corporation. Any membership so continued  shall  termi-
+nate when the member can no longer meet the requirements of this subpar-
+agraph.  A  person  who  cannot  meet the residence requirements of this
+subparagraph may be elected to membership as a volunteer  member  if  by
+reason of his or her residence in the vicinity or his or her usual occu-
+pation  he or she will be available to render active service as a volun-
+teer firefighter in such inside or outside territory.  Voting  for  such
+election  shall  be  pursuant  to  the  by-laws. Such election shall not
+become effective unless approved by resolution of the town board of each
+town which consented to the formation of the corporation.  Such  member-
+ship shall terminate when the member can no longer meet the requirements
+of  this  subparagraph.  The  election or continuance of any person as a
+member shall be deemed to have been approved by the town board  pursuant
+to  this  subparagraph  in the event that no action is taken by the town
+board, either approving or disapproving, within forty days in  the  case
+of  residents  of the territory specified in the certificate of incorpo-
+ration or of outside contract territory, and within seventy days in  the
+case  of all others, after service of written notice of such election or
+continuance of membership shall have been made by the secretary  of  the
+corporation  upon  the  town  clerk,  either  personally or by mail. The
+membership of any volunteer firefighter shall not be continued  pursuant
+to  this  subparagraph,  and  persons who do not reside in the territory
+specified in the certificate of incorporation or in territory  protected
+pursuant  to  a  contract  for  fire  protection shall not be elected to
+membership, if, by so doing, the percentage of such nonresident  members
+in the fire corporation would exceed forty-five per centum of the actual
+membership thereof, provided, however, that the forty-five percent limit
+on non-resident members shall not apply to the membership of the Huguen-
+ot  Fire  Company,  Inc., within the town of Deerpark, Orange county, TO
+MEMBERSHIP OF THE HOPEWELL VOLUNTEER FIRE DEPARTMENT, INC. or to member-
+ship of the fire departments within the town of Fleming, Cayuga  county.
+Nonresidents  of  the territory specified in the certificate of incorpo-
+ration whose volunteer  membership  has  been  authorized  or  continued
+pursuant  to this subparagraph may be elected or appointed to any office
+in the fire corporation and shall have all the powers,  duties,  immuni-
+ties, and privileges of resident volunteer members except a non-resident
+of  this  state  whose  membership  has  been continued pursuant to this
+subparagraph, or who was elected to membership pursuant to this subpara-
+graph, shall not be considered to be performing any  firefighting  duty,
+or  to  be engaged in any firefighting activity, as a member of the fire
+company while he or she is outside of this state unless and until he  or
+she  has  first reported to the officer or firefighter in command of his
+or her fire department, or any company, squad  or  other  unit  thereof,
+engaged or to be engaged in rendering service outside this state, or has
+received  orders or authorization from an officer of the fire department
+or fire company  to  participate  in  or  attend  authorized  activities
+outside of this state in the same manner as resident members of the fire
+company.  A  person shall not be eligible to volunteer membership in any
+other fire corporation or fire company at one time.  The  provisions  of
+this  subparagraph  shall not be deemed to authorize the election or the
+continuance of any person  as  a  member  of  the  corporation  if  such
+election  or continuance of membership shall be contrary to the by-laws,
+rules or regulations of the fire corporation.
   S 2. This act shall take effect immediately.
 ```
