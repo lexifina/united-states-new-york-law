@@ -1,5 +1,6 @@
 # Relates to access to records of the differential response program for child protection assessments or investigations
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -241,3 +242,4 @@ fourteen, forty-three hundred fifty-eight and forty-two  hundred  twelve
 of the education law.
   S 7. This act shall take effect immediately; provided that section six
 of this act shall take effect January 1, 2014.
+```
