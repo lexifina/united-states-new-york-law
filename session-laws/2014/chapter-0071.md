@@ -1,5 +1,6 @@
 # Authorizes health care professionals licensed in other jurisdictions and appointed by World Triathlon Corporation to practice in this state at a triathlon
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -44,3 +45,4 @@ deemed repealed July 28, 2014.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD13455-01-4
+```
