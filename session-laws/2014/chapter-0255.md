@@ -1,5 +1,6 @@
 # Relates to semi-annual reports by police agencies on missing children and vulnerable adults
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -50,3 +51,4 @@ mentation of this act on its effective date.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD02289-05-4
+```
