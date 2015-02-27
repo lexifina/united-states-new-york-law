@@ -1,5 +1,6 @@
 # Authorizes schools to administer epinephrine auto-injectors in the event of an emergency
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -72,3 +73,4 @@ it  shall  have become a law. Effective immediately, the commissioner of
 health, in consultation with the commissioner of education, may  promul-
 gate  any  rule or regulation necessary for the timely implementation of
 this act on its effective date.
+```
