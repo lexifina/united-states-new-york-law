@@ -1,5 +1,6 @@
 # Relates to certificates of insurance
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -159,3 +160,4 @@ REGULATIONS AS  HE  OR  SHE  CONSIDERS  APPROPRIATE  TO  CARRY  OUT  THE
 PROVISIONS OF THIS ARTICLE.
   S  2.  This  act shall take effect on the ninetieth day after it shall
 have become a law.
+```
