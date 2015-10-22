@@ -1,5 +1,6 @@
 # Provides clarification on determining the expiration date of an order of protection issued in relation to a family offense
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -107,3 +108,4 @@ paragraph of subdivision 5 of section 530.12 and the  opening  paragraph
 of subdivision 4 of section 530.13 of the criminal procedure law made by
 sections one and two of this act shall not affect the expiration of such
 paragraphs and shall be deemed to expire therewith.
+```
