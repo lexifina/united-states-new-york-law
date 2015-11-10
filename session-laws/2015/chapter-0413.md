@@ -1,0 +1,70 @@
+# Relates to quarterly claim reports for certain disaster assistance
+
+```
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                 4694--A
+
+                       2015-2016 Regular Sessions
+
+                            I N  S E N A T E
+
+                              April 8, 2015
+                               ___________
+
+Introduced  by Sens. CROCI, BOYLE, HANNON, LAVALLE, MARCELLINO, MARTINS,
+  SKELOS, VENDITTO -- read twice and ordered printed, and  when  printed
+  to  be  committed  to the Committee on Veterans, Homeland Security and
+  Military Affairs -- reported favorably from said committee and commit-
+  ted to the Committee on Finance -- committee discharged, bill amended,
+  ordered reprinted as amended and recommitted to said committee
+
+AN ACT to amend the  executive  law,  in  relation  to  quarterly  claim
+  reports  for certain disaster assistance; and providing for the repeal
+  of such provisions upon expiration thereof
+
+  THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section  1.  The executive law is amended by adding a new section 29-k
+to read as follows:
+  S 29-K. QUARTERLY CLAIM REPORTS. 1. THE OFFICE  OF  THE  GOVERNOR,  IN
+COOPERATION  WITH  THE  COMMISSIONER  OF HOMELAND SECURITY AND EMERGENCY
+SERVICES, AND THE EXECUTIVE DIRECTOR OF THE GOVERNOR'S OFFICE  OF  STORM
+RECOVERY,  SHALL  PRODUCE  A  QUARTERLY  REPORT,  WHICH SHALL DETAIL THE
+CLAIMS, AND STATUS OF ALL SUCH  CLAIMS,  FOR  DISASTER  ASSISTANCE,  AND
+WHICH ARE PRESENTLY PENDING BEFORE, OR BEING ASSISTED BY, THE GOVERNOR'S
+OFFICE  OF  STORM  RECOVERY  AND/OR THE NEW YORK RISING COMMUNITY RECON-
+STRUCTION PLANS PROGRAM. THE REPORT SHALL FURTHER DETAIL ALL THE  ACTIV-
+ITIES  DURING  THE  PREVIOUS  MONTHS  OF  THE GOVERNOR'S OFFICE OF STORM
+RECOVERY AND THE NEW YORK RISING COMMUNITY RECONSTRUCTION PLANS PROGRAM.
+THE FIRST REPORT REQUIRED UNDER THIS SUBDIVISION SHALL BE  DELIVERED  BY
+DECEMBER  FIRST,  TWO  THOUSAND FIFTEEN, WITH NEW, UPDATED REPORTS BEING
+DELIVERED ON EACH FIRST DAY OF EVERY THIRD MONTH THEREAFTER. THE  REPORT
+SHALL  BE  PROVIDED  TO  THE  TEMPORARY PRESIDENT OF THE SENATE, AND THE
+SPEAKER OF THE ASSEMBLY.
+  2. AFTER THE DELIVERY OF EACH REPORT REQUIRED BY  SUBDIVISION  ONE  OF
+THIS  SECTION,  AND  AFTER  ITS  DELIVERY  TO  THE PERSONS IDENTIFIED TO
+RECEIVE SUCH REPORT, THE GOVERNOR, THE COMMISSIONER OF HOMELAND SECURITY
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD10285-03-5
+
+S. 4694--A                          2
+
+AND EMERGENCY SERVICES, AND THE EXECUTIVE  DIRECTOR  OF  THE  GOVERNOR'S
+OFFICE  OF  STORM  RECOVERY,  AS WELL AS THE OFFICES AND DIVISIONS UNDER
+THEIR DIRECTION, SHALL PROVIDE TO SUCH PERSONS ENTITLED TO  RECEIVE  THE
+REPORTS  REQUIRED  BY SUBDIVISION ONE OF THIS SECTION, ANY AND ALL ADDI-
+TIONAL REASONABLY AVAILABLE INFORMATION SUCH PERSONS MAY  REQUEST,  WITH
+RESPECT  TO  ANY  ISSUE  CONCERNING THE CLAIMS, THE STATUS OF ALL CLAIMS
+DETAILED IN SUCH REPORT PENDING BEFORE, OR BEING ASSISTED BY, THE GOVER-
+NOR'S OFFICE OF STORM RECOVERY AND THE NEW YORK RISING COMMUNITY  RECON-
+STRUCTION  PLANS PROGRAM, OR CONCERNING THE ACTIVITIES OF THE GOVERNOR'S
+OFFICE OF STORM RECOVERY AND/OR THE NEW  YORK  RISING  COMMUNITY  RECON-
+STRUCTION PLANS PROGRAM.
+  S  2.  This  act shall take effect immediately and shall expire and be
+deemed repealed December 2, 2019.
+```
