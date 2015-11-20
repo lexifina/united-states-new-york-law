@@ -1,0 +1,55 @@
+# Relates to a license to sell liquor at retail for consumption on certain premises
+
+```
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                  7331
+
+                       2015-2016 Regular Sessions
+
+                          I N  A S S E M B L Y
+
+                               May 6, 2015
+                               ___________
+
+Introduced  by  M.  of A. SCHIMMINGER, RYAN -- read once and referred to
+  the Committee on Economic Development
+
+AN ACT to amend the alcoholic beverage control law,  in  relation  to  a
+  license to sell liquor at retail for consumption on certain premises
+
+  THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section 1. Subdivision 7 of  section  64  of  the  alcoholic  beverage
+control  law  is  amended  by  adding  a  new paragraph (e-7) to read as
+follows:
+  (E-7) NOTWITHSTANDING THE PROVISIONS OF PARAGRAPH (A) OF THIS SUBDIVI-
+SION, THE AUTHORITY MAY ISSUE A RETAIL LICENSE FOR ON-PREMISES  CONSUMP-
+TION  FOR A PREMISES WHICH SHALL BE LOCATED WITHIN TWO HUNDRED FEET OF A
+BUILDING OCCUPIED AS A CHURCH, SYNAGOGUE  OR  OTHER  PLACE  OF  WORSHIP,
+PROVIDED  SUCH  PREMISES  CONSTITUTE  A PREMISES FOR THE SALE OF FOOD OR
+BEVERAGES AT RETAIL FOR CONSUMPTION ON THE PREMISES LOCATED WHOLLY WITH-
+IN THE BOUNDARIES OF THE  COUNTY  OF  ERIE,  BOUNDED  AND  DESCRIBED  AS
+FOLLOWS:
+  ALL  THAT CERTAIN PLOT, PIECE OR PARCEL OF LAND SITUATE IN THE CITY OF
+BUFFALO, COUNTY OF ERIE AND STATE OF NEW YORK, BEING PART OF LOT NO. 77,
+TOWNSHIP 11, RANGE 8 OF THE HOLLAND LAND COMPANY'S SURVEY,  AND  FURTHER
+DISTINGUISHED AS PARTS OF SUBDIVISION LOTS 1 AND 2 IN BLOCK "D" AS SHOWN
+ON A MAP FILED IN THE ERIE COUNTY CLERK'S OFFICE UNDER COVER NO. 781 AND
+MORE PARTICULARLY BOUNDED AND DESCRIBED AS FOLLOWS:
+  BEGINNING AT THE POINT OF INTERSECTION OF THE NORTHERLY LINE OF HERTEL
+AVENUE  AS  NOW LAID OUT 100 FEET WIDE WITH THE EASTERLY LINE OF SARANAC
+AVENUE; THENCE NORTHERLY ALONG THE EASTERLY LINE OF SARANAC  AVENUE  120
+FEET;  THENCE  EASTERLY  PARALLEL  WITH  HERTEL  AVENUE 100 FEET; THENCE
+SOUTHERLY PARALLEL WITH SARANAC AVENUE AND ALONG THE  EASTERLY  LINE  OF
+SAID SUBDIVISION LOT NO. 2, A DISTANCE OF 120 FEET TO THE NORTHERLY LINE
+OF  HERTEL  AVENUE; THENCE WESTERLY ALONG SAID LINE OF HERTEL AVENUE 100
+FEET TO THE POINT OF BEGINNING.
+  S 2. This act shall take effect immediately.
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD09824-01-5
+```
