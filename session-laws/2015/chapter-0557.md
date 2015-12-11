@@ -1,0 +1,58 @@
+# Requires pet dealers to provide recommendations on the care of small animals
+
+S T A T E   O F   N E W   Y O R K
+________________________________________________________________________
+
+                                  5946
+
+                       2015-2016 Regular Sessions
+
+                            I N  S E N A T E
+
+                              June 12, 2015
+                               ___________
+
+Introduced  by  Sen.  AVELLA -- read twice and ordered printed, and when
+  printed to be committed to the Committee on Rules
+
+AN ACT to amend the general business law, in relation to  requiring  pet
+  dealers to provide instructions on the care of small animals
+
+  THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+BLY, DO ENACT AS FOLLOWS:
+
+  Section 1. The general business law is amended by adding a new section
+391-t to read as follows:
+  S 391-T. SALE OF SMALL ANIMALS; INSTRUCTIONS ON CARE. 1.  AS  USED  IN
+THIS  SECTION,  A  "SMALL ANIMAL" SHALL MEAN ANY SMALL MAMMAL, EXCLUDING
+DOGS OR CATS, INCLUDING  BUT  NOT  LIMITED  TO,  HAMSTERS,  CHINCHILLAS,
+GUINEA  PIGS, GERBILS, RABBITS, MICE, RATS, FERRETS AND ANY SMALL AMPHI-
+BIANS OR REPTILES, INCLUDING  BUT  NOT  LIMITED  TO  FROGS,  SNAKES  AND
+LIZARDS.
+  2.  EVERY  PET DEALER, AS DEFINED IN SECTION FOUR HUNDRED OF THE AGRI-
+CULTURE AND MARKETS LAW, AS  WELL  AS  ANY  RETAILER  THAT  SELLS  SMALL
+ANIMALS  TO  THE  PUBLIC, SHALL DELIVER OR PROVIDE DIGITAL ACCESS TO THE
+PURCHASER OF A SMALL ANIMAL, AT THE TIME OF SALE, GENERAL WRITTEN RECOM-
+MENDATIONS FOR THE GENERALLY ACCEPTED CARE OF THE CLASS  OF  SUCH  SMALL
+ANIMAL,  OBTAINED  FROM  SOURCES INCLUDING BUT NOT LIMITED TO A STATE OR
+NATIONAL: PROFESSIONAL ASSOCIATION ESTABLISHED TO FURTHER THE VETERINARY
+PROFESSIONS; ASSOCIATION ESTABLISHED FOR THE PRESERVATION  AND  CARE  OF
+REPTILES;  OR  PET  INDUSTRY  ORGANIZATION  REPRESENTING  PET RETAILERS,
+INCLUDING INFORMATION ON HOUSING,  EQUIPMENT,  SANITATION,  ENVIRONMENT,
+FEEDING AND WATERING, HANDLING, AND VETERINARY CARE. THIS WRITTEN INFOR-
+MATION  SHALL BE IN A FORM DETERMINED BY THE COMMISSIONER OF THE DEPART-
+MENT OF AGRICULTURE AND MARKETS.
+  3. THIS SECTION SHALL NOT APPLY TO THE SALE OF SMALL ANIMALS THAT  ARE
+EXPRESSLY SOLD AS FEEDER ANIMALS.
+
+ EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                      [ ] is old law to be omitted.
+                                                           LBD08958-11-5
+
+S. 5946                             2
+
+  4.  THE  PET DEALER OR RETAILER THAT SELLS SMALL ANIMALS TO THE PUBLIC
+SHALL FILE A COPY OF THE WRITTEN INSTRUCTIONS ON CARE ANNUALLY WITH  THE
+DEPARTMENT OF AGRICULTURE AND MARKETS.
+  S  2.  This  act shall take effect on the ninetieth day after it shall
+have become a law.
