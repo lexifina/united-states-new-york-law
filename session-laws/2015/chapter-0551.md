@@ -1,419 +1,404 @@
-# Requires the licensure of mold assessment and remediation specialists and sets minimum work standards for mold assessment and remediation specialists
+# Relates to the Peconic Bay Community Preservation Fund
 
 ```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
-                                 3667--D
-    Cal. No. 1110
+    S. 5324                                                  A. 7471
 
-                       2013-2014 Regular Sessions
+                       2015-2016 Regular Sessions
 
-                            I N  S E N A T E
+                      S E N A T E - A S S E M B L Y
 
-                            February 8, 2013
+                              May 13, 2015
                                ___________
 
-Introduced  by  Sens. SAVINO, CARLUCCI, GIPSON, KLEIN, SMITH, VALESKY --
-  read twice and ordered printed, and when printed to  be  committed  to
-  the  Committee  on  Consumer  Protection -- committee discharged, bill
-  amended, ordered reprinted as amended and recommitted to said  commit-
-  tee  -- recommitted to the Committee on Consumer Protection in accord-
-  ance with Senate Rule 6, sec. 8 -- committee discharged and said  bill
-  committed  to  the  Committee  on Rules -- ordered to a third reading,
-  amended and ordered reprinted, retaining its place  in  the  order  of
-  third  reading  --  again amended and ordered reprinted, retaining its
-  place in the order of third  reading  --  again  amended  and  ordered
-  reprinted, retaining its place in the order of third reading
+IN SENATE -- Introduced by Sen. LAVALLE -- read twice and ordered print-
+  ed, and when printed to be committed to the Committee on Local Govern-
+  ment
 
-AN ACT to amend the labor law, in relation to requiring the licensure of
-  mold  assessment  and remediation specialists and setting minimum work
-  standards for mold assessment  and  remediation  specialists;  and  to
-  amend  the state finance law, in relation to enacting the mold assess-
-  ment and remediation account
+IN  ASSEMBLY  -- Introduced by M. of A. THIELE -- read once and referred
+  to the Committee on Local Governments
+
+AN ACT to amend the town law, in relation to the Peconic  Bay  community
+  preservation  fund  and  chapter  114 of the laws of 1998 amending the
+  town law and other laws relating to authorizing certain towns  in  the
+  Peconic  Bay  region  to  establish  community  preservation funds, in
+  relation to extending the effective date thereof
 
   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
 BLY, DO ENACT AS FOLLOWS:
 
-  Section 1. The labor law is amended by adding a new article 32 to read
-as follows:
-                                ARTICLE 32
-        LICENSING OF MOLD INSPECTION, ASSESSMENT AND REMEDIATION
-                 SPECIALISTS AND MINIMUM WORK STANDARDS
-
-  TITLE  1.  LICENSING  OF  MOLD  INSPECTION, ASSESSMENT AND REMEDIATION
-             SPECIALISTS AND MINIMUM WORK STANDARDS (SECS. 930-940.)
-        2. MINIMUM WORK STANDARDS FOR THE CONDUCT  OF  MOLD  ASSESSMENTS
-             AND REMEDIATION BY LICENSED PERSONS (SECS. 945-948.)
-
+  Section  1. Section 64-e of the town law, as amended by chapter 373 of
+the laws of 2008, subdivision 3 as amended by chapter 330 of the laws of
+2011 and subdivision 4 as amended by chapter 423 of the laws of 2013, is
+amended to read as follows:
+  S 64-e. Peconic Bay region community preservation funds. 1. As used in
+this section, the following words and terms  shall  have  the  following
+meanings:
+  (a)  "Peconic  Bay region" means the towns of East Hampton, Riverhead,
+Shelter Island, Southampton and Southold.
+  (b) "Community  preservation"  shall  mean  and  include  any  of  the
+purposes outlined in subdivision four of this section.
+  (c)  "Board" means the advisory board required pursuant to subdivision
+five of this section.
+  (d) "Fund" means the community preservation fund created  pursuant  to
+subdivision two of this section.
+  (E)  "WATER  QUALITY IMPROVEMENT PROJECT" MEANS: (1) WASTEWATER TREAT-
+MENT IMPROVEMENT PROJECTS; (2) NON-POINT SOURCE  ABATEMENT  AND  CONTROL
+PROGRAM  PROJECTS DEVELOPED PURSUANT TO SECTION ELEVEN-B OF THE SOIL AND
 
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
-                                                           LBD08634-10-4
+                                                           LBD07111-02-5
 
-S. 3667--D                          2
+S. 5324                             2                            A. 7471
 
-                                 TITLE 1
-        LICENSING OF MOLD INSPECTION, ASSESSMENT AND REMEDIATION
-                 SPECIALISTS AND MINIMUM WORK STANDARDS
-SECTION 930. DEFINITIONS.
-        931. LICENSING REQUIREMENTS.
-        932. LICENSE; PROCEDURE.
-        933. EXEMPTIONS.
-        934. LICENSE ISSUANCE AND RENEWAL.
-        935. PRACTICE BY LICENSE HOLDER.
-        936. LICENSEE DUTIES; PROHIBITED ACTIVITIES.
-        937. CIVIL PENALTIES AND REVOCATION.
-        938. DENIAL OF LICENSE; COMPLAINTS; NOTICE OF HEARING.
-        939. JUDICIAL REVIEW.
-        940. RULEMAKING AUTHORITY.
-  S 930. DEFINITIONS. AS USED IN THIS ARTICLE: 1. "DEPARTMENT" MEANS THE
-DEPARTMENT OF LABOR.
-  2. "MOLD" MEANS INDOOR MOLD GROWTH CAPABLE OF CREATING TOXINS THAT CAN
-CAUSE  PULMONARY,  RESPIRATORY,  NEUROLOGICAL  OR  OTHER MAJOR ILLNESSES
-AFTER MINIMAL EXPOSURE, AS SUCH EXPOSURE IS DEFINED BY THE ENVIRONMENTAL
-PROTECTION AGENCY, CENTERS FOR DISEASE CONTROL AND PREVENTION,  NATIONAL
-INSTITUTE  OF HEALTH, OR OTHER FEDERAL, STATE, OR LOCAL AGENCY ORGANIZED
-TO STUDY AND/OR PROTECT HUMAN HEALTH.
-  3. "MOLD REMEDIATION" MEANS CONDUCTING THE BUSINESS OF REMOVAL, CLEAN-
-ING, SANITIZING, OR SURFACE DISINFECTION OF MOLD, MOLD CONTAINMENT,  AND
-WASTE  HANDLING  OF MOLD AND MATERIALS USED TO REMOVE MOLD FROM SURFACES
-BY A BUSINESS ENTERPRISE, INCLUDING BUT NOT LIMITED TO, SOLE PROPRIETOR-
-SHIPS. MOLD REMEDIATION FOR THE  PURPOSES  OF  THIS  ARTICLE  SHALL  NOT
-INCLUDE  REMEDIATION  OF  THE UNDERLYING SOURCES OF MOISTURE THAT MAY BE
-THE CAUSE OF MOLD THAT REQUIRES EXPERTISE NOT SPECIFIC TO  ACTS  AUTHOR-
-IZED UNDER THIS ARTICLE.
-  4. "MOLD ASSESSMENT" MEANS AN INSPECTION OR ASSESSMENT OF REAL PROPER-
-TY  THAT  IS DESIGNED TO DISCOVER INDOOR MOLD GROWTH, TOXIC MOLD GROWTH,
-CONDITIONS THAT FACILITATE INDOOR MOLD GROWTH AND/OR INDICIA  OF  CONDI-
-TIONS THAT ARE LIKELY TO FACILITATE INDOOR MOLD GROWTH.
-  5. "MOLD ABATEMENT" MEANS THE ACT OF REMOVAL, CLEANING, SANITIZING, OR
-SURFACE  DISINFECTION  OF  MOLD, MOLD CONTAINMENT, AND WASTE HANDLING OF
-MOLD AND MATERIALS USED TO REMOVE MOLD FROM SURFACES BY AN INDIVIDUAL.
-  6. "COMMISSIONER" MEANS THE COMMISSIONER OF THE DEPARTMENT OF LABOR.
-  S 931. LICENSING  REQUIREMENTS.  1.  IT  SHALL  BE  UNLAWFUL  FOR  ANY
-CONTRACTOR  TO  ENGAGE IN MOLD ASSESSMENT, OR TO ADVERTISE OR HOLD THEM-
-SELVES OUT AS A MOLD ASSESSMENT CONTRACTOR UNLESS SUCH CONTRACTOR HAS  A
-VALID MOLD ASSESSMENT LICENSE ISSUED BY THE COMMISSIONER.
-  2.  IT  SHALL BE UNLAWFUL FOR ANY CONTRACTOR TO ENGAGE IN MOLD REMEDI-
-ATION, OR TO ADVERTISE OR HOLD THEMSELVES  OUT  AS  A  MOLD  REMEDIATION
-CONTRACTOR  UNLESS  SUCH CONTRACTOR HAS A VALID MOLD REMEDIATION LICENSE
-ISSUED BY THE COMMISSIONER.
-  3. IT SHALL BE UNLAWFUL FOR ANY INDIVIDUAL TO ENGAGE IN MOLD ABATEMENT
-OR TO ADVERTISE OR HOLD THEMSELVES OUT AS A MOLD ABATEMENT WORKER UNLESS
-SUCH INDIVIDUAL HAS A VALID MOLD ABATER'S LICENSE ISSUED BY THE  COMMIS-
-SIONER.
-  4.  A COPY OF A VALID MOLD ASSESSMENT OR MOLD REMEDIATION LICENSE MUST
-BE CONSPICUOUSLY DISPLAYED AT THE WORK SITE ON A MOLD PROJECT.
-  5. (A) NOTHING IN THIS ARTICLE SHALL PROHIBIT ANY DESIGN  PROFESSIONAL
-LICENSED  PURSUANT  TO  TITLE EIGHT OF THE EDUCATION LAW FROM PERFORMING
-MOLD INSPECTION, ASSESSMENT, REMEDIATION AND/OR ABATEMENT TASKS OR FUNC-
-TIONS IF THE PERSON IS ACTING WITHIN THE SCOPE OF HIS OR  HER  PRACTICE,
+WATER CONSERVATION DISTRICTS LAW, TITLE 14 OF ARTICLE 17 OF THE ENVIRON-
+MENTAL CONSERVATION LAW, SECTION  1455B  OF  THE  FEDERAL  COASTAL  ZONE
+MANAGEMENT  ACT,  OR ARTICLE FORTY-TWO OF THE EXECUTIVE LAW; (3) AQUATIC
+HABITAT RESTORATION PROJECTS; (4) POLLUTION PREVENTION PROJECTS, AND (5)
+THE OPERATION OF THE PECONIC BAY NATIONAL ESTUARY PROGRAM, AS DESIGNATED
+BY  THE  UNITED  STATES  ENVIRONMENTAL  PROTECTION AGENCY. SUCH PROJECTS
+SHALL HAVE AS THEIR PURPOSE THE IMPROVEMENT OF EXISTING WATER QUALITY TO
+MEET EXISTING SPECIFIC WATER QUALITY STANDARDS. PROJECTS WHICH HAVE AS A
+PURPOSE TO PERMIT OR ACCOMMODATE NEW GROWTH SHALL NOT BE INCLUDED WITHIN
+THIS DEFINITION.
+  (F) "WASTEWATER TREATMENT IMPROVEMENT  PROJECT"  MEANS  THE  PLANNING,
+DESIGN, CONSTRUCTION, ACQUISITION, ENLARGEMENT, EXTENSION, OR ALTERATION
+OF  A  WASTEWATER TREATMENT FACILITY, INCLUDING ALTERNATIVE SYSTEMS TO A
+SEWAGE TREATMENT PLANT OR TRADITIONAL SEPTIC SYSTEM, TO TREAT,  NEUTRAL-
+IZE, STABILIZE, ELIMINATE OR PARTIALLY ELIMINATE SEWAGE OR REDUCE POLLU-
+TANTS  IN  TREATMENT  FACILITY  EFFLUENT,  INCLUDING  PERMANENT OR PILOT
+DEMONSTRATION WASTEWATER TREATMENT PROJECTS, OR EQUIPMENT OR FURNISHINGS
+THEREOF. STORMWATER COLLECTING SYSTEMS AND VESSEL PUMPOUT STATIONS SHALL
+ALSO BE INCLUDED WITHIN  THE  DEFINITION  OF  A  WASTEWATER  IMPROVEMENT
+PROJECT.
+  (G)  "AQUATIC HABITAT RESTORATION PROJECT" MEANS THE PLANNING, DESIGN,
+CONSTRUCTION, MANAGEMENT, MAINTENANCE,  RECONSTRUCTION,  REVITALIZATION,
+OR  REJUVENATION  ACTIVITIES  INTENDED TO IMPROVE WATERS OF THE STATE OF
+ECOLOGICAL SIGNIFICANCE OR ANY PART THEREOF, INCLUDING, BUT NOT  LIMITED
+TO  PONDS,  BOGS,  WETLANDS, BAYS, SOUNDS, STREAMS, RIVERS, OR LAKES AND
+SHORELINES THEREOF, TO SUPPORT A SPAWNING, NURSERY, WINTERING,  MIGRATO-
+RY,  NESTING,  BREEDING,  FEEDING,  OR FORAGING ENVIRONMENT FOR FISH AND
+WILDLIFE AND OTHER BIOTA.
+  (H)  "POLLUTION  PREVENTION  PROJECT"  MEANS  THE  PLANNING,   DESIGN,
+CONSTRUCTION,  IMPROVEMENT,  MAINTENANCE  OR  ACQUISITION OF FACILITIES,
+PRODUCTION PROCESSES, EQUIPMENT OR BUILDINGS OWNED OR OPERATED BY  MUNI-
+CIPALITIES  FOR  THE  REDUCTION, AVOIDANCE, OR ELIMINATION OF THE USE OF
+TOXIC OR HAZARDOUS SUBSTANCES OR THE GENERATION OF  SUCH  SUBSTANCES  OR
+POLLUTANTS  SO  AS  TO REDUCE RISKS TO PUBLIC HEALTH OR THE ENVIRONMENT,
+INCLUDING  CHANGES  IN  PRODUCTION  PROCESSES  OR  RAW  MATERIALS;  SUCH
+PROJECTS  SHALL  NOT  INCLUDE  INCINERATION, TRANSFER FROM ONE MEDIUM OF
+RELEASE OR DISCHARGE TO ANOTHER MEDIUM,  OFF-SITE  OR  OUT-OF-PRODUCTION
+RECYCLING, END-OF-PIPE TREATMENT OR POLLUTION CONTROL.
+  (I)  "STORMWATER  COLLECTING SYSTEM" MEANS SYSTEMS OF CONDUITS AND ALL
+OTHER  CONSTRUCTION,  DEVICES,  AND  APPLIANCES   APPURTENANT   THERETO,
+DESIGNED  AND  USED  TO  COLLECT AND CARRY STORMWATER AND SURFACE WATER,
+STREET WASH, AND OTHER WASH AND DRAINAGE WATERS TO A  POINT  SOURCE  FOR
+DISCHARGE.
+  (J) "VESSEL PUMPOUT STATION" MEANS A PROJECT FOR THE PLANNING, DESIGN,
+ACQUISITION OR CONSTRUCTION OF A PERMANENT OR PORTABLE DEVICE CAPABLE OF
+REMOVING HUMAN SEWAGE FROM A MARINE HOLDING TANK.
+  2.  The town board of any town in the Peconic Bay region is authorized
+to establish by local law a community preservation fund pursuant to  the
+provisions  of this section. Deposits into the fund may include revenues
+of the local government from whatever source and  shall  include,  at  a
+minimum, all revenues from a tax imposed upon the transfer of real prop-
+erty  interests in such town pursuant to article thirty-one-D of the tax
+law. The fund shall also be authorized  to  accept  gifts  of  any  such
+interests in land or of funds. Interest accrued by monies deposited into
+the  fund shall be credited to the fund. In no event shall monies depos-
+ited in the fund be transferred to any other account. Nothing  contained
 
-S. 3667--D                          3
+S. 5324                             3                            A. 7471
 
-OR  REQUIRE THE DESIGN PROFESSIONAL TO OBTAIN A LICENSE UNDER THIS ARTI-
-CLE FOR SUCH MOLD INSPECTION, ASSESSMENT  REMEDIATION  AND/OR  ABATEMENT
-TASKS OR FUNCTIONS.
-  (B)  NOTHING  IN  THIS  ARTICLE  SHALL  MEAN  THAT  ANY INDIVIDUAL NOT
-LICENSED PURSUANT TO TITLE EIGHT OF THE EDUCATION LAW MAY PERFORM  TASKS
-OR  FUNCTIONS  LIMITED TO THE SCOPE OF PRACTICE OF A DESIGN PROFESSIONAL
-UNDER SUCH TITLE.
-  S 932. LICENSE; PROCEDURE. 1. THE COMMISSIONER SHALL ESTABLISH MINIMUM
-QUALIFICATIONS FOR LICENSING.
-  2. APPLICATIONS FOR LICENSES AND RENEWAL LICENSES SHALL  BE  SUBMITTED
-TO  THE DEPARTMENT IN WRITING ON FORMS FURNISHED BY THE COMMISSIONER AND
-SHALL CONTAIN THE INFORMATION SET FORTH IN THIS SECTION AS WELL  AS  ANY
-ADDITIONAL INFORMATION THAT THE COMMISSIONER MAY REQUIRE.
-  3.  AN  APPLICANT  FOR A LICENSE TO PERFORM MOLD ASSESSMENT SHALL MEET
-THE FOLLOWING MINIMUM REQUIREMENTS:
-  (A) BE EIGHTEEN YEARS OF AGE OR OLDER;
-  (B) HAVE SATISFACTORILY COMPLETED  DEPARTMENT  APPROVED  COURSE  WORK,
-INCLUDING   TRAINING  ON  THE  APPROPRIATE  USE  AND  CARE  OF  PERSONAL
-PROTECTION EQUIPMENT AS APPROVED BY THE COMMISSIONER OF  THE  DEPARTMENT
-OF HEALTH; AND
-  (C)  PAID  THE APPROPRIATE FEES AS PROVIDED IN SUBDIVISION SIX OF THIS
-SECTION; AND
-  4. AN APPLICANT FOR A LICENSE TO PERFORM MOLD REMEDIATION  SHALL  MEET
-THE FOLLOWING MINIMUM REQUIREMENTS:
-  (A) BE EIGHTEEN YEARS OF AGE OR OLDER;
-  (B)  HAVE  SATISFACTORILY  COMPLETED  DEPARTMENT APPROVED COURSE WORK,
-INCLUDING  TRAINING  ON  THE  APPROPRIATE  USE  AND  CARE  OF   PERSONAL
-PROTECTION  EQUIPMENT  AS APPROVED BY THE COMMISSIONER OF THE DEPARTMENT
-OF HEALTH;
-  (C) PAID THE APPROPRIATE FEES AS PROVIDED IN SUBDIVISION SIX  OF  THIS
-SECTION; AND
-  (D)  SUBMITTED INSURANCE CERTIFICATES EVIDENCING WORKERS' COMPENSATION
-COVERAGE, IF REQUIRED, AND LIABILITY INSURANCE OF AT LEAST  FIFTY  THOU-
-SAND  DOLLARS.    AN APPLICANT FOR A LICENSE TO PERFORM MOLD REMEDIATION
-SHALL FURNISH THE DEPARTMENT WITH A FINANCIAL STATEMENT, PREPARED BY  AN
-INDEPENDENT  AUDITOR OR ACCOUNTANT AND SIGNED BY THE APPLICANT AND AUDI-
-TOR BEFORE A NOTARY PUBLIC, STATING THE ASSETS OF THE APPLICANT,  TO  BE
-USED  BY THE DEPARTMENT TO DETERMINE THE FINANCIAL RESPONSIBILITY OF THE
-APPLICANT TO PERFORM MOLD REMEDIATION SERVICES.
-  5. AN APPLICANT FOR A LICENSE TO PERFORM MOLD ABATEMENT SHALL MEET THE
-FOLLOWING MINIMUM REQUIREMENTS:
-  (A) BE EIGHTEEN YEARS OF AGE OR OLDER;
-  (B) HAVE SATISFACTORILY COMPLETED  DEPARTMENT  APPROVED  COURSE  WORK,
-INCLUDING   TRAINING  ON  THE  APPROPRIATE  USE  AND  CARE  OF  PERSONAL
-PROTECTION EQUIPMENT AS APPROVED BY THE COMMISSIONER OF  THE  DEPARTMENT
-OF HEALTH; AND
-  (C)  PAID  THE APPROPRIATE FEES AS PROVIDED IN SUBDIVISION SIX OF THIS
-SECTION; AND
-  6. THE DEPARTMENT SHALL CHARGE AND COLLECT THE  FOLLOWING  FEES  WHICH
-SHALL ACCOMPANY EACH APPLICATION:
-  (A)  A FEE FOR AN INITIAL APPLICATION FOR A LICENSE, NOT TO EXCEED ONE
-HUNDRED DOLLARS; AND
-  (B) A FEE FOR RENEWAL OF A LICENSE, NOT TO EXCEED ONE HUNDRED DOLLARS.
-  S 933. EXEMPTIONS. THE FOLLOWING PERSONS  SHALL  NOT  BE  REQUIRED  TO
-OBTAIN  A  LICENSE  AS  PROVIDED  IN THIS TITLE IN ORDER TO PERFORM MOLD
-ASSESSMENT OR REMEDIATION:
+in  this section shall be construed to prevent the financing in whole or
+in part, pursuant to the local finance law, of any acquisition OR  WATER
+QUALITY  IMPROVEMENT PROJECT authorized pursuant to this section. Monies
+from  the  fund may be utilized to repay any indebtedness or obligations
+incurred pursuant to the local finance law consistent with  effectuating
+the  purposes  of  this section. Where a town finances an acquisition OR
+WATER QUALITY IMPROVEMENT PROJECT, in whole, or in part, pursuant to the
+local finance law, the resolution authorizing such indebtedness shall be
+accompanied by a report from the town supervisor demonstrating how  said
+indebtedness  will  be  repaid by the fund. Said report shall include an
+estimate of projected revenues of the fund during the period of  indebt-
+edness. The report shall also provide an accounting of all other indebt-
+edness  incurred  against the fund to be repaid for the same period. The
+town board shall make findings by resolution that there will  be  suffi-
+cient  revenue  to repay such indebtedness in its entirety from the fund
+before authorizing such indebtedness. [A town in the Peconic Bay  region
+may  only  adopt  the local law authorized by this subdivision if it has
+incurred or authorized bonded indebtedness since nineteen hundred eighty
+for open space purposes equal to or greater than two hundred dollars per
+town resident.  The number of residents shall be determined by the  1990
+U.S.  Census.    Said  local  law shall make a finding that the town has
+complied with the per resident financial commitment requirement of  this
+subdivision.]
+  3.  The  purposes of the fund shall be exclusively, (a) to implement a
+plan for the preservation of community character  as  required  by  this
+section,  (b)  to  acquire  interests or rights in real property for the
+preservation of community character within the town  including  villages
+therein  in  accordance  with  such plan and in cooperation with willing
+sellers, (c) to establish a bank pursuant to a transfer  of  development
+rights  program  consistent with section two hundred sixty-one-a of this
+chapter, [and] (d) to provide a management and stewardship  program  for
+such  interests  and rights consistent with subdivisions nine and nine-a
+of this section and in accordance with such plan  designed  to  preserve
+community character; provided that not more than ten percent of the fund
+shall be utilized for the management and stewardship program, AND (E) TO
+IMPLEMENT  WATER  QUALITY IMPROVEMENT PROJECTS IN ACCORDANCE WITH A PLAN
+TO PRESERVE COMMUNITY CHARACTER. A MAXIMUM OF TWENTY (20) PERCENT OF THE
+FUND MAY BE UTILIZED FOR THE IMPLEMENTATION OF WATER QUALITY IMPROVEMENT
+PROJECTS; PROVIDED THAT WHERE SUCH WATER QUALITY IMPROVEMENT  FUNDS  ARE
+UTILIZED  FOR THE OPERATION OF THE PECONIC BAY NATIONAL ESTUARY PROGRAM,
+THE USE OF SUCH FUNDS SHALL ONLY BE UTILIZED TO  MATCH  FEDERAL,  STATE,
+COUNTY,  OR  OTHER PUBLIC OR PRIVATE FUNDS ON A DOLLAR FOR DOLLAR BASIS,
+NOT TO EXCEED TEN (10) PERCENT OF THE  ANNUAL  AMOUNT  APPROPRIATED  FOR
+WATER  QUALITY IMPROVEMENT PROJECTS. If the implementation of the commu-
+nity preservation project plan, adopted by a town board, as provided  in
+subdivision  six  of  this section, has been completed, and funds are no
+longer needed for the purposes outlined in this  subdivision,  then  any
+remaining  monies  in  the  fund  shall  be applied to reduce any bonded
+indebtedness or obligations incurred to effectuate the purposes of  this
+section.
+  3-a.  Preliminary and incidental costs in connection with the acquisi-
+tion of interests or rights in real property,  pursuant  to  subdivision
+three  of this section, shall be deemed part of the cost of the acquisi-
+tion for which they were incurred. Such  expenditures  may  include  any
+administrative  or  other  expenditures  directly  arising therefrom. No
+expenditure shall be charged to the fund, unless authorized  by  law.  A
 
-S. 3667--D                          4
+S. 5324                             4                            A. 7471
 
-  1. A RESIDENTIAL PROPERTY OWNER WHO PERFORMS MOLD INSPECTION,  ASSESS-
-MENT OR REMEDIATION ON HIS OR HER OWN PROPERTY;
-  2.  A  NON-RESIDENTIAL  PROPERTY OWNER, OR THE EMPLOYEE OF SUCH OWNER,
-WHO PERFORMS MOLD ASSESSMENT OR REMEDIATION  ON  AN  APARTMENT  BUILDING
-OWNED BY THAT PERSON THAT HAS NOT MORE THAN FOUR DWELLING UNITS; AND
-  3.  AN  OWNER  OR A MANAGING AGENT OR A FULL-TIME EMPLOYEE OF AN OWNER
-WHO PERFORMS MOLD ASSESSMENT OR REMEDIATION ON COMMERCIAL PROPERTY OWNED
-BY THE OWNER PROVIDED, HOWEVER, THAT THIS SUBDIVISION SHALL NOT APPLY IF
-THE MANAGING AGENT OR EMPLOYEE ENGAGES IN  THE  BUSINESS  OF  PERFORMING
-MOLD ASSESSMENT OR REMEDIATION FOR THE PUBLIC.
-  S  934.  LICENSE  ISSUANCE AND RENEWAL. 1. LICENSES ISSUED PURSUANT TO
-THE PROVISIONS OF THIS TITLE SHALL BE VALID FOR A PERIOD  OF  TWO  YEARS
-FROM  THE  DATE  OF  ISSUANCE  AND MAY BE RENEWED IN ACCORDANCE WITH THE
-CONDITIONS SET FORTH IN THIS ARTICLE AND ESTABLISHED BY THE  COMMISSION-
-ER.
-  2.  WITHIN  THIRTY  DAYS OF THE RECEIPT OF THE APPLICATION AND FEE FOR
-ANY LICENSE ISSUED UNDER THIS SECTION,  THE  COMMISSIONER  SHALL  EITHER
-ISSUE  THE LICENSE OR DENY THE LICENSE SETTING FORTH THE REASON FOR SUCH
-DENIAL IN WRITING.
-  3. LICENSES SHALL BE IN A FORM PRESCRIBED BY THE DEPARTMENT.
-  4. THE RENEWAL OF ALL LICENSES GRANTED UNDER THE  PROVISIONS  OF  THIS
-ARTICLE  SHALL  BE  CONDITIONED  UPON THE SUBMISSION OF A CERTIFICATE OF
-COMPLETION OF  A  DEPARTMENT-APPROVED  COURSE  DESIGNED  TO  ENSURE  THE
-CONTINUING  EDUCATION  OF  LICENSEES ON NEW AND EXISTING MOLD ASSESSMENT
-AND MOLD REMEDIATION STANDARDS.
-  S 935. PRACTICE BY LICENSE HOLDER. 1. A MOLD ASSESSMENT LICENSE HOLDER
-WHO INTENDS TO PERFORM MOLD ASSESSMENT ON  A  MOLD  REMEDIATION  PROJECT
-SHALL  PREPARE  A  WORK  ANALYSIS  FOR  THE PROJECT. THE MOLD ASSESSMENT
-LICENSE HOLDER SHALL PROVIDE THE ANALYSIS TO THE CLIENT BEFORE THE  MOLD
-REMEDIATION BEGINS AND SUCH PLAN MUST INCLUDE THE ANALYSIS AS DEFINED IN
-SECTION NINE HUNDRED FORTY-FIVE OF THIS ARTICLE.
-  2. A MOLD REMEDIATION LICENSE HOLDER WHO INTENDS TO PERFORM MOLD REME-
-DIATION SHALL PREPARE A WORK PLAN PROVIDING INSTRUCTIONS FOR THE REMEDI-
-ATION EFFORTS TO BE PERFORMED FOR THE MOLD REMEDIATION PROJECT. THE MOLD
-REMEDIATION  LICENSE  HOLDER  SHALL  PROVIDE THE WORK PLAN TO THE CLIENT
-BEFORE THE MOLD REMEDIATION BEGINS. THE MOLD REMEDIATION LICENSE  HOLDER
-SHALL MAINTAIN A COPY OF THE WORK PLAN AT THE JOB SITE WHERE THE REMEDI-
-ATION IS BEING PERFORMED.
-  S  936.  LICENSEE  DUTIES; PROHIBITED ACTIVITIES. 1. A MOLD ASSESSMENT
-LICENSEE WHO PERFORMS MOLD ASSESSMENT SERVICES SHALL PROVIDE  A  WRITTEN
-REPORT  TO  EACH  PERSON FOR WHOM SUCH LICENSEE PERFORMS MOLD ASSESSMENT
-SERVICES FOR COMPENSATION.
-  2. NO LICENSEE SHALL PERFORM BOTH MOLD ASSESSMENT AND MOLD REMEDIATION
-ON THE SAME PROPERTY.
-  3. NO PERSON SHALL OWN AN INTEREST IN BOTH THE ENTITY  WHICH  PERFORMS
-MOLD  ASSESSMENT SERVICES AND THE ENTITY WHICH PERFORMS MOLD REMEDIATION
-SERVICES ON THE SAME PROPERTY.
-  S 937. CIVIL PENALTIES AND REVOCATION. 1. THE DEPARTMENT MAY, AFTER  A
-NOTICE  AND HEARING, SUSPEND OR REVOKE ANY LICENSE, OR CENSURE, FINE, OR
-IMPOSE PROBATIONARY OR OTHER RESTRICTIONS ON ANY LICENSEE FOR GOOD CAUSE
-SHOWN WHICH SHALL INCLUDE, BUT NOT BE LIMITED TO THE FOLLOWING:
-  (A) CONVICTION OF A FELONY RELATING  TO  THE  PERFORMANCE  OF  A  MOLD
-ASSESSMENT OR MOLD REMEDIATION;
-  (B)  DECEIT  OR  MISREPRESENTATION  IN  OBTAINING A LICENSE AUTHORIZED
-UNDER THIS ARTICLE;
+full  accounting  of  such  costs  for each acquisition of land shall be
+provided to the town board.
+  4.  Preservation  of  community character shall involve one or more of
+the following: (a) establishment of parks, nature preserves,  or  recre-
+ation  areas;  (b)  preservation  of  open space, including agricultural
+lands; (c) preservation of lands of exceptional scenic value; (d)  pres-
+ervation of fresh and saltwater marshes or other wetlands; (e) preserva-
+tion  of  aquifer recharge areas; (f) preservation of undeveloped beach-
+lands or shoreline  including  those  at  significant  risk  of  coastal
+flooding  due  to projected sea level rise and future storms; (g) estab-
+lishment of wildlife refuges  for  the  purpose  of  maintaining  native
+animal  species diversity, including the protection of habitat essential
+to the recovery of rare, threatened or endangered species; (h) preserva-
+tion of pine barrens consisting of such biota as pitch pine,  and  scrub
+oak;  (i)  preservation  of  unique  or threatened ecological areas; (j)
+preservation of rivers and river areas in a natural, free-flowing condi-
+tion; (k) preservation of forested  land;  (l)  preservation  of  public
+access  to  lands  for public use including stream rights and waterways;
+(m) preservation of historic places and properties  listed  on  the  New
+York  state register of historic places and/or protected under a munici-
+pal historic preservation ordinance or law; and (n) undertaking  any  of
+the  aforementioned  in furtherance of the establishment of a greenbelt.
+PRESERVATION OF COMMUNITY CHARACTER SHALL ALSO  INCLUDE  THE  PROTECTION
+AND IMPROVEMENT OF THE QUALITY OF ALL WATER RESOURCES.
+  5.  The  town  board  of  any town in the Peconic Bay region which has
+established a community preservation fund shall create an advisory board
+to review and make recommendations on proposed acquisitions of interests
+in real property OR WATER QUALITY IMPROVEMENT PROJECTS using monies from
+the fund. Such board shall consist of five or seven legal  residents  of
+the  municipality who shall serve without compensation. No member of the
+local legislative body shall serve on  the  board.  A  majority  of  the
+members  of  the board shall have demonstrated experience with conserva-
+tion [or] AND land preservation activities OR WATER QUALITY  IMPROVEMENT
+ACTIVITIES.    The  board  shall act in an advisory capacity to the town
+board. At least one member of the board shall be an active farmer.
+  6. The town board of any town in the  Peconic  Bay  region  which  has
+established  a  community preservation fund shall, by local law, adopt a
+community preservation project plan. This plan shall list every  project
+which the town plans to undertake pursuant to the community preservation
+fund. It shall include every parcel which is necessary to be acquired in
+the  town  in  order  to  protect  community  character. Such plan shall
+provide for a detailed evaluation of all available land use alternatives
+to protect community character, including but not limited  to:  (a)  fee
+simple   acquisition,   (b)   zoning   regulations,   including  density
+reductions, cluster development, and site plan and design  requirements,
+(c)  transfer  of  development  rights,  (d) the purchase of development
+rights, and (e) scenic and conservation easements. Said evaluation shall
+be as specific as practicable as to each parcel selected  for  inclusion
+in  the  plan. The plan shall establish the priorities for preservation,
+and shall include the preservation of farmland as its highest  priority.
+SAID  PLAN SHALL ALSO LIST EVERY WATER QUALITY IMPROVEMENT PROJECT WHICH
+THE TOWN PLANS TO UNDERTAKE PURSUANT TO THE COMMUNITY PRESERVATION  FUND
+AND  SHALL  STATE HOW SUCH PROJECT WOULD IMPROVE EXISTING WATER QUALITY.
+PROJECTS WHICH HAVE AS THEIR PURPOSE THE ACCOMMODATION OF NEW GROWTH  AS
+OPPOSED  TO THE REMEDIATION OF WATER QUALITY SHALL NOT QUALIFY FOR FUND-
+ING UNDER THIS SECTION. Funds from the community preservation  fund  may
 
-S. 3667--D                          5
+S. 5324                             5                            A. 7471
 
-  (C) PROVIDING FALSE  TESTIMONY  OR  DOCUMENTS  TO  THE  DEPARTMENT  IN
-RELATION  TO  A  LICENSE AUTHORIZED BY THIS ARTICLE OR ANY OTHER LICENSE
-ISSUED BY THE DEPARTMENT;
-  (D)  DECEIVING  OR  DEFRAUDING  THE  PUBLIC  IN  RELATION  TO SERVICES
-PROVIDED FOR A FEE THAT REQUIRE A LICENSE; OR
-  (E) INCOMPETENCE OR GROSS NEGLIGENCE IN RELATION TO MOLD ASSESSMENT OR
-MOLD REMEDIATION.
-  2. VIOLATORS OF ANY OF THE PROVISIONS OF THIS ARTICLE MAY BE FINED  BY
-THE  DEPARTMENT  IN AN AMOUNT NOT TO EXCEED TWO THOUSAND DOLLARS FOR THE
-INITIAL VIOLATION AND UP TO TEN THOUSAND  DOLLARS  FOR  EACH  SUBSEQUENT
-VIOLATION.
-  S  938.  DENIAL  OF  LICENSE;  COMPLAINTS;  NOTICE  OF HEARING. 1. THE
-DEPARTMENT SHALL, BEFORE MAKING A DETERMINATION TO DENY  AN  APPLICATION
-FOR  A  LICENSE, NOTIFY THE APPLICANT IN WRITING OF THE REASONS FOR SUCH
-PROPOSED DENIAL AND AFFORD THE APPLICANT AN OPPORTUNITY TO BE  HEARD  IN
-PERSON OR BY COUNSEL PRIOR TO DENIAL OF THE APPLICATION.  SUCH NOTIFICA-
-TION  SHALL BE SERVED IN ANY MANNER AUTHORIZED BY THE CIVIL PRACTICE LAW
-AND RULES FOR SERVICE OF SUMMONS. SUCH NOTICE SHALL NOTIFY THE APPLICANT
-THAT A REQUEST FOR A HEARING MUST  BE  MADE  WITHIN  THIRTY  DAYS  AFTER
-RECEIPT  OF  SUCH  NOTIFICATION. IF A HEARING IS REQUESTED, SUCH HEARING
-SHALL BE HELD AT SUCH TIME AND PLACE AS THE DEPARTMENT SHALL PRESCRIBE.
-  2. IF THE APPLICANT FAILS TO MAKE A  WRITTEN  REQUEST  FOR  A  HEARING
-WITHIN  THIRTY DAYS AFTER RECEIPT OF SUCH NOTIFICATION, THEN THE NOTIFI-
-CATION OF DENIAL SHALL BECOME THE FINAL DETERMINATION OF THE DEPARTMENT.
-THE DEPARTMENT SHALL HAVE SUBPOENA POWERS REGULATED BY THE  CIVIL  PRAC-
-TICE  LAW  AND RULES. IF, AFTER SUCH HEARING, THE APPLICATION IS DENIED,
-WRITTEN NOTICE OF SUCH DENIAL SHALL BE SERVED UPON THE APPLICANT IN  ANY
-MANNER AUTHORIZED BY THE CIVIL PRACTICE LAW AND RULES FOR THE SERVICE OF
-A SUMMONS.
-  3.  THE DEPARTMENT SHALL, BEFORE REVOKING OR SUSPENDING ANY LICENSE OR
-IMPOSING ANY FINE AS AUTHORIZED BY THIS  ARTICLE  OR  REPRIMAND  ON  THE
-HOLDER  THEREOF,  OR BEFORE ISSUING ANY ORDER DIRECTING THE CESSATION OF
-UNLICENSED ACTIVITIES, AND AT LEAST TEN DAYS PRIOR TO THE DATE  SET  FOR
-THE HEARING, NOTIFY IN WRITING THE HOLDER OF SUCH LICENSE, OR THE PERSON
-ALLEGED  TO  HAVE  ENGAGED IN UNLICENSED ACTIVITIES, OF ANY CHARGES MADE
-AND SHALL AFFORD SUCH PERSON AN OPPORTUNITY TO BE HEARD IN PERSON OR  BY
-COUNSEL IN REFERENCE THERETO.
-  4. WRITTEN NOTICE MUST BE SERVED TO THE LICENSEE OR PERSON CHARGED.
-  5.  THE HEARING ON SUCH CHARGES SHALL BE AT SUCH TIME AND PLACE AS THE
-DEPARTMENT SHALL PRESCRIBE.
-  S 939. JUDICIAL REVIEW. THE ACTION OF THE COMMISSIONER IN  SUSPENDING,
-REVOKING  OR  REFUSING  TO ISSUE OR RENEW A LICENSE, OR ISSUING AN ORDER
-DIRECTING THE CESSATION OF UNLICENSED ACTIVITY OR  IMPOSING  A  FINE  OR
-REPRIMAND  MAY BE APPEALED BY A PROCEEDING BROUGHT UNDER AND PURSUANT TO
-ARTICLE SEVENTY-EIGHT OF THE CIVIL PRACTICE LAW AND RULES.
-  S 940. RULEMAKING AUTHORITY. THE  DEPARTMENT  SHALL  ADOPT  RULES  AND
-REGULATIONS  TO OVERSEE THE PRACTICE OF MOLD ASSESSMENT, REMEDIATION AND
-ABATEMENT AND TO ENSURE THE HEALTH, SAFETY AND WELFARE OF THE PUBLIC.
-                                  TITLE 2
-                MINIMUM WORK STANDARDS FOR THE CONDUCT OF
-          MOLD ASSESSMENTS AND REMEDIATION BY LICENSED PERSONS
-SECTION 945. MINIMUM WORK STANDARDS FOR THE CONDUCT OF MOLD  ASSESSMENTS
-               BY LICENSED PERSONS.
-        946. MINIMUM  WORK STANDARDS FOR THE CONDUCT OF MOLD REMEDIATION
-               BY LICENSED PERSONS.
-        947. POST-REMEDIATION ASSESSMENT AND CLEARANCE.
+only  be  expended  for  projects which have been included in said plan.
+Said plan shall be updated not less than once every five years,  but  in
+no  event  until at least three years after the adoption of the original
+plan.  A  copy of the plan shall be filed with the commissioner of envi-
+ronmental conservation, the commissioner of agriculture and markets  and
+the commissioner of the office of parks, recreation and historic preser-
+vation.  Said  plan  shall  be  completed at least sixty days before the
+submission of the mandatory referendum required by section one  thousand
+four  hundred  forty-nine-bb of the tax law. As part of, or in addition,
+to said community preservation fund project plan, each  town  board  may
+also  adopt a management and stewardship plan for interests or rights in
+real property acquired pursuant to this section. No monies from the fund
+shall be expended for management and stewardship, except as approved  in
+said plan. Said plan may provide management and stewardship projects for
+up  to a three year period and shall provide a description and estimated
+cost for each project. Said plan shall be approved and adopted by  local
+law  and  may be updated from time to time at the discretion of the town
+board. Only management and stewardship projects  permitted  pursuant  to
+subdivision  nine-a  of this section shall be eligible to be included in
+the plan.
+  7. The town board of any town in the  Peconic  Bay  region  which  has
+established a community preservation fund pursuant to this section shall
+study and consider establishing a transfer of development rights program
+to  protect  community  character as provided for by section two hundred
+sixty-one-a of this chapter. All provisions of such section two  hundred
+sixty-one-a  shall  be  complied with. If at any time during the life of
+the community preservation fund a transfer of development rights program
+is established, the town may utilize monies from the community preserva-
+tion fund in order to create and fund a central bank of the transfer  of
+development rights program. If at any time during the life of the commu-
+nity  preservation  fund,  a  transfer  of development rights program is
+repealed by the town, all monies from the central bank shall be returned
+to the community preservation fund.
+  8. No interests or rights in real property shall be acquired  pursuant
+to  this  section  until a public hearing is held as required by section
+two hundred forty-seven of the general municipal law; provided, however,
+that nothing herein shall prevent the town board from  entering  into  a
+conditional  purchase  agreement  before  a  public hearing is held. Any
+resolution of a town board approving an acquisition of land pursuant  to
+this  section,  shall find that acquisition was the best alternative for
+the protection of community character of all the reasonable alternatives
+available to the town.
+  9. Lands acquired pursuant to this section shall be  administered  and
+managed  in  a  manner  which  (a)  allows public use and enjoyment in a
+manner compatible with the natural,  scenic,  historic  and  open  space
+character  of  such lands; (b) preserves the native biological diversity
+of such lands; (c) with regard to open spaces,  limits  improvements  to
+enhancing  access  for  passive use of such lands such as nature trails,
+boardwalks, bicycle paths, and peripheral parking  areas  provided  that
+such  improvements  do  not  degrade the ecological value of the land or
+threaten essential wildlife habitat; and (d) preserves cultural property
+consistent  with  accepted  standards  for  historic  preservation.   In
+furthering  the purposes of this section, the town may enter into agree-
+ments with corporations organized under the  not-for-profit  corporation
+law  and  engage in land trust activities to manage lands including less
+than fee interests acquired pursuant to the provisions of this  section,
 
-S. 3667--D                          6
+S. 5324                             6                            A. 7471
 
-        948. INVESTIGATIONS AND COMPLAINTS.
-  S  945.  MINIMUM WORK STANDARDS FOR THE CONDUCT OF MOLD ASSESSMENTS BY
-LICENSED PERSONS. 1. A MOLD ASSESSMENT LICENSEE  SHALL  PREPARE  A  MOLD
-REMEDIATION  PLAN  THAT  IS  SPECIFIC  TO  EACH  REMEDIATION PROJECT AND
-PROVIDE THE PLAN TO THE CLIENT BEFORE THE REMEDIATION BEGINS.  THE  MOLD
-REMEDIATION PLAN MUST SPECIFY:
-  (A) THE ROOMS OR AREAS WHERE THE WORK WILL BE PERFORMED;
-  (B) THE ESTIMATED QUANTITIES OF MATERIALS TO BE CLEANED OR REMOVED;
-  (C)  THE  METHODS TO BE USED FOR EACH TYPE OF REMEDIATION IN EACH TYPE
-OF AREA;
-  (D) THE PERSONAL PROTECTION EQUIPMENT (PPE) TO BE SUPPLIED BY LICENSED
-REMEDIATORS FOR USE BY LICENSED ABATERS;
-  (E) THE PROPOSED CLEARANCE PROCEDURES AND CRITERIA FOR  EACH  TYPE  OF
-REMEDIATION IN EACH TYPE OF AREA;
-  (F)  WHEN THE PROJECT IS A BUILDING THAT IS CURRENTLY OCCUPIED, HOW TO
-PROPERLY NOTIFY SUCH OCCUPANTS OF SUCH PROJECTS  TAKING  INTO  CONSIDER-
-ATION PROPER HEALTH CONCERNS; THE PLAN MUST ALSO PROVIDE RECOMMENDATIONS
-FOR NOTICE AND POSTING REQUIREMENTS THAT ARE APPROPRIATE FOR THE PROJECT
-SIZE, DURATION AND POINTS OF ENTRY;
-  (G)  AN  ESTIMATE  OF COST AND AN ESTIMATED TIME FRAME FOR COMPLETION;
-AND
-  (H) WHEN POSSIBLE, THE UNDERLYING SOURCES  OF  MOISTURE  THAT  MAY  BE
-CAUSING  THE  MOLD AND A RECOMMENDATION AS TO THE TYPE OF CONTRACTOR WHO
-WOULD REMEDY THE SOURCE OF SUCH MOISTURE.
-  2. THE CONTAINMENT SPECIFIED IN THE REMEDIATION PLAN MUST PREVENT  THE
-SPREAD  OF  MOLD  TO AREAS OF THE BUILDING OUTSIDE THE CONTAINMENT UNDER
-NORMAL CONDITIONS OF USE.
-  3. A MOLD ASSESSMENT LICENSEE WHO INDICATES IN A REMEDIATION PLAN THAT
-A DISINFECTANT, BIOCIDE, OR ANTIMICROBIAL COATING WILL BE USED ON A MOLD
-REMEDIATION PROJECT SHALL INDICATE A SPECIFIC PRODUCT OR BRAND  ONLY  IF
-IT  IS  REGISTERED  BY THE UNITED STATES ENVIRONMENTAL PROTECTION AGENCY
-FOR THE INTENDED USE AND IF THE USE IS CONSISTENT WITH  THE  MANUFACTUR-
-ER'S  LABELING INSTRUCTIONS. A DECISION BY A MOLD ASSESSMENT LICENSEE TO
-USE SUCH PRODUCTS MUST TAKE INTO  ACCOUNT  THE  POTENTIAL  FOR  OCCUPANT
-SENSITIVITIES.
-  S  946.  MINIMUM WORK STANDARDS FOR THE CONDUCT OF MOLD REMEDIATION BY
-LICENSED PERSONS. 1. A MOLD REMEDIATION LICENSEE SHALL  PREPARE  A  MOLD
-REMEDIATION WORK PLAN THAT IS SPECIFIC TO EACH PROJECT, FULFILLS ALL THE
-REQUIREMENTS  OF THE MOLD REMEDIATION PLAN DEVELOPED BY THE MOLD ASSESS-
-MENT  LICENSEE  AS  PROVIDED  TO  THE  CLIENT  AND   PROVIDES   SPECIFIC
-INSTRUCTIONS AND/OR STANDARD OPERATING PROCEDURES FOR HOW A MOLD REMEDI-
-ATION  PROJECT  WILL  BE  PERFORMED. THE MOLD REMEDIATION LICENSEE SHALL
-PROVIDE THE MOLD REMEDIATION WORK PLAN TO THE CLIENT BEFORE SITE  PREPA-
-RATION WORK BEGINS.
-  2.  IF  A  MOLD  ASSESSMENT LICENSEE SPECIFIES IN THE MOLD REMEDIATION
-PLAN THAT PERSONAL  PROTECTION  EQUIPMENT  (PPE)  IS  REQUIRED  FOR  THE
-PROJECT,  THE  MOLD REMEDIATION LICENSEE SHALL PROVIDE THE SPECIFIED PPE
-TO ALL EMPLOYEES WHO ENGAGE IN REMEDIATION ACTIVITIES AND WHO  WILL,  OR
-ARE  ANTICIPATED  TO, DISTURB OR REMOVE MOLD CONTAMINATION. THE CONTAIN-
-MENT, WHEN CONSTRUCTED AS DESCRIBED IN THE  REMEDIATION  WORK  PLAN  AND
-UNDER NORMAL CONDITIONS OF USE, MUST PREVENT THE SPREAD OF MOLD TO AREAS
-OUTSIDE THE CONTAINMENT.
-  3. SIGNS ADVISING THAT A MOLD REMEDIATION PROJECT IS IN PROGRESS SHALL
-BE DISPLAYED AT ALL ACCESSIBLE ENTRANCES TO REMEDIATION AREAS.
-  4.  NO  PERSON SHALL REMOVE OR DISMANTLE ANY CONTAINMENT STRUCTURES OR
-MATERIALS FROM A PROJECT SITE PRIOR TO RECEIPT BY THE  MOLD  REMEDIATION
+provided  that  any  such  agreement shall contain a provision that such
+corporation shall keep the lands accessible to the  public  unless  such
+corporation  shall  demonstrate  to  the  satisfaction  of the town that
+public  accessibility  would  be detrimental to the lands or any natural
+resources associated therewith.
+  9-a. (a) Except for interests or rights in real property acquired  for
+historic  preservation  purposes,  management  and  stewardship projects
+shall be only expended for (1) projects which promote the protection  or
+enhancement  of  the natural, scenic, and open space character for which
+the interests or rights in real property were acquired, or (2) accessory
+uses related to the purpose for which the interests or  rights  in  real
+property were acquired consistent with subdivision nine of this section,
+or  (3)  restoration  of  acquired  real  property  to its natural state
+including the demolition of existing buildings and structures.
+  (b) In the case of interests or rights in real property  acquired  for
+historic  preservation  purposes,  funds  may  be  expended only for the
+restoration and rehabilitation of buildings  and  structures  consistent
+with accepted standards for historic preservation.
+  (c)  Expenses  related  to  the customary operation and maintenance of
+acquired interests or rights in real property  shall  not  be  permitted
+from the fund.
+  (d) Any project funded pursuant to this subdivision must have a useful
+life of five years or more under section 11.00 of the local finance law.
+  (e)  Any  expenditure  from  the  fund  for  a purpose other than that
+permitted, herein, shall be deemed to be prohibited.
+  10. Rights or interests in real property  acquired  with  monies  from
+such  fund  shall  not be sold, leased, exchanged, donated, or otherwise
+disposed of or used for  other  than  the  purposes  permitted  by  this
+section  without  the  express  authority  of an act of the legislature,
+which shall provide for the substitution of other lands of  equal  envi-
+ronmental  value and fair market value and reasonably equivalent useful-
+ness and location to those to be discontinued, sold or disposed of,  and
+such  other requirements as shall be approved by the legislature.  Noth-
+ing in this section shall preclude a town, by local law, from establish-
+ing additional restrictions to the alienation of lands acquired pursuant
+to this section. This subdivision shall not apply to the sale of  devel-
+opment  rights  by  a town acquired pursuant to this section, where said
+sale is made by a central bank created by a town, pursuant to a transfer
+of development rights program established by a town pursuant to  section
+two  hundred sixty-one-a of this chapter, provided, however (a) that the
+lands from which said development  rights  were  acquired  shall  remain
+preserved  in  perpetuity  by a permanent conservation easement or other
+instrument that similarly preserves the community  character  referenced
+in subdivision four of this section, and (b) the proceeds from such sale
+shall be deposited in the community preservation fund.
+  11.  Notwithstanding  any  provision of law to the contrary, towns may
+enter into intermunicipal agreements pursuant to article five-G  of  the
+general municipal law for the following purposes: (a) to jointly acquire
+interests  or  rights  in real property, consistent with the purposes of
+this section, where the acquisition of such interests or rights promotes
+a regional public benefit for two or more towns pursuant to  a  regional
+plan,
+  (b)  to  establish  an  office  or  department among all five towns to
+render legal opinions and interpretations to  facilitate  the  efficient
+and consistent administration of each fund created under this section,
+  (c) to provide for an independent financial audit of each town's fund,
 
-S. 3667--D                          7
+S. 5324                             7                            A. 7471
 
-LICENSEE  OVERSEEING  THE  PROJECT  OF  A  NOTICE FROM A MOLD ASSESSMENT
-LICENSEE THAT THE PROJECT HAS ACHIEVED CLEARANCE AS DESCRIBED IN SECTION
-NINE HUNDRED FORTY-SEVEN OF THIS TITLE.
-  5. DISINFECTANTS, BIOCIDES AND ANTIMICROBIAL COATINGS MAY BE USED ONLY
-IF THEIR USE IS SPECIFIED IN A MOLD REMEDIATION PLAN, IF THEY ARE REGIS-
-TERED  BY  THE  UNITED  STATES  ENVIRONMENTAL  PROTECTION AGENCY FOR THE
-INTENDED USE AND IF THE USE IS CONSISTENT WITH THE MANUFACTURER'S LABEL-
-ING INSTRUCTIONS. IF A PLAN SPECIFIES THE USE OF SUCH A PRODUCT BUT DOES
-NOT SPECIFY THE BRAND OR TYPE OF PRODUCT, A  MOLD  REMEDIATION  LICENSEE
-MAY SELECT THE BRAND OR TYPE OF PRODUCT TO BE USED. A DECISION BY A MOLD
-ASSESSMENT  OR REMEDIATION LICENSEE TO USE SUCH A PRODUCT MUST TAKE INTO
-ACCOUNT THE POTENTIAL FOR OCCUPANT SENSITIVITIES  AND  POSSIBLE  ADVERSE
-REACTIONS  TO  CHEMICALS  THAT  HAVE THE POTENTIAL TO BE OFF-GASSED FROM
-SURFACES COATED WITH THE PRODUCT.
-  S 947. POST-REMEDIATION ASSESSMENT AND CLEARANCE. 1. FOR A  REMEDIATED
-PROJECT TO ACHIEVE CLEARANCE, A MOLD ASSESSMENT LICENSEE SHALL CONDUCT A
-POST-REMEDIATION  ASSESSMENT.    THE  POST-REMEDIATION  ASSESSMENT SHALL
-DETERMINE WHETHER:
-  (A) THE WORK AREA IS FREE FROM ALL VISIBLE MOLD; AND
-  (B) ALL WORK HAS BEEN COMPLETED IN  COMPLIANCE  WITH  THE  REMEDIATION
-PLAN AND REMEDIATION WORK PLAN AND MEETS CLEARANCE CRITERIA SPECIFIED IN
-THE PLAN.
-  2.  POST-REMEDIATION  ASSESSMENT SHALL, TO THE EXTENT FEASIBLE, DETER-
-MINE THAT THE UNDERLYING CAUSE OF THE MOLD HAS BEEN REMEDIATED  SO  THAT
-IT IS REASONABLY CERTAIN THAT THE MOLD WILL NOT RETURN FROM THAT REMEDI-
-ATED  AREA.  IF  IT HAS BEEN DETERMINED THAT THE UNDERLYING CAUSE OF THE
-MOLD HAS NOT BEEN REMEDIATED, THE MOLD ASSESSMENT LICENSEE SHALL MAKE  A
-RECOMMENDATION  TO  THE  CLIENT  AS  TO THE TYPE OF CONTRACTOR WHO COULD
-REMEDY THE SOURCE OF THE MOLD OR THE MOISTURE CAUSING THE MOLD.
-  3. A MOLD ASSESSMENT LICENSEE WHO DETERMINES THAT REMEDIATION HAS BEEN
-SUCCESSFUL SHALL ISSUE A WRITTEN PASSED CLEARANCE REPORT TO  THE  CLIENT
-AT THE CONCLUSION OF EACH MOLD REMEDIATION PROJECT.
-  4. IF THE MOLD ASSESSMENT LICENSEE DETERMINES THAT REMEDIATION HAS NOT
-BEEN  SUCCESSFUL, THE LICENSEE SHALL ISSUE A WRITTEN FINAL STATUS REPORT
-TO THE CLIENT AND TO THE  REMEDIATION  LICENSEE  AND  RECOMMEND  TO  THE
-CLIENT  THAT  EITHER A NEW ASSESSMENT BE CONDUCTED, THAT THE REMEDIATION
-PLAN AS ORIGINALLY DEVELOPED BE COMPLETED, OR THE UNDERLYING  CAUSES  OF
-MOLD BE ADDRESSED, AS APPROPRIATE.
-  S  948. INVESTIGATIONS AND COMPLAINTS. THE COMMISSIONER SHALL HAVE THE
-AUTHORITY TO INSPECT ONGOING OR COMPLETED MOLD ASSESSMENT AND MOLD REME-
-DIATION PROJECTS AND TO CONDUCT AN INVESTIGATION UPON  HIS  OR  HER  OWN
-INITIATION OR UPON RECEIPT OF A COMPLAINT BY ANY PERSON OR ENTITY.
-  S  2. The state finance law is amended by adding a new section 97-pppp
-to read as follows:
-  S 97-PPPP. MOLD ASSESSMENT AND REMEDIATION ACCOUNT. 1. THERE IS HEREBY
-ESTABLISHED IN THE CUSTODY OF THE STATE COMPTROLLER THE MOLD  ASSESSMENT
-AND REMEDIATION ACCOUNT.
-  2.  SUCH  ACCOUNT  SHALL  CONSIST  OF MONEYS COLLECTED PURSUANT TO THE
-PROVISIONS OF ARTICLE THIRTY-TWO OF THE LABOR LAW.
-  3. MONEYS OF THE ACCOUNT SHALL BE AVAILABLE  TO  THE  COMMISSIONER  OF
-LABOR  FOR PURPOSES OF OFFSETTING THE COSTS INCURRED BY THE COMMISSIONER
-OF LABOR FOR THE ADMINISTRATION OF ARTICLE THIRTY-TWO OF THE LABOR  LAW,
-INCLUDING  THE  ADMINISTRATION  OF  LICENSES,  COURSE  WORK AND TRAINING
-PROGRAMS, AND ENFORCEMENT AS SET FORTH IN SUCH ARTICLE THIRTY-TWO.
-
-S. 3667--D                          8
-
-  4. THE MONEYS SHALL BE PAID OUT  OF  THE  ACCOUNT  ON  THE  AUDIT  AND
-WARRANT  OF  THE  COMPTROLLER  ON  VOUCHERS CERTIFIED OR APPROVED BY THE
-COMMISSIONER OR HIS OR HER DESIGNEE.
-  5.  NOTWITHSTANDING  THE  PROVISIONS OF ANY GENERAL OR SPECIAL LAW, NO
-MONEYS SHALL BE AVAILABLE FROM THE ACCOUNT UNTIL A CERTIFICATE OF  ALLO-
-CATION  AND  A  SCHEDULE  OF AMOUNTS TO BE AVAILABLE THEREFOR SHALL HAVE
-BEEN ISSUED BY THE DIRECTOR OF THE BUDGET, AND A COPY  OF  SUCH  CERTIF-
-ICATE  FILED  WITH THE COMPTROLLER. SUCH CERTIFICATE MAY BE AMENDED FROM
-TIME TO TIME BY THE DIRECTOR OF THE BUDGET  AND  A  COPY  OF  EACH  SUCH
-AMENDMENT SHALL BE FILED WITH THE COMPTROLLER.
-  S 3. This act shall take effect on the one hundred eightieth day after
-it shall have become a law.
+  (d)  to  hire  employees necessary to implement the provisions of this
+section.
+  12.  Each  town  shall annually commission an independent audit of the
+fund. The audit shall be conducted by an  independent  certified  public
+accountant  or  an  independent  public  accountant. Said audit shall be
+performed by a certified public  accountant  or  an  independent  public
+accountant  other  than  the one that performs the general audit of each
+town's finances. Such audit shall be an  examination  of  the  fund  and
+shall  determine  whether the fund has been administered consistent with
+the provisions of this section and all other  applicable  provisions  of
+state  law. Said audit shall be initiated within sixty days of the close
+of the fiscal year of each  town  and  shall  be  completed  within  one
+hundred twenty days of the close of the fiscal year. A copy of the audit
+shall be submitted annually to the state comptroller and the town clerk.
+A  copy of the audit shall be made available to the public within thirty
+days of its completion. A notice of the completion of the audit shall be
+published in the official newspaper of the town and posted on the  offi-
+cial  sign board of the town within ten days of its filing with the town
+clerk. Said audit and notice shall also be posted on the  internet  site
+for the town. The cost of the audit may be a charge to the fund.
+  13. The cost of employees and independent contractors to implement the
+provisions  of  this section, may only be paid for by the fund where the
+duties and responsibilities of said employees and  independent  contrac-
+tors  are  directly  dedicated  to  implementing  the provisions of this
+section. Where such employees and independent contractors are not exclu-
+sively dedicated to implementing the provisions of this section, no more
+than the cost of the actual time expended directly dedicated  to  imple-
+menting  the provisions of this section may be charged. Such costs shall
+be expressly identified in the town budget and any plan adopted pursuant
+to this section before funds for such costs may be  expended.  In  addi-
+tion, such costs must be documented by a time accounting system, subject
+to  audit.  Costs relating to the activities of elected officials imple-
+menting the purposes of this section may not be a charge to the fund.
+  S 2. Where a town extends the provisions of article 31-D  of  the  tax
+law  in relation to the date of expiration of chapter 114 of the laws of
+1998 as authorized by section three of this act, or where a town  adopts
+the provisions of section one of this act in relation to including water
+quality improvement projects under the definition of the preservation of
+community  character,  such  action  shall  be  implemented by local law
+subject to a mandatory referendum pursuant to section 23 of the  munici-
+pal home rule law.
+  S  3.  Section 5 of chapter 114 of the laws of 1998, amending the town
+law and other laws relating to authorizing certain towns in the  Peconic
+Bay  region  to  establish  community  preservation funds, as amended by
+chapter 391 of the laws of 2006, is amended to read as follows:
+  S 5. This act shall take effect  immediately;  provided  that  article
+31-D  of the tax law, as added by section three of this act shall remain
+in full force and effect until December 31, [2030] 2050 when  upon  such
+date  the  provisions of such section three of this act shall expire and
+be deemed repealed, provided however, that the tax authorized by section
+three of this act shall not take effect before July 1, 1998.
+  S 4. This act shall take effect immediately.
 ```
