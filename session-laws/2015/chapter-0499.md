@@ -1,5 +1,6 @@
 # Relates to adjudication and violation procedures in juvenile delinquency and PINS cases
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -196,3 +197,4 @@ SUSPENDED JUDGMENT, IT SHALL DISMISS THE PETITION OF VIOLATION.
 have  become  a  law  and  shall  apply  to  petitions for violations of
 probation, conditional discharge and  suspended  judgment  filed  on  or
 after such effective date.
+```
