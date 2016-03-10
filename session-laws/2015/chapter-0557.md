@@ -1,5 +1,6 @@
 # Requires pet dealers to provide recommendations on the care of small animals
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -56,3 +57,4 @@ SHALL FILE A COPY OF THE WRITTEN INSTRUCTIONS ON CARE ANNUALLY WITH  THE
 DEPARTMENT OF AGRICULTURE AND MARKETS.
   S  2.  This  act shall take effect on the ninetieth day after it shall
 have become a law.
+```
