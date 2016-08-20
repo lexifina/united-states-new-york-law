@@ -1,5 +1,6 @@
 # Designates Glencoma lake, Lincolndale lake, MacGregor lake, Mahopac lake, Secor lake, Shenorock lake, Teakettle Spout lake and Wixon lake as inland waterways
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -46,3 +47,4 @@ have become a law.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD14305-05-6
+```
