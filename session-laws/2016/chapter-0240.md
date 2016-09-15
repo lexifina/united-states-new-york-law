@@ -1,5 +1,6 @@
 # Requires research dogs and cats at certain facilities to be offered for adoption through private placement or with non-profit animal rescue and shelter organizations prior to euthanization
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -71,3 +72,4 @@ HAVE  THE  AUTHORITY  TO  ASSESS  THE  HEALTH OF AN ANIMAL AND DETERMINE
 WHETHER AN ANIMAL IS SUITABLE FOR ADOPTION.
   S 3. This act shall take effect on the thirtieth day  after  it  shall
 have become a law.
+```
