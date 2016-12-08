@@ -1,5 +1,6 @@
 # Prohibits charging a fee to obtain a death certificate for an inmate who has died under custody
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -81,3 +82,4 @@ certified copy or certified transcript of birth to such youth in  antic-
 ipation of discharge from placement.
   S  3.  This  act shall take effect on the ninetieth day after it shall
 have become a law.
+```
