@@ -1,5 +1,6 @@
 # Relates to automated ticket purchasing software
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -102,3 +103,4 @@ OWN USE OR THE USE OF THEIR INVITEES, EMPLOYEES,  OR  AGENTS,  SHALL  BE
 GUILTY OF A CLASS A MISDEMEANOR.
   S  2.  This  act shall take effect on the ninetieth day after it shall
 have become a law.
+```
