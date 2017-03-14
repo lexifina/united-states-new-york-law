@@ -1,5 +1,6 @@
 # Relates to qualifications to serve as an emergency medical technician
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -65,3 +66,4 @@ WITH ARTICLE TWENTY-THREE-A OF THE CORRECTION LAW AND  A  COPY  OF  SUCH
 ARTICLE SHALL BE PROVIDED TO THE APPLICANT.
   S 2. This act shall take effect on the one hundred twentieth day after
 it shall have become a law.
+```
