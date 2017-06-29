@@ -1,5 +1,6 @@
 # Provides that participants in the special supplemental nutrition program for women, infants and children may receive foods from any vendor appproved by such program, including formula
 
+```
 S T A T E   O F   N E W   Y O R K
 ________________________________________________________________________
 
@@ -50,3 +51,4 @@ actions necessary to implement the provisions of this act.
  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                       [ ] is old law to be omitted.
                                                            LBD14717-05-6
+```
