@@ -1,5 +1,6 @@
 # Requires the office of parks, recreation and historic preservation to collect discarded recyclable materials at parks, historic sites and recreational facilities
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -45,3 +46,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD03075-05-7
+```
