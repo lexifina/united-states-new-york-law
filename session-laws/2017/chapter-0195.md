@@ -1,5 +1,6 @@
 # Relates to procedures for taking an appeal from a court that is not designated a court of record
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -73,3 +74,4 @@ S T A T E   O F   N E W   Y O R K
  defendant or his counsel.
    § 3. This act shall take effect on the sixtieth  day  after  it  shall
  have become a law.
+```
