@@ -1,5 +1,6 @@
 # Includes vaping in provisions restricting smoking in certain public areas
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -333,3 +334,4 @@ S T A T E   O F   N E W   Y O R K
  addition,  amendment  and/or  repeal of any rule or regulation necessary
  for the implementation of this act on its effective date  is  authorized
  and directed to be made and completed on or before such effective date.
+```
