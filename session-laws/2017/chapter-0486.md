@@ -1,0 +1,55 @@
+# Establishes the affordable residential green building program
+
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  3746--A
+ 
+                        2017-2018 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                             January 26, 2017
+                                ___________
+ 
+ Introduced  by  Sens.  GRIFFO, AKSHAR, HOYLMAN, LATIMER, SERRANO -- read
+   twice and ordered printed, and when printed to  be  committed  to  the
+   Committee  on  Energy  and Telecommunications -- committee discharged,
+   bill amended, ordered reprinted as amended  and  recommitted  to  said
+   committee
+
+ AN  ACT to amend the public authorities law, in relation to establishing
+   the affordable residential green building program
+ 
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section  1.  The  public  authorities  law  is amended by adding a new
+ section 1872-a to read as follows:
+   § 1872-A.   AFFORDABLE RESIDENTIAL GREEN  BUILDING  PROGRAM.  NOTWITH-
+ STANDING  ANY  LAW,  RULE  OR  REGULATION TO THE CONTRARY, THE AUTHORITY
+ SHALL ESTABLISH AND ADMINISTER  A  PROGRAM  PURSUANT  TO  STANDARDS  AND
+ CRITERIA  ESTABLISHED BY THE AUTHORITY WHICH WOULD PROVIDE INCENTIVES TO
+ OWNERS FOR THE CONSTRUCTION  OF  NEW  RESIDENTIAL  BUILDINGS  WHICH  ARE
+ AFFORDABLE.   FOR PURPOSES OF THIS SECTION, "AFFORDABLE" MEANS WHERE THE
+ HOMEBUYER HAS A HOUSEHOLD INCOME WHICH DOES NOT EXCEED THE INCOME LIMITS
+ DEFINED BY THE STATE OF NEW YORK MORTGAGE AGENCY LOW INTEREST RATE MORT-
+ GAGE PROGRAM IN THE NON-TARGET, ONE-AND  TWO-PERSON  HOUSEHOLD  CATEGORY
+ FOR  THE COUNTY WHERE SUCH PROPERTY IS LOCATED. SUCH INCENTIVES SHALL BE
+ AVAILABLE BASED UPON THE USE OF DESIGN AND  BUILDING  TECHNIQUES  ESTAB-
+ LISHED  OR  PROMULGATED  BY THE AUTHORITY WHICH PROMOTE SMART GROWTH AND
+ SMART PLANNING, REDUCE GREENHOUSE GAS EMISSIONS,  ACHIEVE  ENERGY  EFFI-
+ CIENCY  AND  REDUCE  ENERGY CONSUMPTION, FACILITATE THE INCORPORATION OF
+ ENVIRONMENTALLY RESPONSIBLE PRODUCTS, PROMOTE THE EFFICIENT USE  OF  ALL
+ HEATING  FUELS  AND NATURAL RESOURCES, REDUCE WASTE AND CREATE A HEALTHY
+ INDOOR LIVING ENVIRONMENT WHILE MAINTAINING AFFORDABILITY FOR  HOUSEHOLD
+ INCOMES  AS  PROVIDED  IN  THIS  SECTION. THE AUTHORITY SHALL PROMULGATE
+ RULES AND REGULATIONS TO ESTABLISH AFFORDABLE GREEN RESIDENTIAL BUILDING
+ STANDARDS AND CRITERIA, IN ADDITION TO  ADMINISTRATIVE  REGULATIONS  FOR
+ IMPLEMENTATION  OF  SUCH  PROGRAM. THE AUTHORITY SHALL PREPARE AN ANNUAL
+ REPORT ON SUCH PROGRAM WHICH SHALL BE POSTED ON THE AUTHORITY'S WEBSITE.
+   § 2. This act shall take effect immediately.
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD05149-02-7
