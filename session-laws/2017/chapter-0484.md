@@ -1,5 +1,6 @@
 # Directs New York city housing authority to first offer vacant apartments to mobility impaired tenants living on a higher floor
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -46,3 +47,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD00692-01-7
+```
