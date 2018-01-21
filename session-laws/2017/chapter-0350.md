@@ -1,5 +1,6 @@
 # Provides aid for blind or deaf students in relation to the purchase and use of supports for the education of students who are blind, deaf, deaf-blind or hard of hearing
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -108,3 +109,4 @@ S T A T E   O F   N E W   Y O R K
  OF THIS TITLE, FOR THE PURPOSES OF THIS SECTION.
    § 2. This act shall take effect on the ninetieth day  after  it  shall
  have become a law.
+```
