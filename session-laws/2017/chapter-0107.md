@@ -1,5 +1,6 @@
 # Relates to the issuance of a distinctive license plate for Iraq War and Afghanistan War veterans
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -96,3 +97,4 @@ S T A T E   O F   N E W   Y O R K
  regulation necessary for the implementation of this act on its effective
  date  are  authorized and directed to be made and completed on or before
  such effective date.
+```
