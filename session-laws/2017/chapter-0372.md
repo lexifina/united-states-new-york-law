@@ -1,5 +1,6 @@
 # Relates to fees which an owner may charge tenants separate and apart from and in addition to the rent for the housing accommodation
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -42,3 +43,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD06945-03-7
+```
