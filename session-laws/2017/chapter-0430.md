@@ -1,5 +1,6 @@
 # Authorizes nurse practitioners to execute orders not to resuscitate and orders relating to life sustaining treatments
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -1306,3 +1307,4 @@ S T A T E   O F   N E W   Y O R K
  any rules and regulations necessary to implement the provisions of  this
  act  on  its  effective  date are authorized and directed to be amended,
  repealed and/or promulgated on or before such date.
+```
