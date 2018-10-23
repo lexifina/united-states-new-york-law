@@ -1,5 +1,6 @@
 # Prohibits certain practices by providers of substance use disorder services
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -98,3 +99,4 @@ S T A T E   O F   N E W   Y O R K
  EFFECTUATE THE PROVISIONS OF THIS SECTION.
    §  2.  This  act  shall take effect on the sixtieth day after it shall
  have become a law.
+```
