@@ -1,111 +1,93 @@
-# Relates to accrual of causes of action for medical, dental and podiatric malpractice
+# Authorizes the village of Clayton, county of Jefferson to transfer and convey certain parklands to Dean Hyde
 
 ```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
-                                   6800
- 
-                        2017-2018 Regular Sessions
+                                   8536
  
                              I N  S E N A T E
  
-                               June 18, 2017
+                                May 9, 2018
                                 ___________
  
- Introduced  by  Sen.  DeFRANCISCO -- read twice and ordered printed, and
-   when printed to be committed to the Committee on Rules
+ Introduced  by  Sen. RITCHIE -- read twice and ordered printed, and when
+   printed to be committed to the Committee on Finance
  
- AN ACT to amend the civil practice law and rules, in relation to accrual
-   of causes of action for medical, dental and podiatric malpractice
+ AN ACT to amend chapter 349 of the laws of 2015, relating to authorizing
+   the village of Clayton, county of Jefferson  to  transfer  and  convey
+   certain  parklands to Dean Hyde in exchange for certain lands owned by
+   Dean Hyde which will be used as parkland, in relation to adjusting the
+   location of lands conveyed to the village of Clayton
  
    THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
  BLY, DO ENACT AS FOLLOWS:
  
-   Section  1. The opening paragraph of subdivision (g) of section 203 of
- the civil practice law and rules is designated paragraph  1  and  a  new
- paragraph 2 is added to read as follows:
-   2. NOTWITHSTANDING ANY OTHER PROVISION OF LAW TO THE CONTRARY, FOR THE
- PURPOSES  OF  SECTIONS FIFTY-E AND FIFTY-I OF THE GENERAL MUNICIPAL LAW,
- SECTION TEN OF THE COURT OF CLAIMS ACT, AND THE PROVISIONS OF ANY  OTHER
- LAW  PERTAINING  TO THE COMMENCEMENT OF AN ACTION OR SPECIAL PROCEEDING,
- OR TO THE FILING OF A NOTICE  OF  CLAIM  AS  A  CONDITION  PRECEDENT  TO
- COMMENCEMENT  OF AN ACTION OR SPECIAL PROCEEDING WITHIN A SPECIFIED TIME
- PERIOD, THE PERIOD IN WHICH TO COMMENCE AN ACTION OR  PROCEEDING  OR  TO
- FILE  SUCH  NOTICE OF CLAIM FOR MEDICAL, DENTAL OR PODIATRIC MALPRACTICE
- SHALL NOT BEGIN TO RUN UNTIL THE LATER OF EITHER: (A) WHEN ONE KNOWS  OR
- REASONABLY SHOULD HAVE KNOWN OF THE NEGLIGENT FAILURE TO DIAGNOSE CANCER
- OR  A MALIGNANT TUMOR WHETHER BY ACT OR OMISSION AND KNOWS OR REASONABLY
- SHOULD HAVE KNOWN THAT SUCH NEGLIGENT ACT OR  OMISSION  HAS  CAUSED  THE
- INJURY;  OR (B) THE DATE OF THE LAST TREATMENT WHERE THERE IS CONTINUOUS
- TREATMENT FOR THE SAME ILLNESS, INJURY OR CONDITION WHICH GAVE  RISE  TO
- THE  ACCRUAL  OF AN ACTION. HOWEVER, SUCH ACTION SHALL COMMENCE NO LATER
- THAN SEVEN YEARS FROM THE ACT, OMISSION OR FAILURE COMPLAINED OF OR LAST
- TREATMENT WHERE THERE IS CONTINUOUS  TREATMENT  FOR  THE  SAME  ILLNESS,
- INJURY  OR  CONDITION  WHICH  GAVE RISE TO THE ACT, OMISSION OR FAILURE;
- PROVIDED, HOWEVER, THAT WHERE THE ACTION IS BASED UPON THE DISCOVERY  OF
- A  FOREIGN  OBJECT IN THE BODY OF A PATIENT, THE ACTION MAY BE COMMENCED
- WITHIN ONE YEAR OF THE DATE OF SUCH DISCOVERY OR OF THE DATE OF  DISCOV-
+   Section 1. Sections 3 and 4 of chapter 349 of the laws of 2015, relat-
+ ing to authorizing the village of Clayton, county of Jefferson to trans-
+ fer  and  convey  certain parklands to Dean Hyde in exchange for certain
+ lands owned by Dean Hyde which will be used as parkland, are amended  to
+ read as follows:
+   § 3. The lands to be alienated are described as follows:
+   All  that  parcel of land located in the Village of Clayton, County of
+ Jefferson and State of New York, bounded and described as follows:
+   Beginning at a [railroad spike set at the northeast corner of a parcel
+ of land] POINT IN THE DIVISION LINE BETWEEN LANDS conveyed to Dean  Hyde
+ (Liber 1855, Page 245), [said railroad spike set also being in the divi-
+ sion  line  between said lands conveyed to Hyde on the southwest] ON THE
+ SOUTH  and  lands  conveyed  to  the  Village  of  Clayton   (Instrument
+ 2004-00003418)  on  the  north [and east (the following described parcel
+ being a part of thereof)], SAID POINT OF BEGINNING ALSO BEING  SOUTH  74
+ DEGREES  07  MINUTES  WEST,  6.91  FEET ALONG SAID DIVISION LINE FROM AN
+ EXISTING RAILROAD SPIKE AT THE NORTHEAST CORNER OF SAID  LANDS  CONVEYED
+ TO HYDE; and runs thence from the point of beginning South 74 degrees 07
+ minutes  West,  [25.00]  24.00 feet along [the north line of said lands]
+ SAID DIVISION LINE TO A POINT AT THE NORTHEAST CORNER OF  A  161  SQUARE
+ FOOT  PARCEL  TO  BE  conveyed [to Hyde to a point; thence passing] FROM
+ HYDE TO THE VILLAGE OF CLAYTON; THENCE NORTH 20 DEGREES  34  MINUTES  57
+ SECONDS  WEST,  15.93 FEET through said lands conveyed to the Village of
+ Clayton [the following three courses and distances: 1) North 15  degrees
+ 53  minutes  West, 12.00 feet to a point; 2)] (INSTRUMENT 2004-00003418)
  
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
-                                                            LBD13265-01-7
+                                                            LBD15475-02-8
 
- S. 6800                             2
- 
- ERY OF FACTS WHICH WOULD REASONABLY LEAD TO SUCH DISCOVERY, WHICHEVER IS
- EARLIER.
-   §  2. Section 214-a of the civil practice law and rules, as amended by
- chapter 485 of the laws of 1986, is amended to read as follows:
-   § 214-a. Action for medical, dental or  podiatric  malpractice  to  be
- commenced  within  two  years  and six months; exceptions. An action for
- medical, dental or podiatric malpractice must be  commenced  within  two
- years  and six months of the ACCRUAL OF ANY SUCH ACTION.  THE ACCRUAL OF
- AN ACTION OCCURS AT THE LATER OF EITHER (A) WHEN ONE KNOWS OR REASONABLY
- SHOULD HAVE KNOWN OF THE ALLEGED NEGLIGENT FAILURE TO DIAGNOSE A  MALIG-
- NANT TUMOR OR CANCER, WHETHER BY ACT OR OMISSION AND KNOWS OR REASONABLY
- SHOULD  HAVE  KNOWN  THAT  SUCH NEGLIGENT ACT OR OMISSION HAS CAUSED THE
- INJURY; OR (B) THE DATE OF THE LAST TREATMENT WHERE THERE IS  CONTINUOUS
- TREATMENT  FOR  THE SAME ILLNESS, INJURY OR CONDITION WHICH GAVE RISE TO
- THE ACCRUAL OF AN ACTION. HOWEVER, SUCH ACTION SHALL COMMENCE  NO  LATER
- THAN SEVEN YEARS FROM THE act, omission or failure complained of or last
- treatment  where  there  is  continuous  treatment for the same illness,
- injury or condition which gave rise to the said act, omission  or  fail-
- ure;  provided, however, that where the action is based upon the discov-
- ery of a foreign object in the body of the patient, the  action  may  be
- commenced  within  one year of the date of such discovery or of the date
- of discovery of facts which would reasonably  lead  to  such  discovery,
- whichever  is earlier. For the purpose of this section the term "contin-
- uous treatment" shall not include examinations undertaken at the request
- of the patient for the sole purpose of ascertaining  the  state  of  the
- patient's  condition.  For the purpose of this section the term "foreign
- object" shall not include a chemical compound, fixation device or  pros-
- thetic aid or device.
-   §  3.  With regard to any person, who within two years and  six months
- (or in actions to which section 50-e or 50-i of  the  general  municipal
- law  or section 10 of the court of claims act apply, the period applica-
- ble under such sections) prior to the effective date of  this  act,  (a)
- knew  or  reasonably  should  have  known of a negligent act or omission
- constituting failure to diagnose a malignant tumor or cancer,  and  knew
- or  reasonably should have known that such negligent act or omission has
- caused the injury, or (b) within two years and six months (or in actions
- to which section 50-e or 50-i of the general municipal law or section 10
- of the court of claims act  apply,  the  period  applicable  under  such
- sections) of his or her last treatment where there was continuous treat-
- ment  for  the  same  illness,  injury  or  condition giving rise to the
- accrual of an action for  failure  to  diagnose  a  malignant  tumor  or
- cancer; notwithstanding any other provision of law to the contrary, such
- person's  action shall be deemed to accrue on the effective date of this
- act and shall be commenced within  two  years  and  six  months  (or  in
- actions  to  which  section 50-e or 50-i of the general municipal law or
- section 10 of the court of claims act apply, the period applicable under
- such sections) of such effective date, provided that if an action  would
- be  timely pursuant to subdivision (a) of this section, such action must
- be commenced within seven years of the act or omission  referred  to  in
- subdivision  (a)  of  this  section.   Where a specific provision of law
- exists in any other provision of law  which  is  inconsistent  with  the
- provisions of this act, such provision shall apply unless a provision of
- this  act specifies that such provision of this act shall apply notwith-
- standing any other provision of law.
-   § 4. This act shall take effect immediately.
+ S. 8536                             2
+
+ AND GENERALLY ALONG A CHAIN LINK FENCE  TO  A  POINT;  THENCE  North  74
+ degrees  07  minutes  East,  [25.00]  25.30 feet CONTINUING THROUGH SAID
+ LANDS CONVEYED TO THE VILLAGE OF CLAYTON to a point; [3)]  THENCE  South
+ 15  degrees  53 minutes East, [12.00] 15.87 feet CONTINUING THROUGH SAID
+ LANDS CONVEYED TO THE VILLAGE OF CLAYTON AND  GENERALLY  ALONG  A  CHAIN
+ LINK  FENCE, to the point of beginning, containing [300] 391 square feet
+ of land, MORE OR LESS.
+   § 4. The replacement parklands are described as follows:
+   All that parcel of land located in the Village of Clayton,  County  of
+ Jefferson and State of New York, bounded and described as follows:
+   Beginning at an existing iron plug at the northwest corner of a parcel
+ of land conveyed to Dean Hyde (Liber 1855, Page 245), said existing iron
+ plug also being in the division line between said lands conveyed to Hyde
+ on  the  south  and lands conveyed to the Village of Clayton (Instrument
+ 2004-00003418) on the north, said existing iron plug  further  being  in
+ the  west  line  of a grant of lands underwater formerly conveyed by the
+ People of the State of New York to Raymond E. Secor,  Bernice  O.  Secor
+ and  James  J.  Brabant  (Liber 929, Page 944); and runs thence from the
+ point of beginning North 74 degrees 07 minutes East,  10.20  feet  along
+ the  division  line between said lands conveyed to Hyde on the south and
+ said lands conveyed to the Village of Clayton on the north to  a  point;
+ thence South 17 degrees 52 minutes East, 15.44 feet passing through said
+ lands  conveyed to Hyde to a drill hole at the northeast corner of lands
+ conveyed to Bruce N. Beattie and Cynthia S. Beattie  (Liber  1889,  Page
+ 125);  thence  South  74  degrees  15 minutes West, 10.63 feet along the
+ north line of said lands conveyed to Beattie to a point in the aforemen-
+ tioned west line of a grant of lands  underwater  formerly  conveyed  to
+ Secor  and  Brabant  and along the west line of the aforementioned lands
+ conveyed to Hyde, said point also being  North  74  degrees  15  minutes
+ East, 0.68 feet from a chiseled "V" in concrete; thence North 16 degrees
+ 16  minutes  West, 15.41 feet along the west line of said grant of lands
+ underwater formerly conveyed to Secor and Brabant  and  along  the  west
+ line  of said lands conveyed to Hyde to the point of beginning, contain-
+ ing 161 square feet of land, MORE OR LESS.
+   § 2. This act shall take effect immediately.
 ```
