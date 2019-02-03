@@ -1,5 +1,6 @@
 # Relates to use of personal confidential information received from veterans or family members of veterans receiving services from the state
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -62,3 +63,4 @@ S T A T E   O F   N E W   Y O R K
  have  become a law; provided that any rules or regulations necessary for
  the implementation of this act on its effective date shall be promulgat-
  ed on or before such date.
+```
