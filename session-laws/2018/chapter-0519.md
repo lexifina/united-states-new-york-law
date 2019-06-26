@@ -1,5 +1,6 @@
 # Relates to permitting certain physicians to practice medicine in New York state if they are licensed to practice in another state or territory
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -63,3 +64,4 @@ S T A T E   O F   N E W   Y O R K
  ment and/or repeal of any rule or regulation necessary for the implemen-
  tation of this act on its effective date are authorized and directed  to
  be made and completed on or before such date.
+```
