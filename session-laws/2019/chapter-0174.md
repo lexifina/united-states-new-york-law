@@ -1,0 +1,90 @@
+# Relates to the sale of alcoholic beverages for consumption at the New York state fair; repealer
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  4812--B
+     Cal. No. 652
+ 
+                        2019-2020 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                              March 26, 2019
+                                ___________
+ 
+ Introduced  by  Sens.  MAY, ANTONACCI -- read twice and ordered printed,
+   and when printed to be committed to the  Committee  on  Investigations
+   and  Government  Operations  --  committee  discharged,  bill amended,
+   ordered reprinted as amended and  recommitted  to  said  committee  --
+   reported  favorably  from  said committee, ordered to first and second
+   report, ordered to a third reading,  amended  and  ordered  reprinted,
+   retaining its place in the order of third reading
+ 
+ AN  ACT  to amend the alcoholic beverage control law, in relation to the
+   sale of alcoholic beverages for consumption  at  the  New  York  state
+   fair;  and  to repeal subdivision 9 of section 76 and subdivision 3 of
+   section 97 of such law relating thereto
+ 
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section  1.  The alcoholic beverage control law is amended by adding a
+ new section 97-b to read as follows:
+   § 97-B. SALE OF ALCOHOLIC BEVERAGES AT THE NEW YORK STATE  FAIR.    1.
+ FOR PURPOSES OF THIS SECTION, THE NEW YORK STATE FAIR AND NEW YORK STATE
+ FAIRGROUNDS  SHALL HAVE THE SAME MEANING AND PURPOSE AS IN ARTICLE TWO-A
+ OF THE AGRICULTURE AND MARKETS LAW.
+   2. IN ADDITION TO ANY LICENSE ISSUED PURSUANT TO  SECTION  FIFTY-FIVE,
+ SIXTY-FOUR,  SIXTY-FOUR-A,  SIXTY-FOUR-C,  SIXTY-FOUR-D,  EIGHTY-ONE  OR
+ EIGHTY-ONE-A OF THIS CHAPTER FOR A PREMISES LOCATED UPON  THE  NEW  YORK
+ STATE  FAIRGROUNDS, THE LIQUOR AUTHORITY IS HEREBY AUTHORIZED TO ISSUE A
+ TEMPORARY PERMIT TO THE HOLDER OF A CONCESSIONAIRE'S LICENSE  ISSUED  BY
+ THE DIVISION OF THE NEW YORK STATE FAIR IN THE DEPARTMENT OF AGRICULTURE
+ AND MARKETS.
+   3.  (A) SUCH PERMIT SHALL ALLOW FOR THE SALE OF ALCOHOLIC BEVERAGES BY
+ THE PERMIT HOLDER FOR CONSUMPTION UPON THE PREMISES  KNOWN  AS  THE  NEW
+ YORK  STATE  FAIRGROUNDS  DURING  THE ANNUAL NEW YORK STATE FAIR FOR THE
+ CALENDAR YEAR SUCH PERMIT IS ISSUED.
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD10858-03-9
+
+ S. 4812--B                          2
+ 
+   (B) SUCH A PERMIT SHALL ALSO ALLOW THE HOLDER THEREOF TO  STORE  ALCO-
+ HOLIC BEVERAGES UPON THE NEW YORK STATE FAIRGROUNDS, IN AREAS DESIGNATED
+ BY  THE  CONCESSIONAIRE'S  LICENSE,  DURING  THE  SEVEN DAYS IMMEDIATELY
+ PRECEDING AND THE SEVEN DAYS IMMEDIATELY FOLLOWING THE  STATE  FAIR  FOR
+ WHICH THE PERMIT HAS BEEN ISSUED.
+   (C)  SUCH  PERMIT  HOLDER  MUST DISPLAY ITS PERMIT AT ALL LOCATIONS AS
+ AUTHORIZED BY THE CONCESSIONAIRE'S LICENSE AND THE AUTHORITY.
+   4. THE HOLDER OF AN ON-PREMISES LICENSE ISSUED FOR A PREMISES  LOCATED
+ UPON  THE  NEW  YORK  STATE FAIRGROUNDS MAY EXERCISE THE PRIVILEGES OF A
+ PERMIT ISSUED UNDER THIS SECTION WITHOUT THE NEED TO OBTAIN SUCH PERMIT.
+ PROVIDED, HOWEVER, THAT THE LICENSEE MAY ONLY SELL SUCH ALCOHOLIC BEVER-
+ AGES AS MAY BE SOLD UNDER THE TERMS OF ITS LICENSE.
+   5. THE HOLDER OF A MANUFACTURING LICENSE ISSUED  PURSUANT  TO  SECTION
+ THIRTY-ONE,  FIFTY-ONE,  FIFTY-ONE-A, FIFTY-EIGHT, FIFTY-EIGHT-C, SEVEN-
+ TY-SIX OR SEVENTY-SIX-A OF THIS CHAPTER OR SUBDIVISION TWO-C OF  SECTION
+ SIXTY-ONE OF THIS CHAPTER MAY EXERCISE THE PRIVILEGES OF A PERMIT ISSUED
+ UNDER  THIS SECTION WITHOUT NEED TO OBTAIN SUCH PERMIT. PROVIDED, HOWEV-
+ ER, THAT THE LICENSEE: (A) HOLDS A CONCESSIONAIRE'S  LICENSE  ISSUED  BY
+ THE DIVISION OF THE NEW YORK STATE FAIR IN THE DEPARTMENT OF AGRICULTURE
+ AND  MARKETS;  AND  (B) MAY ONLY SELL SUCH ALCOHOLIC BEVERAGES AS MAY BE
+ SOLD FOR ON-PREMISES CONSUMPTION AT  ITS  LICENSED  PREMISES  UNDER  THE
+ TERMS OF ITS LICENSE.
+   6. THE EXERCISE OF THE PRIVILEGES OF A PERMIT UNDER THIS SECTION SHALL
+ BE SUBJECT TO: (A) SUCH RULES OF THE LIQUOR AUTHORITY AS IT DEEMS NECES-
+ SARY; AND (B) THE PROVISIONS OF A CONCESSIONAIRE'S AGREEMENT BETWEEN THE
+ PERMIT HOLDER OR LICENSEE AND THE DIVISION OF THE NEW YORK STATE FAIR IN
+ THE DEPARTMENT OF AGRICULTURE AND MARKETS.
+   7. THE FEE FOR SUCH PERMIT SHALL BE TWO HUNDRED SIXTY DOLLARS.
+   § 2. Subdivision 9 of section 76 of the alcoholic beverage control law
+ is REPEALED.
+   § 3. Subdivision 3 of section 97 of the alcoholic beverage control law
+ is REPEALED.
+   § 4. This act shall take effect immediately.
+```
