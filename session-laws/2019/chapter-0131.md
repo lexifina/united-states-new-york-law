@@ -1,5 +1,6 @@
 # Relates to vacating records for certain proceedings and modifies the definition of smoking
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -228,3 +229,4 @@ S T A T E   O F   N E W   Y O R K
  DEFINED IN SECTION THIRTY-THREE HUNDRED TWO OF THIS CHAPTER.
    § 9. This act shall take effect on the thirtieth day  after  it  shall
  have become a law.
+```
