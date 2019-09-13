@@ -1,0 +1,63 @@
+# Relates to an exemption for certain property from the prohibition of alcohol sales within a certain distance from a church
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                   7131
+ 
+                        2019-2020 Regular Sessions
+ 
+                           I N  A S S E M B L Y
+ 
+                              April 10, 2019
+                                ___________
+ 
+ Introduced  by  M. of A. PEOPLES-STOKES -- read once and referred to the
+   Committee on Governmental Operations
+ 
+ AN ACT to amend the alcoholic beverage control law,  in  relation  to  a
+   license to sell liquor at retail for consumption on certain premises
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. Subdivision 7 of  section  64  of  the  alcoholic  beverage
+ control  law  is  amended  by  adding  a new paragraph (e-11) to read as
+ follows:
+   (E-11) NOTWITHSTANDING THE PROVISIONS OF PARAGRAPH (A) OF THIS  SUBDI-
+ VISION,  THE  AUTHORITY  MAY  ISSUE  A  RETAIL  LICENSE  FOR ON-PREMISES
+ CONSUMPTION FOR A PREMISES WHICH SHALL BE  LOCATED  WITHIN  TWO  HUNDRED
+ FEET  OF  A  BUILDING  OCCUPIED AS A CHURCH, SYNAGOGUE OR OTHER PLACE OF
+ WORSHIP, PROVIDED SUCH PREMISES CONSTITUTE A PREMISES FOR  THE  SALE  OF
+ FOOD  OR  BEVERAGES  AT  RETAIL  FOR CONSUMPTION ON THE PREMISES LOCATED
+ WHOLLY WITHIN  THE  BOUNDARIES  OF  THE  COUNTY  OF  ERIE,  BOUNDED  AND
+ DESCRIBED AS FOLLOWS:
+   ALL  THAT  TRACT  OR  PARCEL  OF LAND, SITUATE IN THE CITY OF BUFFALO,
+ COUNTY OF ERIE AND STATE OF NEW  YORK,  AND  BOUNDED  AND  DESCRIBED  AS
+ FOLLOWS:  BEING  PART  OF  LOT  NUMBER SEVENTY-ONE (71), TOWNSHIP ELEVEN
+ (11), RANGE EIGHT (8) OF THE HOLLAND LAND  COMPANY'S  SURVEY  AND  IN  A
+ SUBDIVISION  OF  PART  OF SAID LOTS 71 AND 72, MADE FOR MAIN STREET LAND
+ AND IMPROVEMENT CO., BY C.F.  WITMER, SURVEYOR, A MAP OF WHICH  SUBDIVI-
+ SION  IS  ON  FILE  IN  ERIE COUNTY CLERK'S OFFICE UNDER COVER 292. THIS
+ PREMISES HERBY CONVEYED BEING DESIGNATED AS SUBDIVISION LOT NO.  THIRTY-
+ NINE (39) IN BLOCK "C" AND BOUNDED AND DESCRIBED AS FOLLOWS:
+   BEGINNING  AT  A  POINT IN THE WESTERLY LINE OF MAIN STREET THIRTY-SIX
+ AND ONE-HALF (36-1/2) FEET NORTHERLY  FROM  ITS  INTERSECTION  WITH  THE
+ NORTHERLY  LINE OF HEATH STREET (FORMERLY MORTON STREET). RUNNING THENCE
+ NORTHERLY ALONG  SAID  LINE  OF  MAIN  STREET  THIRTY-SIX  AND  ONE-HALF
+ (36-1/2)  FEET;  THENCE  WESTERLY AT RIGHT ANGLES WITH SAID LINE OF MAIN
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD11091-01-9
+
+ A. 7131                             2
+ 
+ STREET TO A SIXTEEN (16) FOOT ALLEY; THENCE SOUTHERLY ALONG THE EASTERLY
+ LINE OF SAID ALLEY TO A POINT WHERE A LINE DRAWN AT  RIGHT  ANGLES  WITH
+ SAID LINE OF MAIN STREET WOULD INTERSECT SAID LINE OF MAIN STREET AT THE
+ PLACE  OF BEGINNING AND THENCE EASTERLY AT RIGHT ANGLES WITH MAIN STREET
+ TO THE SAID LINE OF MAIN STREET AT THE PLACE OF BEGINNING.
+   § 2. This act shall take effect immediately.
+```
