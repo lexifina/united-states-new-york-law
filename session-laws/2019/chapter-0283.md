@@ -1,0 +1,209 @@
+# Relates to amending chapter 450 of the laws of 2018, in relation to revising the metes and bounds of the parkland property to be alienated
+
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  7634--A
+ 
+                        2019-2020 Regular Sessions
+ 
+                           I N  A S S E M B L Y
+ 
+                               May 14, 2019
+                                ___________
+ 
+ Introduced  by  M. of A. McDONALD, FAHY -- read once and referred to the
+   Committee on Local Governments -- committee discharged, bill  amended,
+   ordered reprinted as amended and recommitted to said committee
+ 
+ AN ACT to amend chapter 450 of the laws of 2018, authorizing the city of
+   Albany  to  alienate  certain  lands  used as parkland and to dedicate
+   certain other lands as parklands, in relation to  revising  the  metes
+   and bounds of the parkland property to be alienated
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1.  Section 3 of chapter 450 of the laws of 2018,  authorizing
+ the  city  of  Albany  to alienate certain lands used as parkland and to
+ dedicate certain other  lands  as  parklands,  is  amended  to  read  as
+ follows:
+   § 3. The parklands authorized by section one of this act to be discon-
+ tinued as parklands are described as follows:
+ ALL  that certain piece or parcel of land located in the City of Albany,
+ County of Albany, State of New York and being more particularly  bounded
+ and described as follows:
+ PARCEL 1
+ Commencing  at  a point on the westerly street boundary of Martin Luther
+ King Jr. Boulevard at its intersection with the southerly street bounda-
+ ry of Park Avenue and running along the said westerly street boundary of
+ Martin Luther King Jr. Boulevard a distance of 235± feet to the point of
+ beginning of the herein described Parkland Alienation Parcel  1;  thence
+ continuing along said westerly street boundary of Martin Luther King Jr.
+ Boulevard the following two (2) courses and distances:
+   1.  South 24°31'32" West, a distance of 9.53 feet to a point of curva-
+ ture; and
+   2. along a curve to the left having a radius of 308.00  feet,  an  arc
+ length  of 47.87 feet and a chord of South 20°04'22" West, a distance of
+ 47.82 feet to a point;
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD11596-08-9
+
+ A. 7634--A                          2
+ 
+ Thence running through lands now or formerly of the City of Albany,  Tax
+ Parcel 76.10-1-3, the following sixteen (16) courses and distances:
+   1. North 84°48'55" West, a distance of 68.00 feet to a point;
+   2. South 05°11'05" West, a distance of 40.76 feet to a point;
+   3. South 53°21'58" West, a distance of 17.83 feet to a point;
+   4. South 63°54'14" West, a distance of 16.84 feet to a point;
+   5.  South  70°11'06"  West,  a  distance  of 139.34 feet to a point of
+ curvature;
+   6. along a curve to the right having a radius of 328.96 feet,  an  arc
+ length  of 84.34 feet and a chord of North 42°37'38" West, a distance of
+ 84.11 feet to a point;
+   7. North 35°16'56" West, a distance of 54.59 feet to a point;
+   8. North 05°11'03" East, a distance of 109.30 feet to a point;
+   9. North 39°02'50" West, a distance of 575.64 feet to a point;
+   10. North 50°57'31" East, a distance of 80.00 feet to a point;
+   11. South 39°02'50" East, a distance of 579.49 feet to a point;
+   12. South 84°48'57" East, a distance of 179.54 feet to a point;
+   13. North 50°05'39" East, a distance of 28.88 feet to a point;
+   14. South 39°54'21" East, a distance of 57.00 feet to a point;
+   15. South 50°05'39" West, a distance of 21.49 feet to a point; and
+   16. South 39°54'21" East, a distance of 70.63 feet  to  the  point  or
+ place of beginning.
+ Containing 109,051 square feet or 2.50 acres of land, more or less.
+ Subject to all rights, easements, covenants or restrictions of record.
+ Subject  to  any statement of facts that an up to date abstract of title
+ would disclose.
+   PARCEL 1A-2019
+   COMMENCING AT A POINT ON THE WESTERLY STREET BOUNDARY OF MARTIN LUTHER
+ KING JR. BOULEVARD AT ITS INTERSECTION WITH THE SOUTHERLY STREET BOUNDA-
+ RY OF PARK AVENUE AND RUNNING ALONG THE SAID WESTERLY STREET BOUNDARY OF
+ MARTIN LUTHER KING JR. BOULEVARD A DISTANCE OF 235± FEET TO THE POINT OF
+ BEGINNING OF PARKLAND ALIENATION PARCEL 1-2018; THENCE CONTINUING  ALONG
+ SAID  WESTERLY  STREET  BOUNDARY OF MARTIN LUTHER KING JR. BOULEVARD THE
+ FOLLOWING TWO (2) COURSES AND DISTANCES:
+   1. SOUTH 24°31'32" WEST, A DISTANCE OF 9.53 FEET TO A POINT OF  CURVA-
+ TURE; AND
+   2.  ALONG  A  CURVE TO THE LEFT HAVING A RADIUS OF 308.00 FEET, AN ARC
+ LENGTH OF 47.87 FEET AND A CHORD OF SOUTH 20°04' 22" WEST, A DISTANCE OF
+ 47.82 FEET TO A POINT; THENCE RUNNING THROUGH LANDS NOW OR  FORMERLY  OF
+ THE CITY OF ALBANY, TAX PARCEL 76.10-1-3, THE FOLLOWING FOUR (4) COURSES
+ AND DISTANCES:
+   1. NORTH 84°48'55" WEST, A DISTANCE OF 68.00 FEET TO A POINT; THENCE
+   2. SOUTH 05°11'05" WEST, A DISTANCE OF 40.76 FEET TO A POINT; THENCE
+   3. SOUTH 53°21'58" WEST, A DISTANCE OF 17.83 FEET TO A POINT; AND
+   4.  SOUTH  63°54'14"  WEST,  A  DISTANCE OF 11.29 FEET TO THE POINT OF
+ BEGINNING OF PARCEL 1A-2019;
+   THENCE RUNNING THROUGH LANDS NOW OR FORMERLY OF THE  CITY  OF  ALBANY,
+ TAX PARCEL 76.10-1-3 FROM SAID POINT OF BEGINNING THE FOLLOWING THIRTEEN
+ (13) COURSES AND DISTANCES:
+   1. SOUTH 16°26'04" EAST, A DISTANCE OF 80.27 FEET TO A POINT; THENCE
+   2. NORTH 84°34'57" WEST, A DISTANCE OF 169.18 FEET TO A POINT; THENCE
+   3. NORTH 80°13'24" WEST, A DISTANCE OF 43.33 FEET TO A POINT; THENCE
+   4. NORTH 49°52'12" WEST, A DISTANCE OF 62.43 FEET TO A POINT; THENCE
+   5. NORTH 22°02'21" WEST, A DISTANCE OF 52.28 FEET TO A POINT; THENCE
+   6. NORTH 36°57'46" WEST, A DISTANCE OF 27.78 FEET TO A POINT; THENCE
+   7. NORTH 46°25'00" EAST, A DISTANCE OF 33.06 FEET TO A POINT; THENCE
+
+ A. 7634--A                          3
+
+   8. SOUTH 84°42'13" EAST, A DISTANCE OF 25.96 FEET TO A POINT; THENCE
+   9. SOUTH 05°11'03" WEST, A DISTANCE OF 20.94 FEET TO A POINT; THENCE
+   10.  SOUTH  35°16'56"  EAST,  A  DISTANCE  OF 54.59 FEET TO A POINT OF
+ CURVATURE; THENCE
+   11. ALONG A CURVE TO THE LEFT HAVING A RADIUS OF 328.96 FEET, A LENGTH
+ OF 84.34 FEET AND A CHORD OF SOUTH 42°37'38" EAST, A DISTANCE  OF  84.11
+ FEET TO A POINT; THENCE
+   12. NORTH 70°11'06" EAST, A DISTANCE OF 139.34 FEET TO A POINT; AND
+   13.  NORTH  63°54'14"  EAST,  A  DISTANCE OF 5.55 FEET TO THE POINT OF
+ BEGINNING.
+ PARCEL 1B-2019
+ COMMENCING AT THE EASTERLY END OF COURSE NUMBER 8 ABOVE; THENCE  RUNNING
+ NORTH  05°11'03" EAST THROUGH LANDS NOW OR FORMERLY OF THE CITY OF ALBA-
+ NY, TAX PARCEL 76.10-1-3, A DISTANCE OF  71.54  FEET  TO  THE  POINT  OF
+ BEGINNING OF PARCEL 1B-2019;
+   THENCE  RUNNING  THROUGH  LANDS NOW OR FORMERLY OF THE CITY OF ALBANY,
+ TAX PARCEL 76.10-1-3 FROM SAID POINT OF BEGINNING THE  FOLLOWING  ELEVEN
+ (11) COURSES AND DISTANCES:
+   1. NORTH 79°46'31" WEST, A DISTANCE OF 34.82 FEET TO A POINT; THENCE
+   2. NORTH 71°43'00" WEST, A DISTANCE OF 27.08 FEET TO A POINT; THENCE
+   3. NORTH 54°17'59" WEST, A DISTANCE OF 25.52 FEET TO A POINT; THENCE
+   4. NORTH 44°42'20" WEST, A DISTANCE OF 40.46 FEET TO A POINT; THENCE
+   5. NORTH 41°36'54" WEST, A DISTANCE OF 42.80 FEET TO A POINT; THENCE
+   6. NORTH 39°49'38" WEST, A DISTANCE OF 44.83 FEET TO A POINT; THENCE
+   7. NORTH 35°13'26" WEST, A DISTANCE OF 96.34 FEET TO A POINT; THENCE
+   8. NORTH 35°32'30" WEST, A DISTANCE OF 44.73 FEET TO A POINT; THENCE
+   9. NORTH 51°44'19" EAST, A DISTANCE OF 53.15 FEET TO A POINT; THENCE
+   10. SOUTH 39°02'50" EAST, A DISTANCE OF 329.64 FEET TO A POINT; AND
+   11.  SOUTH  05°11'03"  WEST,  A DISTANCE OF 16.83 FEET TO THE POINT OF
+ BEGINNING.
+ BOTH PARCELS CONTAINING A TOTAL OF 0.75 ACRES OF LAND MORE OR LESS.
+ PARCEL 2A-2019
+ COMMENCING AT A POINT ON THE WESTERLY STREET BOUNDARY OF  MARTIN  LUTHER
+ KING JR.  BOULEVARD AT ITS INTERSECTION WITH THE SOUTHERLY STREET BOUND-
+ ARY  OF  PARK AVENUE AND RUNNING ALONG THE SAID WESTERLY STREET BOUNDARY
+ OF MARTIN LUTHER KING JR. BOULEVARD A DISTANCE OF 235± FEET TO THE POINT
+ OF BEGINNING OF PARKLAND ALIENATION  PARCEL  1-2018;  THENCE  CONTINUING
+ ALONG  SAID WESTERLY STREET BOUNDARY OF MARTIN LUTHER KING JR. BOULEVARD
+ THE FOLLOWING TWO (2) COURSES AND DISTANCES:
+   1. SOUTH 24°31'32" WEST, A DISTANCE OF 9.53 FEET TO A POINT OF  CURVA-
+ TURE; AND
+   2.  ALONG  A  CURVE TO THE LEFT HAVING A RADIUS OF 308.00 FEET, AN ARC
+ LENGTH OF 47.87 FEET AND A CHORD OF SOUTH 20°04'22" WEST, A DISTANCE  OF
+ 47.82 FEET TO THE POINT OF BEGINNING OF PARCEL 2A-2019;
+   THENCE RUNNING ALONG THE SAID WESTERLY STREET BOUNDARY OF MARTIN LUTH-
+ ER  KING JR.  BOULEVARD FROM SAID POINT OF BEGINNING THE FOLLOWING SEVEN
+ (7) COURSES AND DISTANCES:
+   1. SOUTH 13°04'38" WEST, A DISTANCE OF 27.33 FEET TO A POINT; THENCE
+   2. SOUTH 07°59'28" WEST, A DISTANCE OF 27.33 FEET TO A POINT; THENCE
+   3. SOUTH 05°26'52" WEST, A DISTANCE OF 35.04 FEET TO A POINT; THENCE
+   4. SOUTH 05°26'52" WEST, A DISTANCE OF 41.82 FEET TO A POINT; THENCE
+   5. SOUTH 05°26'52" WEST, A DISTANCE OF 91.72 FEET TO A POINT; THENCE
+   6. SOUTH 06°16'57" WEST, A DISTANCE OF 36.63 FEET TO A POINT; AND
+   7. SOUTH 07°22'28" WEST, A DISTANCE OF 10.80 FEET TO A  POINT;  THENCE
+ TURNING AND RUNNING THROUGH LANDS NOW OR FORMERLY OF THE CITY OF ALBANY,
+ TAX PARCEL 76.10-1-3, THE FOLLOWING FIVE (5) COURSES AND DISTANCES:
+
+ A. 7634--A                          4
+ 
+   1. NORTH 16°26'04" WEST, A DISTANCE OF 227.88 FEET TO A POINT; THENCE
+   2. NORTH 63°54'14" EAST, A DISTANCE OF 11.29 FEET TO A POINT; THENCE
+   3. NORTH 53°21'58" EAST, A DISTANCE OF 17.38 FEET TO A POINT; THENCE
+   4. NORTH 05°11'05" EAST, A DISTANCE OF 40.76 FEET TO A POINT; AND
+   5.  SOUTH  84°48'55"  EAST,  A  DISTANCE OF 68.00 FEET TO THE POINT OF
+ BEGINNING.
+ PARCEL 2B-2019
+ COMMENCING AT A POINT ON THE EASTERLY STREET BOUNDARY OF  MARTIN  LUTHER
+ KING JR.  BOULEVARD AT ITS INTERSECTION WITH THE NORTHERLY STREET BOUND-
+ ARY OF MORTON AVENUE AND RUNNING ALONG THE SAID NORTHERLY STREET BOUNDA-
+ RY OF MORTON AVENUE A DISTANCE OF 624± FEET TO THE POINT OF BEGINNING OF
+ PARKLAND ALIENATION PARCEL 2B-2018; THENCE SOUTH 70°59'48" EAST CONTINU-
+ ING ALONG SAID NORTHERLY STREET BOUNDARY OF MORTON AVENUE, A DISTANCE OF
+ 50.00  FEET; THENCE TURNING AND RUNNING THROUGH LANDS NOW OR FORMERLY OF
+ THE CITY OF ALBANY, TAX PARCEL 76.10-1-3 FROM SAID  POINT  OF  BEGINNING
+ THE FOLLOWING FOUR (4) COURSES AND DISTANCES:
+   1. NORTH 19°00'12" EAST, A DISTANCE OF 77.67 FEET TO A POINT; THENCE
+   2. NORTH 50°48'41" WEST, A DISTANCE OF 273.01 FEET TO A POINT; THENCE
+   3. NORTH 16°26'04" WEST, A DISTANCE OF 391.83 FEET TO A POINT; AND
+   4.  NORTH  16°26'04" WEST, A DISTANCE OF 188.78 FEET TO A POINT ON THE
+ EASTERLY STREET BOUNDARY OF MARTIN LUTHER  KING  JR.  BOULEVARD;  THENCE
+ CONTINUING ALONG SAID EASTERLY STREET BOUNDARY OF MARTIN LUTHER KING JR.
+ BOULEVARD THE FOLLOWING THREE (3) COURSES AND DISTANCES:
+   1. SOUTH 09°45'16" WEST, A DISTANCE OF 26.86 FEET TO A POINT; THENCE
+   2. SOUTH 12°18'59" WEST, A DISTANCE OF 50.52 FEET TO A POINT; AND
+   3.  SOUTH  15°50'09" WEST, A DISTANCE OF 25.93 FEET TO A POINT; THENCE
+ TURNING AND RUNNING THROUGH LANDS NOW OR FORMERLY OF THE CITY OF ALBANY,
+ TAX PARCEL 76.10-1-3 THE FOLLOWING FOUR (4) COURSES AND DISTANCES:
+   1. SOUTH 16°26'04" EAST, A DISTANCE OF 98.46 FEET TO A POINT; THENCE
+   2. SOUTH 16°26'04" EAST, A DISTANCE OF 407.29 FEET TO A POINT;
+   3. SOUTH 50°48'41" EAST, A DISTANCE OF 253.58 FEET TO A POINT; AND
+   4. SOUTH 19°00'12" WEST, A DISTANCE OF 42.78  FEET  TO  THE  POINT  OF
+ BEGINNING.
+ BOTH PARCELS CONTAINING A TOTAL OF 1.29 ACRES OF LAND MORE OR LESS.
+   §  2.  This  act  shall take effect immediately and shall be deemed to
+ have been in full force on and after December 21, 2018.
