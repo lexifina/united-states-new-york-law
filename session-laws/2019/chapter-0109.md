@@ -1,5 +1,6 @@
 # Establishes the crime of unlawful dissemination or publication of an intimate image
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -217,3 +218,4 @@ S T A T E   O F   N E W   Y O R K
  PROVIDER, AS SUCH TERMS ARE DEFINED IN 47 U.S.C. § 230.
    § 5. This act shall take effect on the sixtieth  day  after  it  shall
  have become a law.
+```
