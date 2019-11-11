@@ -1,0 +1,78 @@
+# Enacts "Harper's Law" requiring tip restraint devices on certain furniture
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  4421--B
+                                                         Cal. No. 139
+ 
+                        2019-2020 Regular Sessions
+ 
+                           I N  A S S E M B L Y
+ 
+                             February 4, 2019
+                                ___________
+ 
+ Introduced   by   M.  of  A.  ZEBROWSKI,  ENGLEBRIGHT,  SIMON,  DICKENS,
+   DE LA ROSA, JAFFEE, CRESPO, GUNTHER, McDONOUGH, ORTIZ  --  Multi-Spon-
+   sored by -- M. of A.  BUCHWALD, GALEF -- read once and referred to the
+   Committee  on Consumer Affairs and Protection -- reported and referred
+   to the Committee on Codes -- reported from committee,  advanced  to  a
+   third  reading,  amended and ordered reprinted, retaining its place on
+   the order of third reading -- again amended on third reading,  ordered
+   reprinted, retaining its place on the order of third reading
+ 
+ AN  ACT  to  amend  the  general  business  law, in relation to enacting
+   "Harper's Law" requiring tip restraint devices on certain furniture
+ 
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. This act shall be known and may be cited as "Harper's Law".
+   §  2. The general business law is amended by adding a new section 399-
+ ii to read as follows:
+   § 399-II. FURNITURE TIP RESTRAINT DEVICE. 1. AS USED IN THIS SECTION:
+   (A) "FURNITURE" SHALL MEAN A CLOTHING STORAGE UNIT THAT IS  FREESTAND-
+ ING AND AT LEAST TWENTY-SEVEN INCHES IN HEIGHT INCLUDING BUT NOT LIMITED
+ TO CHESTS, DRESSERS, ARMOIRES, AND BUREAUS; AND
+   (B)  "TIP RESTRAINT DEVICE" SHALL MEAN A MECHANISM THAT IS DESIGNED TO
+ REDUCE THE RISK OF FURNITURE TIPPING OVER. SUCH  MECHANISM  MAY  INCLUDE
+ STRAPS, WALL BRACKETS, STEEL CABLES, OR PLUG AND SCREW SETS.
+   2. NO PERSON, FIRM, PARTNERSHIP, ASSOCIATION, LIMITED LIABILITY COMPA-
+ NY,  CORPORATION, OR OTHER ENTITY SHALL SELL OR OFFER TO SELL NEW FURNI-
+ TURE TO A CONSUMER AT RETAIL UNLESS THE FURNITURE CONFORMS TO  STANDARDS
+ ENDORSED  OR  ESTABLISHED BY THE FEDERAL CONSUMER PRODUCT SAFETY COMMIS-
+ SION OR, IF NO SUCH STANDARD EXISTS,  A  STANDARD  ESTABLISHED  BY  ASTM
+ INTERNATIONAL WHICH REQUIRES FURNITURE TO CONTAIN A TIP RESTRAINT DEVICE
+ AND  CARRY A PERMANENT WARNING LABEL, INCLUDING BUT NOT LIMITED TO, ASTM
+ F2057.
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD05559-04-9
+
+ A. 4421--B                          2
+ 
+   3. A PERSON, FIRM, PARTNERSHIP, ASSOCIATION, LIMITED LIABILITY  COMPA-
+ NY, CORPORATION, OR OTHER ENTITY MAY SELL OR OFFER TO SELL NEW FURNITURE
+ THAT  DOES  NOT MEET THE REQUIREMENTS IN SUBDIVISION TWO OF THIS SECTION
+ IF THE FURNITURE SOLD IS OUTSIDE THE SCOPE OF THE  STANDARDS  PRESCRIBED
+ IN  SUBDIVISION  TWO  OF  THIS  SECTION  AND  CONTAINS  A COMPATIBLE TIP
+ RESTRAINT DEVICE AND CARRIES A PERMANENT WARNING LABEL, OR IF THE FURNI-
+ TURE IS OUTSIDE THE SCOPE OF THE STANDARDS PRESCRIBED IN SUBDIVISION TWO
+ OF THIS SECTION AND THE RETAILER: (A) MAINTAINS IN STOCK AND PROMINENTLY
+ DISPLAYS WITHIN THE STORE TIP RESTRAINT DEVICES AVAILABLE FOR SALE  THAT
+ ARE  COMPATIBLE  WITH  SUCH  FURNITURE;  AND  (B)  POSTS  A NOTICE, IN A
+ CONSPICUOUS LOCATION WHICH MAY BE EASILY SEEN OR REACHED  BY  CUSTOMERS,
+ THAT,  IN LEGIBLE FORMAT, STATES: "CERTAIN FURNITURE MAY BECOME UNSTABLE
+ AND TIP OVER, LEADING TO POSSIBLE INJURY OR DEATH. TIP RESTRAINT DEVICES
+ MAY PREVENT TIPPING OF FURNITURE WHEN PROPERLY INSTALLED."
+   4. ANY  PERSON,  FIRM,  PARTNERSHIP,  ASSOCIATION,  LIMITED  LIABILITY
+ COMPANY,  CORPORATION,  OR OTHER ENTITY THAT SELLS OR OFFERS TO SELL NEW
+ FURNITURE TO A CONSUMER AT RETAIL IN VIOLATION OF THE PROVISIONS OF THIS
+ SECTION SHALL BE LIABLE FOR A CIVIL PENALTY NOT TO EXCEED  FIVE  HUNDRED
+ DOLLARS FOR EACH VIOLATION.
+   §  3.  This  act shall take effect on the ninetieth day after it shall
+ have become a law.
+```
