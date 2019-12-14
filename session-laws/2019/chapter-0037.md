@@ -1,5 +1,6 @@
 # Relates to the "driver's license access and privacy act"; repealer
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -330,3 +331,4 @@ S T A T E   O F   N E W   Y O R K
  ment and/or repeal of any rule or regulation necessary for the implemen-
  tation of this act on its effective date are authorized to be  made  and
  completed on or before such date.
+```
