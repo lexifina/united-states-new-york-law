@@ -1,5 +1,6 @@
 # Relates to establishing an electronic automated system for applications and waiting lists and to develop a written procedure for applicant selection and rejection
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -74,3 +75,4 @@ S T A T E   O F   N E W   Y O R K
  WAIT.
    § 2. This act shall take effect on the sixtieth  day  after  it  shall
  have become a law.
+```
