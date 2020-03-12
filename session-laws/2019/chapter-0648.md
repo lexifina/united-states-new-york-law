@@ -1,5 +1,6 @@
 # Relates to requiring that information be made available to parents regarding window blind safety
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -51,3 +52,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD00511-01-9
+```
