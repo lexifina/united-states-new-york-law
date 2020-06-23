@@ -1,5 +1,6 @@
 # Relates to additional information provided to employees on public work contracts
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -182,3 +183,4 @@ S T A T E   O F   N E W   Y O R K
    § 4. This act shall take effect on the one hundred eightieth day after
  it shall have become a law and shall only apply to public work contracts
  entered into on or after such effective date.
+```
