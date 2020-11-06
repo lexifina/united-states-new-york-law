@@ -1,5 +1,6 @@
 # Exempts the city of Cortland from article four of the general city law
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -37,3 +38,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD16828-01-0
+```
