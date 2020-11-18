@@ -1,0 +1,21 @@
+# N.Y. Comp. Codes R. & Regs. Tit. 1 § 2.52 - Personnel-cleanliness-item 20p
+
+All persons working in direct contact with food, food-contact surfaces, and food-packaging materials must conform to hygienic practices while on duty to the extent necessary to protect against allergen cross-contact and against contamination of food. The methods for maintaining cleanliness include:
+
+(a) Wearing outer garments suitable to the operation in a manner that protects against allergen cross-contact and against the contamination of food, food-contact surfaces, or food-packaging materials.
+
+(b) Maintaining adequate personal cleanliness.
+
+(c) Washing hands thoroughly (and sanitizing if necessary to protect against contamination with undesirable microorganisms) in an adequate hand-washing facility before starting work, after each absence from the work station, and at any other time when the hands may have become soiled or contaminated.
+
+(d) Removing all unsecured jewelry and other objects that might fall into food, equipment, or containers, and removing hand jewelry that cannot be adequately sanitized during periods in which food is manipulated by hand. If such hand jewelry cannot be removed, it may be covered by material which can be maintained in an intact, clean, and sanitary condition and which effectively protects against the contamination by these objects of the food, food-contact surfaces, or food-packaging materials.
+
+(e) Maintaining gloves, if they are used in food handling, in an intact, clean, and sanitary condition.
+
+(f) Wearing, where appropriate, in an effective manner, hair nets, headbands, caps, beard covers, or other effective hair restraints.
+
+(g) Storing clothing or other personal belongings in areas other than where food is exposed or where equipment or utensils are washed.
+
+(h) Confining the following to areas other than where food may be exposed or where equipment or utensils are washed: eating food, chewing gum, drinking beverages, or using tobacco.
+
+(i) Taking any other necessary precautions to protect against allergen cross-contact and against contamination of food, food-contact surfaces, or food-packaging materials from microorganisms or foreign substances (including perspiration, hair, cosmetics, tobacco, chemicals, and medicines applied to the skin).
