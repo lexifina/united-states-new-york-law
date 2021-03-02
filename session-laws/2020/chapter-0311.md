@@ -1,5 +1,6 @@
 # Requires the disclosure of disabled tenants' rights to reasonable accommodations
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -62,3 +63,4 @@ S T A T E   O F   N E W   Y O R K
  AVAILABLE FOR RENT.
    § 3. This act shall take effect on the ninetieth day  after  it  shall
  have become a law.
+```
