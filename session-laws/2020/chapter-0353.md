@@ -1,5 +1,6 @@
 # Relates to single-occupancy bathrooms
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -100,3 +101,4 @@ S T A T E   O F   N E W   Y O R K
  THE PUBLIC BUILDINGS LAW.
    § 6. This act shall take effect on the ninetieth day  after  it  shall
  have become a law.
+```
