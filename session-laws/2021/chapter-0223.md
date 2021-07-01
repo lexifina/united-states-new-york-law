@@ -1,0 +1,62 @@
+# Relates to establishing an elder abuse enhanced multidisciplinary team program under the office for the aging
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                   6528
+ 
+                        2021-2022 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                                May 5, 2021
+                                ___________
+ 
+ Introduced  by  Sen. PERSAUD -- (at request of the Office for the Aging)
+   -- read twice and ordered printed, and when printed to be committed to
+   the Committee on Aging
+ 
+ AN ACT to amend the elder law, in  relation  to  establishing  an  elder
+   abuse  enhanced  multidisciplinary  team program under the auspices of
+   the New York state office for the aging
+
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section  1.  The  elder  law is amended by adding a new section 225 to
+ read as follows:
+   § 225. ELDER ABUSE ENHANCED MULTIDISCIPLINARY  TEAM  PROGRAM.  1.  THE
+ OFFICE   IS HEREBY AUTHORIZED, SUBJECT TO APPROPRIATION OF FUNDS FOR THE
+ PROGRAM, TO ESTABLISH AN ELDER  ABUSE  ENHANCED  MULTIDISCIPLINARY  TEAM
+ PROGRAM  CONSISTING OF TEAMS AT THE REGIONAL OR COUNTY LEVEL FOR COMPLEX
+ CASES OF ELDER ABUSE, INCLUDING BUT NOT LIMITED TO  FINANCIAL  EXPLOITA-
+ TION,  PHYSICAL  ABUSE,  PSYCHOLOGICAL ABUSE, SEXUAL ABUSE, AND NEGLECT,
+ INVOLVING A VICTIM SIXTY YEARS OF AGE OR OLDER.
+   2. SUCH ELDER ABUSE ENHANCED MULTIDISCIPLINARY TEAMS SHALL CONSIST  OF
+ REPRESENTATION  BY  PROFESSIONALS GENERALLY AUTHORIZED TO MAKE DECISIONS
+ ON BEHALF OF THEIR AGENCY FROM PUBLIC, PRIVATE, AND VOLUNTARY  AGENCIES.
+ REPRESENTED   PROFESSIONS   MAY   INCLUDE,   BUT  ARE  NOT  LIMITED  TO,
+ HEALTH/MEDICAL,  MENTAL  HEALTH,  AGING,  PROTECTIVE   SERVICES,   HUMAN
+ SERVICES,  SOCIAL  WORK, BANKING/FINANCIAL INSTITUTIONS, LEGAL SERVICES,
+ DISTRICT ATTORNEY'S OFFICES,  LAW  ENFORCEMENT  AGENCIES,  AND  FORENSIC
+ ACCOUNTING.
+   3.  TEAMS  WILL  ALSO  CONSIST  OF A COORDINATOR WHO WILL PROVIDE CASE
+ CONSULTATION, TRIAGE CASES, FACILITATE ELDER ABUSE ENHANCED  MULTIDISCI-
+ PLINARY TEAM MEETINGS, MONITOR PROGRESS, AND FACILITATE COORDINATION AND
+ COOPERATIVE  ACTION IN THE PROVISION OF APPROPRIATE SERVICES TO AN INDI-
+ VIDUAL IDENTIFIED AS BEING A VICTIM OF ELDER ABUSE,  AS  WELL  AS  OTHER
+ DUTIES ASSOCIATED WITH THE ROLE.
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD09950-01-1
+
+ S. 6528                             2
+ 
+   4. NOTWITHSTANDING ANY OTHER PROVISION OF LAW TO THE CONTRARY, MEMBERS
+ OF  AN  ELDER ABUSE ENHANCED MULTIDISCIPLINARY TEAM MAY SHARE WITH OTHER
+ TEAM MEMBERS CLIENT-IDENTIFIABLE INFORMATION CONCERNING VICTIMS OF ELDER
+ ABUSE AS APPROPRIATE TO FACILITATE TEAM ACTIVITIES.
+   § 2. This act shall take effect immediately.
+```
