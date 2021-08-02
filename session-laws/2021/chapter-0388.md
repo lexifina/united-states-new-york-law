@@ -1,93 +1,47 @@
-# Relates to establishing a drug assistance demonstration program and authorizing emergency prescriptions
+# Authorizes Gina Kehoe to take the competitive civil service examination and be placed on the eligible civil service list for employment as a full-time police officer for the town of Montgomery police department
 
 ```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
-                                  6492--B
-     Cal. No. 555
+                                   7154
  
-                        2019-2020 Regular Sessions
+                        2021-2022 Regular Sessions
  
                              I N  S E N A T E
  
-                               June 13, 2019
+                               June 3, 2021
                                 ___________
  
- Introduced  by  Sens.  RIVERA,  CARLUCCI,  GOUNARDES, HARCKHAM, HOYLMAN,
-   KAPLAN, KRUEGER,  MAYER,  METZGER,  MYRIE,  PERSAUD,  RAMOS,  SALAZAR,
-   SEPULVEDA, SERRANO -- read twice and ordered printed, and when printed
-   to  be  committed  to  the  Committee  on  Rules -- recommitted to the
-   Committee on Health in accordance  with  Senate  Rule  6,  sec.  8  --
-   committee  discharged,  bill amended, ordered reprinted as amended and
-   recommitted to said committee -- reported favorably from said  commit-
-   tee  and  committed  to the Committee on Finance -- reported favorably
-   from said committee, ordered to first and second report, ordered to  a
-   third  reading,  amended and ordered reprinted, retaining its place in
-   the order of third reading
+ Introduced  by  Sen. SKOUFIS -- read twice and ordered printed, and when
+   printed to be committed to the Committee on Rules
  
- AN ACT to amend the public health law, in relation  to  drug  assistance
-   demonstration and emergency prescriptions
+ AN ACT to authorize Gina Kehoe of the town of  Montgomery  to  take  the
+   competitive civil service examination for the position of police offi-
+   cer  and  be placed on the eligible list for employment as a full-time
+   police officer for the town of Montgomery police department
  
-   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
  BLY, DO ENACT AS FOLLOWS:
  
-   Section 1. The public health law is amended by adding two new sections
- 279-a and 279-b to read as follows:
-   § 279-A. DRUG ASSISTANCE DEMONSTRATION PROGRAM.  1.  THE  COMMISSIONER
- SHALL  DEVELOP A DEMONSTRATION PROGRAM (THE "PROGRAM") TO PROVIDE ACCESS
- TO INSULIN AND OTHER  LIFE  SUSTAINING  MAINTENANCE  PRESCRIPTION  DRUGS
- IDENTIFIED  BY THE COMMISSIONER FOR RESIDENTS OF THE STATE WHO ARE WITH-
- OUT HEALTH COVERAGE, ARE INELIGIBLE FOR MEDICAID OR OTHER PUBLICLY FUND-
- ED HEALTH COVERAGE, OR ARE OTHERWISE DETERMINED TO BE  ELIGIBLE  BY  THE
- COMMISSIONER  AND  DEPEND  UPON  SUCH  MEDICATION FOR THEIR SURVIVAL. IN
- DEVELOPING THE PROGRAM THE COMMISSIONER SHALL:
-   (A) CONSIDER MODELING THE PROGRAM ON THE STATE'S HIV/AIDS DRUG ASSIST-
- ANCE PROGRAM PROVIDING ACCESS TO ELIGIBLE INDIVIDUALS AT CERTAIN  INCOME
- THRESHOLDS ABOVE THE FEDERAL POVERTY LEVEL; AND
-   (B)  ENGAGE  WITH  PHARMACEUTICAL  MANUFACTURERS  TO  EXPLORE A PUBLIC
- PRIVATE PARTNERSHIP TO BRING AFFORDABLE DRUGS  THROUGH  THE  PROGRAM  TO
- ELIGIBLE INDIVIDUALS.
+   Section  1.  Notwithstanding the provisions of section 58 of the civil
+ service law, including the  age  requirements  under  paragraph  (a)  of
+ subdivision  1  of  such  section,  or any other provision of law to the
+ contrary, Gina Kehoe, employed by the town of Montgomery, in the  county
+ of  Orange, as a part-time police officer, shall be eligible to take the
+ competitive civil service examination for the position of police officer
+ and shall, contingent upon her score on such examination, be eligible to
+ be placed on the eligible list for appointment  as  a  full-time  police
+ officer for the town of Montgomery police department.
+   §  2.  Gina  Kehoe shall otherwise be subject to the merit and fitness
+ provisions of the civil service law applicable to full-time police offi-
+ cers.
+   § 3. This act shall take effect immediately.
+ 
+ 
+ 
  
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
-                                                            LBD13323-13-0
-
- S. 6492--B                          2
- 
-   2. THE COMMISSIONER SHALL REPORT TO THE GOVERNOR, THE TEMPORARY PRESI-
- DENT  OF  THE SENATE, THE SPEAKER OF THE ASSEMBLY, AND THE CHAIRS OF THE
- SENATE AND ASSEMBLY HEALTH COMMITTEES ON THE AVAILABLE OPTIONS TO ESTAB-
- LISH THE PROGRAM, VARIOUS COST SHARING MODELS FOR ELIGIBLE  PARTICIPANTS
- AND  THE  RELATED  COSTS  TO  THE STATE ASSOCIATED WITH IMPLEMENTING THE
- PROGRAM. THE REPORT SHALL BE A PUBLIC DOCUMENT  POSTED  ON  THE  DEPART-
- MENT'S  WEBSITE.  THE  REPORT SHALL BE ISSUED NO LATER THAN THREE MONTHS
- AFTER THE EFFECTIVE DATE OF THIS SECTION.
-   § 279-B. EMERGENCY PRESCRIPTIONS. 1. A HEALTH CARE PRACTITIONER WHO IS
- AUTHORIZED  TO  PRESCRIBE  A  DRUG  MAY  ISSUE  A   NON-PATIENT-SPECIFIC
- PRESCRIPTION  FOR  THE  DRUG  TO  A  PHARMACIST TO DISPENSE AN EMERGENCY
- REFILL FOR AN EXPIRED PRESCRIPTION FOR THE DRUG, UNDER  SUBDIVISION  TWO
- OF THIS SECTION.
-   2.  A  PHARMACIST  MAY DISPENSE INSULIN AND RELATED SUPPLIES, OR OTHER
- LIFE SUSTAINING MAINTENANCE PRESCRIPTION DRUG IDENTIFIED BY THE  COMMIS-
- SIONER,  THROUGH  A  NON-PATIENT-SPECIFIC PRESCRIPTION, TO AN INDIVIDUAL
- WHO HAS HAD A VALID PRESCRIPTION FOR THE DRUG DURING  THE  PRIOR  TWELVE
- MONTH PERIOD WHICH HAS SINCE EXPIRED, ON AN EMERGENCY BASIS PROVIDED THE
- PHARMACIST:
-   (A)  FIRST  ATTEMPTS TO OBTAIN AN AUTHORIZATION FROM THE PRESCRIBER OF
- THE PATIENT-SPECIFIC PRESCRIPTION AND CANNOT OBTAIN  THE  AUTHORIZATION,
- AND  THE  PRESCRIBER  DOES NOT OBJECT TO DISPENSING TO THE PATIENT UNDER
- THE NON-PATIENT-SPECIFIC PRESCRIPTION;
-   (B) BELIEVES THAT, IN  THE  PHARMACIST'S  PROFESSIONAL  JUDGMENT,  THE
- INTERRUPTION  OF  THE  THERAPY  REASONABLY  MIGHT PRODUCE AN UNDESIRABLE
- HEALTH CONSEQUENCE DETRIMENTAL TO THE PATIENT'S WELFARE OR  CAUSE  PHYS-
- ICAL OR MENTAL DISCOMFORT;
-   (C)  PROVIDES  REFILL  OF  THE  PRESCRIPTION  AND THE QUANTITY OF THAT
- REFILL IS IN CONFORMITY WITH THE DIRECTIONS FOR USE UNDER  THE  PATIENT-
- SPECIFIC  PRESCRIPTION, BUT LIMITED TO AN AMOUNT NOT TO EXCEED A THIRTY-
- DAY EMERGENCY SUPPLY; AND
-   (D) NOTIFIES, WITHIN SEVENTY-TWO HOURS OF  DISPENSING  THE  REFILL  OR
- REFILLS, THE ORIGINAL PRESCRIBER THAT AN EMERGENCY PRESCRIPTION HAS BEEN
- DISPENSED.
-   § 2. This act shall take effect immediately.
+                                                            LBD11649-04-1
 ```
