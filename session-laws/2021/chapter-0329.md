@@ -1,5 +1,6 @@
 # Authorizes the New York state teachers' retirement system to accept alternate methods of postal mail for submittal of forms and applications
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -75,3 +76,4 @@ S T A T E   O F   N E W   Y O R K
  Retirement  System.  I  am a member of the American Academy of Actuaries
  and I meet the Qualification Standards of the American Academy of  Actu-
  aries to render the actuarial opinion contained herein.
+```
