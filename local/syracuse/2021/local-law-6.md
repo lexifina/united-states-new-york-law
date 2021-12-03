@@ -1,0 +1,131 @@
+# City of Syracuse Local Law No. 6 of 2021: Authorizing The Mayor To Grant And Convey All Right Title And Interest Of The City Of Syracuse In And To Parcel No. 3 Of The Abandoned Portion Of The 500 Block Of Prospect Avenue Adjacent To 522-524 North Salina Street, Syracuse, New York (Abandoned Purs
+
+Local Law Filing 
+New York State Department of State 
+Division of Corporations, State Records and Uniform Commercial Code 
+One Commerce Plaza, 99 Washington Avenue 
+Albany, NY 12231-0001 
+www.dos.ny.gov 
+(Use this form to file a local law with the Secretary of State.) 
+Text of law should be given as amended. Do not Include matter being eliminated and do not use 
+italics or underiining to indicate new matter. 
+•County [xjCity DTown nVillage 
+(Select one:} 
+of Syracuse 
+FILED 
+STATE RECORDS 
+DEC Q 3 2021 
+[DEPARTMENT OF STATE 
+Local Law No. 6 of the year 20 21 ; 
+A local law "^'^^ Syracuse authorizing the Mayor to grant and convey all right title and interest 
+(Insert Title) 
+of the City of Syracuse in and to parcel No. 3 of the abandoned portion of the 500 Block of 
+Prospect Avenue adjacent to 522-524 North Salina Street, Syracuse, New York(abandonec 
+pursuantto ordinance No. 266-2021) to SHA 2013, LLC for a total of $18,110.00 
+Be it enacted by the of the 
+(Name of Legislative Body) 
+•County [xlCity QTown GVillage 
+(Select one:) 
+of Syracuse as follows: 
+(If additional space is needed, attach pages the same size as this sheet, and number each.) 
+DOS-0239-f-l (Rev. 04/141 Paae 2 of. 
+
+{Complete the certification in the paragraph that applies to the filing of this local law and 
+strike out that which is not applicable.) 
+L {Final adoption by local legislative body only.) 
+I hereby certify that the local law annexed hereto, designated as local law No. of 20 of 
+the (County){City)(Town)(Village) of . was duly passed by the 
+—— on 20 , in accordance with the applicable 
+(Name of Legislative Body) 
+provisions of law. 
+2. {Passage by local legislative body with approval, no disapproval or repassage after disapproval by the Elective 
+Chief Executive Officer*.) 
+I hereby certify that the local law annexed hereto, designated as local law No. ^ of 20 ^ of 
+the f£oomp)(City)^^B5<s«5^aiagg:) of Syracuse y^as duly passed by the 
+Common Council Novembers 2021 , and was (approved)^akappc©>?)ed) 
+(Name of Legislative Body) 
+i^^om&S^iO&mif^mm^O!^^ by the ^^V^^ and was deemed duly adopted 
+(Elective Chief Executive Officer*) 
+on November 29 20| 211 |, in accordance w ith the applicable provisions of law. 
+3. (Final adoption by referendum.) 
+I hereby certify that the local law annexed hereto, designated as local law No. of 20 of 
+the (County)(City){Town)(Village) of was duly passed by the 
+on 20 . and was (approved)(not approved) 
+(Name of Legislative Body) 
+(repassed after disapproval) by the on 20 . 
+(Elective Chief Executive Officer*) 
+Such local law was submitted to the people by reason of a (mandatory){permissive) referendum, and received the affirmative 
+vote of a majority of the qualified electors voting thereon at the (general)(special)(annual) election held on 
+20 , in accordance with the applicable provisions of law. 
+4. (Subject to permissive referendum and final adoption because no valid petition was filed requesting referendum.) 
+I hereby certify that the local law annexed hereto, designated as local law No. of 20 of 
+the (County)(City)(Town){Village) of was duly passed by the 
+on 20 , and was (approved)(not approved) 
+(Name of Legislative Body) 
+(repassed after disapproval) by the on 20 . Such local 
+(Elective Chief Executive Officer') 
+law was subject to permissive referendum and no valid petition requesting such referendum was filed as of 
+20 , in accordance with the applicable provisions of law. 
+* Elective Chief Executive Officer means or includes the chief executive officer of a county elected on a county-wide basis or, if there 
+be none, the chairperson of the county legislative body, the mayor of a city or village, or the supervisor of a town where such officer is 
+vested with the power to approve or veto local laws or ordinances. 
+DOS-0239-f-l fRev. 04/141 Paoe 3 of' 
+
+5. (City loca! law concerning Charter revision proposed by petition.) 
+I hereby certify that the local law annexed hereto, designated as local law No '. of 20 of 
+the City of „ having been submitted to referendum pursuant to the provisions of section (36)(37) of 
+the Municipal Home Rule Law, and having received the affirmative vote of a majority of the qualified electors of such city voting 
+thereon at the (special)(general) eiection held on 20 , became operative. 
+6. (County local law concerning adoption of Charter.) 
+I hereby certify that the local law annexed hereto, designated as local law No of 20 of 
+the County of ^State of New York, having been submitted to the electors at the General Election of 
+November 20 , pursuant to subdivisions 5 and 7 of section 33 of the Municipal Home Rule Law, and having 
+received the affirmative vote of a majority of the qualified electors of the cities of said county as a unit and a majority of the 
+qualified electors of the towns of said county considered as a unit voting at said general election, became operative. 
+(If any other authorized form of final adoption has been followed, please provide an appropriate certification.) 
+I further certify that I have compared the preceding local law with the oridnal on file in this office and that the same is a 
+correct transcript therefrom and of the whole of such original loca! lawfanti wa* finajlv a^pted in the manner indicated in 
+paragraph 2 above. { { 7 17A ^ 
+City, 
+DOS-0239-f-l fRev. 04/141 Pa^e 4 of 4 
+
+Local Law No. ^ 2021 
+City of Syracuse 
+A LOCAL LAW OF THE CITY OF SYRACUSE 
+AUTHORIZEVG THE MAYOR TO GRANT AND 
+CONVEY ALL OF THE RIGHT, TITLE AND 
+INTEREST OF THE CITY OF SYRACUSE IN 
+AND TO PARCEL NO. 3 OF THE ABANDONED 
+PORTION OF THE 500 BLOCK OF PROSPECT 
+AVENUE ADJACENT TO 522-524 NORTH 
+SALINA STREET, SYRACUSE, NEW YORK 
+(ABANDONED PURSUANT TO ORDINANCE NO. 
+266-2021) TO SHA 2013, LLC FOR A TOTAL OF 
+$18,110.00 
+BE IT ENACTED, by the Common Council ofthe City of Syracuse, as follows: 
+Section 1. In accordance with the City Charter Section 6-202 (3), the Mayor is hereby 
+authorized and empowered to grant and convey to 526 North Salina Street, LLC for a total of 
+$18,110.00 ($17,356.00 plus $754.00 for appraisal work), upon such terms and provisions and 
+conditions as the Mayor may prescribe, all right, title and interest ofthe City of Syracuse in and to 
+the parcel of land known as Parcel No. 3 of the abandoned portion of the 500 Block of Prospect 
+Avenue adjacent to 522-524 North Salina Street, as described in Appendix "A" attached hereto; the 
+appraisal fee of $754.00 shall be credited to Account #426630.01. 
+Section 2. This local law shall take effect immediately subject to the provisions of the 
+Municipal Home Rule Law of the State ofNew York. 
+
+Abandonment of a Portion of Prospect Avenue-Parcel No. 3 
+ALL THAT CERTAIN PIECE OR PARCEL OF LAND situate in the City of Syracuse, County of 
+Onondaga, State ofNew York, being a portion of Prospect Avenue and being more particularly bounded 
+and described as follows: 
+Beginning at a point in the westerly line of Prospect Avenue at the intersection with the division 
+line between the lands now or formerly of SHA 2013, LLC as described in Book 5287 of Deeds at Page 
+931 on the north and the lands now or formerly of St. Joseph's Health Center Properties, Inc. as described 
+in Book 5226 of Deeds at Page 56; thence North 30 deg. 40 min. 30 sec. West along the said westerly line 
+of Prospect Avenue, a distance of 23.36 feet to a point at its intersection with the division line between 
+the said lands of SHA 2013, LLC on the south and the lands now or formerly of 526 North Salina, LLC as 
+described in Deed Instrument No. 2020-019937 on the north; thence through the existing lands known as 
+Prospect Avenue, the following four (4) courses and distances: l.)North41 deg. 59 min. 12sec.Easta 
+distance of 14.88 feet to a point; thence 2.) North 44 deg. 14 min. 33 sec. East a distance of 19.93 feet to a 
+point; thence 3.) South 30 deg. 40 min. 30 sec. East a distance of 53.16 feet to a point; and 4.) North 89 
+deg. 33 min. 40 sec. West a distance of 39.06 feet to the Point of Beginning. Containing 1,285.43 square 
+feet or 0.030 acres of land, more or less.
