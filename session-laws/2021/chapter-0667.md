@@ -1,0 +1,86 @@
+# Relates to establishing a set grace period for the use of credit card reward points
+
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  133--B
+     Cal. No. 769
+ 
+                        2021-2022 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                                (PREFILED)
+ 
+                              January 6, 2021
+                                ___________
+ 
+ Introduced  by  Sens.  MAYER,  GAUGHRAN, JACKSON, KRUEGER, LIU, MANNION,
+   MYRIE, SALAZAR -- read twice and ordered printed, and when printed  to
+   be  committed  to  the  Committee  on  Consumer Protection -- reported
+   favorably from said committee, ordered to  first  and  second  report,
+   ordered  to  a  third  reading,  passed by Senate and delivered to the
+   Assembly, recalled, vote  reconsidered,  restored  to  third  reading,
+   amended  and  ordered  reprinted,  retaining its place in the order of
+   third reading -- again amended and ordered  reprinted,  retaining  its
+   place in the order of third reading
+ 
+ AN  ACT to amend the general business law, in relation to establishing a
+   set grace period for the use of credit card reward points
+ 
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. The general business law is amended by adding a new section
+ 520-e to read as follows:
+   § 520-E. GRACE PERIOD FOR USE OF CREDIT CARD REWARD POINTS. 1. AS USED
+ IN THIS SECTION, THE FOLLOWING TERMS SHALL HAVE THE FOLLOWING MEANINGS:
+   (A) "CREDIT CARD POINTS" OR "POINTS" SHALL MEAN DENOMINATED UNITS THAT
+ CAN  BE  ACCUMULATED  IN  AN  ACCOUNT  IN  CONNECTION WITH A CREDIT CARD
+ REWARD, LOYALTY, OR OTHER INCENTIVE PROGRAM, OFTEN REFERRED TO AS POINTS
+ OR FOR CERTAIN TRAVEL-RELATED REWARDS AS MILES,  WHICH  ARE  REDEEMABLE,
+ FUNGIBLE, OR OTHERWISE EXCHANGEABLE, IN WHOLE OR IN PART, FOR REWARDS;
+   (B) "REWARDS" SHALL MEAN GOODS, SERVICES, CASH, MERCHANT-SPECIFIC GIFT
+ CARDS, TRAVEL BENEFITS, OR ONE OR MORE OTHER THINGS OF VALUE;
+   (C) "REWARDS PROGRAM" SHALL MEAN ANY AGREEMENT BETWEEN A HOLDER AND AN
+ ISSUER REGARDING POINTS RELATED TO AN ACCOUNT; AND
+   (D)  "MODIFIED"  OR  "MODIFICATION"  SHALL  MEAN A CHANGE THAT HAS THE
+ EFFECT OF ELIMINATING POINTS, REDUCING THE VALUE  OF  POINTS,  AFFECTING
+ THE  ABILITY  OF  A  HOLDER  TO  ACCUMULATE POINTS, LIMITING OR REDUCING
+ REWARDS AVAILABILITY, LIMITING A HOLDER'S USE OF POINTS  OR  THE  CREDIT
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD02666-04-1
+
+ S. 133--B                           2
+ 
+ CARD  ACCOUNT, OTHERWISE DIMINISHING THE VALUE OF THE REWARDS PROGRAM OR
+ THE CREDIT CARD ACCOUNT TO THE HOLDER OR CHANGING THE OBLIGATIONS OF THE
+ HOLDER WITH RESPECT TO THE REWARDS PROGRAM OR CREDIT CARD ACCOUNT.
+   2.  IF  ANY  CREDIT  CARD  ACCOUNT  OR  REWARDS  PROGRAM  IS MODIFIED,
+ CANCELLED, CLOSED OR TERMINATED, THE HOLDER MUST BE PROVIDED NOTICE FROM
+ THE ISSUER OF SUCH CANCELLATION, CLOSURE, TERMINATION OR MODIFICATION AS
+ SOON AS POSSIBLE, AND IN  ANY  EVENT  WITHIN  FORTY-FIVE  DAYS  OF  SUCH
+ CANCELLATION,  CLOSURE,  TERMINATION OR MODIFICATION. BEGINNING WITH THE
+ DATE ON WHICH NOTICE IS SENT, THE  HOLDER  SHALL  HAVE  NINETY  DAYS  TO
+ REDEEM, EXCHANGE, OR OTHERWISE USE ANY CREDIT CARD POINTS THAT THE HOLD-
+ ER  ACCUMULATED AT THE TIME OF SUCH MODIFICATION, CANCELLATION, CLOSURE,
+ OR TERMINATION AS PERMITTED UNDER THE TERMS OF THE AGREEMENT  OR  AGREE-
+ MENTS  BETWEEN THE HOLDER AND THE ISSUER WHICH IS SERVICING THE APPLICA-
+ BLE CREDIT CARD ACCOUNT OR  RELATED  REWARDS  PROGRAM,  SUBJECT  TO  THE
+ AVAILABILITY OF REWARDS.
+   3.  IT  SHALL  BE  UNLAWFUL  FOR ANY AGREEMENT BETWEEN AN ISSUER AND A
+ HOLDER, OR ANY REWARDS PROGRAM, TO PROVIDE FOR THE  EXPIRATION,  FORFEI-
+ TURE  OR  CANCELLATION  OF CREDIT CARD POINTS PRIOR TO THE EXPIRATION OF
+ THE NINETY DAY PERIOD SET FORTH IN SUBDIVISION TWO OF THIS SECTION.
+   4. THE PROVISIONS OF SUBDIVISIONS TWO AND THREE OF THIS SECTION  SHALL
+ NOT  APPLY IN THE CASE OF FRAUD BY THE HOLDER WITH RESPECT TO THE CREDIT
+ CARD ACCOUNT OR ANY RELATED REWARDS PROGRAM, OR MISUSE BY THE HOLDER  OF
+ THE CREDIT CARD ACCOUNT OR ANY RELATED REWARDS PROGRAM.
+   5.  ANY  AGREEMENT  ENTERED  INTO  BY  A HOLDER THAT WAIVES, LIMITS OR
+ DISCLAIMS THE RIGHTS SET FORTH IN THIS SECTION SHALL BE VOID AS CONTRARY
+ TO PUBLIC POLICY.
+   § 2. This act shall take effect one year after it shall have become  a
+ law,  and  shall  apply  to  all  credit  card  agreements entered into,
+ renewed, modified or amended on or after such effective date.
