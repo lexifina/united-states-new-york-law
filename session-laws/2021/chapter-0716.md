@@ -1,0 +1,79 @@
+# Relates to establishing a list of emerging contaminants
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  126--A
+                                                          Cal. No. 30
+ 
+                        2021-2022 Regular Sessions
+ 
+                           I N  A S S E M B L Y
+ 
+                                (PREFILED)
+ 
+                              January 6, 2021
+                                ___________
+ 
+ Introduced  by  M.  of A. GOTTFRIED, ENGLEBRIGHT, THIELE, REYES, COLTON,
+   L. ROSENTHAL, CARROLL, DINOWITZ, GRIFFIN,  STECK,  JACOBSON,  McMAHON,
+   CRUZ, GALEF, ASHBY, EPSTEIN, McDONALD, ABINANTI, BARRON, SAYEGH, HEVE-
+   SI, FAHY, ZEBROWSKI, CLARK, LEMONDES, LAWLER, ZINERMAN, OTIS, DeSTEFA-
+   NO,  FORREST,  KELLES, SIMON, SEAWRIGHT, STERN, LUPARDO, PERRY -- read
+   once and referred to the Committee on Health -- reported from  commit-
+   tee,  advanced  to  a  third  reading,  amended and ordered reprinted,
+   retaining its place on the order of third reading
+ 
+ AN ACT to amend the public health law, in  relation  to  establishing  a
+   list of emerging contaminants
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. Paragraph c of subdivision 3 of section 1112 of the  public
+ health law, as added by section 1 of part M of chapter 57 of the laws of
+ 2017, is amended and two new subdivisions 13 and 14 are added to read as
+ follows:
+   c.  The commissioner shall, at a minimum, include the following chemi-
+ cals identified as emerging contaminants IN THE FIRST LIST  OF  EMERGING
+ CONTAMINANTS:  [1,4-dioxane;  perfluorooctanesulfonic acid; and perfluo-
+ rooctanoic acid]  1,2,3-TRICHLOROPROPANE;  CHLOROMETHANE  (METHYL  CHLO-
+ RIDE);  1,1-DICHLOROETHANE; BROMOMETHANE (METHYL BROMIDE); CHLORODIFLUO-
+ ROMETHENE   (HCFC-22);   VANADIUM;   MOLYBDENUM;   COBALT;    STRONTIUM;
+ CHROMIUM-6; CHLORATE; PERFLUORONONANOIC ACID (PFNA); PERFLUOROHEXANESUL-
+ FONIC ACID (PFHXS); PERFLUOROHEPTANOIC ACID (PFHPA); PERFLUOROBUTANESUL-
+ FONIC  ACID  (PFBS);  HEXAFLUOROPROPYLENE  OXIDE  DIMER  ACID (HFPO-DA);
+ N-ETHYL  PERFLUOROOCTANESULFONAMIDOACETIC  ACID   (NETFOSAA);   N-METHYL
+ PERFLUOROOCTANESULFONAMIDOACETIC ACID (NMEFOSAA); PERFLUORODECANOIC ACID
+ (PFDA);   PERFLUORODODECANOIC   ACID   (PFDOA);  PERFLUOROHEXANOIC  ACID
+ (PFHXA); PERFLUOROTETRADECANOIC ACID (PFTA);  PERFLUOROTRIDECANOIC  ACID
+ (PFTRDA);  PERFLUOROUNDECANOIC ACID (PFUNA); 11-CHLOROEICOSAFLUORO-3-OX-
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD00397-03-1
+
+ A. 126--A                           2
+ 
+ AUNDECANE-1-SULFONIC ACID (11CL-PF3OUDS);  9-CHLOROHEXADECAFLUORO-3-OXA-
+ NONANE-1-SULFONIC ACID (9CL-PF3ONS); 4,8-DIOXA-3H-PERFLUORONONANOIC ACID
+ (ADONA);  NONAFLUORO-3,6-DIOXAHEPTANOIC  ACID (NFDHA); PERFLUOROBUTANOIC
+ ACID  (PFBA);  1H,  1H,  2H,  2HPERFLUORODECANE  SULFONIC ACID (8:2FTS);
+ PERFLUORO(2-ETHOXYETHANE)SULFONIC ACID (PFEESA); PERFLUOROHEPTANESULFON-
+ IC ACID (PFHPS); 1H,1H, 2H, 2H-PERFLUOROHEXANE SULFONIC  ACID  (4:2FTS);
+ PERFLUORO-3-METHOXYPROPANOIC  ACID  (PFMPA); PERFLUORO-4-METHOXYBUTANOIC
+ ACID (PFMBA); 1H,1H,  2H,  2H-PERFLUOROOCTANE  SULFONIC  ACID  (6:2FTS);
+ PERFLUOROPENTANOIC  ACID (PFPEA); PERFLUOROPENTANESULFONIC ACID (PFPES);
+ TESTOSTERONE; AND 4-ANDROSTENE-3, 17-DIONE.
+   13. THE COMMISSIONER SHALL PUBLISH DRAFT  REGULATIONS  CONTAINING  THE
+ FIRST  LIST OF EMERGING CONTAMINANTS WITHIN NINETY DAYS OF THE EFFECTIVE
+ DATE OF THIS SUBDIVISION AND SHALL MAKE  REGULATIONS  IMPLEMENTING  THIS
+ SUBDIVISION WITHIN NINETY DAYS THEREAFTER.
+   14.  THE  COMMISSIONER  SHALL  MAKE  REGULATIONS  UPDATING THE LIST OF
+ EMERGING  CONTAMINANTS  AND  THEIR  ASSOCIATED  NOTIFICATION  LEVELS  TO
+ REFLECT  THE LATEST AVAILABLE SCIENTIFIC INFORMATION AT LEAST ONCE EVERY
+ THREE YEARS. THE COMMISSIONER SHALL ADD NEW EMERGING CONTAMINANTS  UNDER
+ SUBDIVISION THREE OF THIS SECTION AT LEAST ONCE EVERY THREE YEARS.
+   § 2. This act shall take effect immediately.
+```
