@@ -1,5 +1,6 @@
 # Prohibits the making of decisions concerning guardianship, custody or visitation or adoption petitions solely on the basis of a parent's, guardian's or custodian's blindness
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -188,3 +189,4 @@ S T A T E   O F   N E W   Y O R K
  provisions of this act on or before its effective date.
    § 9. This act shall take effect on the ninetieth day  after  it  shall
  have become a law.
+```
