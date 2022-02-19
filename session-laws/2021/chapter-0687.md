@@ -1,5 +1,6 @@
 # Establishes the anti-discrimination in housing fund and allocates moneys from fines thereto
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -89,3 +90,4 @@ S T A T E   O F   N E W   Y O R K
  GENERAL.
    §  3.  This  act  shall take effect on the sixtieth day after it shall
  have become a law.
+```
