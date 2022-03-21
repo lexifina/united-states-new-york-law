@@ -1,5 +1,6 @@
 # Authorizes the formation of Community Choice Aggregation programs in the Long Island Power Authority service territory
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -123,3 +124,4 @@ S T A T E   O F   N E W   Y O R K
  PROGRAMS.
    § 4. This act shall take effect on the ninetieth day  after  it  shall
  have become a law.
+```
