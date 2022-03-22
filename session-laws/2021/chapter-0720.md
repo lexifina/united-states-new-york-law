@@ -1,5 +1,6 @@
 # Relates to medication assisted treatment for substance use disorders
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -70,3 +71,4 @@ S T A T E   O F   N E W   Y O R K
  26-b of section 364-j of the social services law made by section two  of
  this  act  shall  not  affect  the  repeal of such section, and shall be
  deemed repealed therewith.
+```
