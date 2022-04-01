@@ -1,5 +1,6 @@
 # Establishes the office of the advocate for people with disabilities
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -131,3 +132,4 @@ S T A T E   O F   N E W   Y O R K
  THE ADVOCATE FOR PEOPLE WITH DISABILITIES shall [rotate] SERVE as chair-
  person of the council [on a quarterly basis].
    § 3. This act shall take effect April 1, 2022.
+```
