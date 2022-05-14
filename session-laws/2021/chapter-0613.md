@@ -1,5 +1,6 @@
 # Relates to certain contracts involving industrial painting and industrial coatings
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -75,3 +76,4 @@ S T A T E   O F   N E W   Y O R K
  contracts for which an invitation for  bid,  request  for  proposal,  or
  similar solicitation has been issued prior to the effective date of this
  act.
+```
