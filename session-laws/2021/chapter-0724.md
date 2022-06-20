@@ -1,5 +1,6 @@
 # Relates to provisions in state procurement contracts involving the use of low embodied carbon concrete
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -116,3 +117,4 @@ S T A T E   O F   N E W   Y O R K
  contracts for which an invitation for  bid,  request  for  proposal,  or
  similar solicitation has been issued prior to the effective date of this
  act.
+```
