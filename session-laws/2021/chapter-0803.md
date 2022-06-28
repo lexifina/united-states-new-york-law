@@ -1,5 +1,6 @@
 # Relates to prescribing an opioid antagonist with a patient's first opioid prescription each year
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -52,3 +53,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD03417-04-1
+```
