@@ -1,5 +1,6 @@
 # Requires applicants for public assistance to be fully informed that they may be liable to reimburse the state for benefits received
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -43,3 +44,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD03720-01-1
+```
