@@ -1,5 +1,6 @@
 # Relates to the purchase or taking possession of a semiautomatic rifle
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -375,3 +376,4 @@ S T A T E   O F   N E W   Y O R K
    §  8.  This  act shall take effect on the ninetieth day after it shall
  have become a law and shall apply only  to  purchases  or  transfers  of
  ownership made on or after such effective date.
+```
