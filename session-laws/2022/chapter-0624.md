@@ -1,5 +1,6 @@
 # Mandates training or counseling in hate crime prevention and education for individuals convicted of hate
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -42,3 +43,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD05687-01-1
+```
