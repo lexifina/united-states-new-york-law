@@ -1,5 +1,6 @@
 # Establishes the "Advanced Building Codes, Appliance and Equipment Efficiency Standards Act of 2022"
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -1290,3 +1291,4 @@ S T A T E   O F   N E W   Y O R K
  rule or regulation necessary for the timely implementation of  this  act
  on  or  before  its  effective date are hereby authorized to be made and
  completed on or before such effective date.
+```
