@@ -1,5 +1,6 @@
 # Enacts Carlos' law; relates to crimes involving the death or injury of a worker
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -69,3 +70,4 @@ S T A T E   O F   N E W   Y O R K
  MORE THAN FIVE HUNDRED THOUSAND DOLLARS;
    § 5. This act shall take effect on the thirtieth day  after  it  shall
  have become a law.
+```
