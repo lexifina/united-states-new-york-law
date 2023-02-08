@@ -1,5 +1,6 @@
 # Requiring specific reserved bed days at the New York State Veterans' Homes
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -67,3 +68,4 @@ S T A T E   O F   N E W   Y O R K
  have  become  a  law.  Effective  immediately the commissioner of health
  shall make regulations and take other actions  reasonably  necessary  to
  implement this act on that date.
+```
