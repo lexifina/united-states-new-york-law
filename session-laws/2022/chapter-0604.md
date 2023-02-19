@@ -1,5 +1,6 @@
 # Clarifies that workers shall not be punished or subjected to discipline by employers for lawful absences
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -80,3 +81,4 @@ S T A T E   O F   N E W   Y O R K
  repeal  of  any  rule  or regulation necessary for the implementation of
  this act on its effective date are authorized to be made  and  completed
  on or before such date.
+```
