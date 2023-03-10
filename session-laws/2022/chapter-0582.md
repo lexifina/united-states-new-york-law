@@ -1,5 +1,6 @@
 # Relates to the issuance of a New York State Vietnam War Commemorative Medal
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -74,3 +75,4 @@ S T A T E   O F   N E W   Y O R K
  is  authorized  to promulgate any and all rules and regulations and take
  any other measures necessary to implement the provisions of this act  on
  its effective date on or before such date.
+```
