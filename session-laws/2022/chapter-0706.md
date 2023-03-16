@@ -1,0 +1,100 @@
+# Establishes a blue alert system to aid in the apprehension of any individuals suspected of killing or seriously wounding any law enforcement officer
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  772--A
+ 
+                        2021-2022 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                                (PREFILED)
+ 
+                              January 6, 2021
+                                ___________
+ 
+ Introduced by Sens. KAMINSKY, ADDABBO, GAUGHRAN, KAPLAN, KENNEDY -- read
+   twice  and  ordered  printed,  and when printed to be committed to the
+   Committee on Finance -- recommitted to the  Committee  on  Finance  in
+   accordance  with  Senate  Rule 6, sec. 8 -- committee discharged, bill
+   amended, ordered reprinted as amended and recommitted to said  commit-
+   tee
+ 
+ AN  ACT  to  amend the executive law, in relation to establishing a blue
+   alert system to aid in the apprehension of any  individuals  suspected
+   of killing or seriously wounding any law enforcement officer
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. The executive law is amended by adding a new section  837-w
+ to read as follows:
+   §  837-W.  BLUE ALERT SYSTEM. 1. THERE IS ESTABLISHED WITHIN THE DIVI-
+ SION A BLUE ALERT SYSTEM TO AID  IN  THE  IDENTIFICATION,  LOCATION  AND
+ APPREHENSION  OF  ANY  INDIVIDUAL OR INDIVIDUALS SUSPECTED OF KILLING OR
+ SERIOUSLY WOUNDING ANY POLICE OFFICER.
+   2. FOR THE PURPOSES OF THIS SECTION:
+   (A) THE TERM "BLUE ALERT" SHALL MEAN INFORMATION SENT THROUGH THE BLUE
+ ALERT SYSTEM RELATED TO:
+   (I) THE SERIOUS INJURY OR DEATH OF A LAW ENFORCEMENT  OFFICER  IN  THE
+ LINE OF DUTY;
+   (II)  AN OFFICER WHO IS MISSING IN CONNECTION WITH THE OFFICER'S OFFI-
+ CIAL DUTIES; OR
+   (III) AN IMMINENT AND CREDIBLE THREAT THAT AN  INDIVIDUAL  INTENDS  TO
+ CAUSE THE SERIOUS INJURY OR DEATH OF A LAW ENFORCEMENT OFFICER.
+   (B)  THE  TERM "LAW ENFORCEMENT AGENCY HAVING JURISDICTION" SHALL MEAN
+ THE CHIEF LAW ENFORCEMENT OFFICER OF THE VILLAGE, TOWN, CITY, COUNTY, OR
+ THE DIVISION OF STATE POLICE THAT IS INVESTIGATING AN  OFFENSE  NECESSI-
+ TATING THE USE OF A BLUE ALERT.
+
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD01129-05-2
+ S. 772--A                           2
+ 
+   (C)  THE  TERM  "LAW  ENFORCEMENT OFFICER" SHALL MEAN A STATE OR LOCAL
+ POLICE OFFICER.
+   3.  UPON  THE REQUEST OF A LAW ENFORCEMENT AGENCY HAVING JURISDICTION,
+ THE DIVISION SHALL ISSUE A  BLUE  ALERT  WHEN  PUBLIC  DISSEMINATION  OF
+ AVAILABLE  INFORMATION  MAY HELP AVERT FURTHER HARM OR ACCELERATE APPRE-
+ HENSION OF THE SUSPECT.  SUCH  BLUE  ALERT  MAY  BE  DISSEMINATED  ON  A
+ REGIONAL OR STATEWIDE BASIS. NOTHING IN THIS SECTION SHALL REQUIRE A LAW
+ ENFORCEMENT  AGENCY  HAVING  JURISDICTION TO REQUEST A BLUE ALERT IN ANY
+ CIRCUMSTANCE DESCRIBED IN PARAGRAPH  (A)  OF  SUBDIVISION  TWO  OF  THIS
+ SECTION  OR TO PARTICIPATE IN THE DISSEMINATION OF INFORMATION UNDER THE
+ BLUE ALERT SYSTEM.
+   4. THE DIVISION SHALL COORDINATE WITH THE  DEPARTMENT  OF  TRANSPORTA-
+ TION,  THE  DIVISION  OF STATE POLICE, AND POLICE AGENCIES, AND MAY ALSO
+ COORDINATE WITH  PUBLIC  COMMERCIAL  TELEVISION  AND  RADIO  BROADCASTER
+ ORGANIZATIONS,  TO EFFECTUATE NOTIFICATIONS UNDER THE BLUE ALERT SYSTEM.
+ INFORMATION DISSEMINATED PURSUANT TO A BLUE ALERT MAY INCLUDE, BUT SHALL
+ NOT BE LIMITED TO, A DETAILED DESCRIPTION OF THE  SUSPECT'S  VEHICLE  OR
+ LICENSE  PLATE  NUMBER  AND  THE NAME OF THE LAW ENFORCEMENT AGENCY THAT
+ REQUESTED THE ALERT.
+   5. THE DIVISION MAY COORDINATE WITH ADDITIONAL STATE AGENCIES  CAPABLE
+ OF  PROVIDING URGENT AND TIMELY INFORMATION TO THE PUBLIC, TOGETHER WITH
+ TELEVISION AND RADIO BROADCASTERS  AND  OTHER  PRIVATE  ENTITIES,  WHERE
+ APPROPRIATE,  AND  IF  AUTHORIZED  AND UNDER CONDITIONS PERMITTED BY THE
+ FEDERAL GOVERNMENT, THAT CONSENT TO PARTICIPATE IN THE DISSEMINATION  OF
+ URGENT PUBLIC INFORMATION.
+   6.  THE  DIVISION SHALL DEVELOP CRITERIA AND PROCEDURES FOR ACTIVATION
+ OF THE BLUE ALERT SYSTEM, AND SHALL REGULARLY REVIEW THE FUNCTION OF THE
+ BLUE ALERT SYSTEM AND REVISE ITS CRITERIA AND PROCEDURES TO PROVIDE  FOR
+ EFFICIENT AND EFFECTIVE PUBLIC NOTIFICATIONS.
+   7.  THE  PROVISIONS OF THIS SECTION SHALL ONLY APPLY IN THE EVENT THAT
+ THE DIVISION HAS BEEN DESIGNATED TO USE THE FEDERALLY  AUTHORIZED  EMER-
+ GENCY ALERT SYSTEM FOR THE ISSUANCE OF BLUE ALERTS.
+   8.  THE  DIVISION  IS  HEREBY AUTHORIZED TO PROMULGATE RULES AND REGU-
+ LATIONS FOR THE IMPLEMENTATION OF THE BLUE ALERT SYSTEM PURSUANT TO THIS
+ SECTION.
+   § 2. Severability. If any clause, sentence, paragraph, section or part
+ of this act shall be adjudged by any court of competent jurisdiction  to
+ be  invalid,  such  judgment  shall not affect, impair or invalidate the
+ remainder thereof, but shall be confined in its operation to the clause,
+ sentence, paragraph, section or part thereof directly  involved  in  the
+ controversy in which such judgment shall have been rendered.
+   §  3.  This  act shall take effect on the ninetieth day after it shall
+ have become a law.
+```
