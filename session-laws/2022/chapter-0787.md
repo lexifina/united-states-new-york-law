@@ -1,5 +1,6 @@
 # Relates to requiring the registration of energy brokers and energy consultants
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -134,3 +135,4 @@ S T A T E   O F   N E W   Y O R K
  ENERGY SUPPLY BUSINESS.
    § 2. This act shall take effect on the one hundred eightieth day after
  it shall have become a law.
+```
