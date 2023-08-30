@@ -1,5 +1,6 @@
 # Requires the commissioner of the office of mental health to provide monthly status reports of the community investments and the impact on inpatient census
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -57,3 +58,4 @@ S T A T E   O F   N E W   Y O R K
  numbers  S.  4253  and  A.  6506,  takes effect; provided, however, that
  section  two  of this act shall take effect on the one hundred eightieth
  day after it shall have become a law.
+```
