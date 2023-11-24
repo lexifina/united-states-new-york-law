@@ -1,5 +1,6 @@
 # Requires a healthcare provider to inform the patient of the options for treatment following confirmation of fetal demise
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -48,3 +49,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD01143-08-3
+```
