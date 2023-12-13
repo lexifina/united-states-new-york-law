@@ -1,0 +1,68 @@
+# Requires businesses to notify consumers of an upcoming automatic renewal or continuous service charge forty-five days prior to such charge
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  5941--B
+ 
+                        2023-2024 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                              March 23, 2023
+                                ___________
+ 
+ Introduced  by Sen. KAVANAGH -- read twice and ordered printed, and when
+   printed to be committed to the Committee  on  Consumer  Protection  --
+   committee  discharged,  bill amended, ordered reprinted as amended and
+   recommitted to said committee -- committee discharged,  bill  amended,
+   ordered reprinted as amended and recommitted to said committee
+
+ AN ACT to amend the general business law, in relation to requiring busi-
+   nesses to notify consumers of an upcoming automatic renewal or contin-
+   uous service charge forty-five days prior to such charge
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. Subdivisions 3 and 8 of section 527-a of the general  busi-
+ ness  law,  as  added by chapter 267 of the laws of 2020, are amended to
+ read as follows:
+   3. A. In addition to the  requirements  of  subdivision  two  of  this
+ section,  a  consumer  who  accepts  an  automatic renewal or continuous
+ service offer online shall be allowed to terminate the automatic renewal
+ or continuous service exclusively online, which  may  include  a  termi-
+ nation  email formatted and provided by the business that a consumer can
+ send to the business without additional information.
+   B. A BUSINESS THAT ALLOWS A CONSUMER TO ACCEPT AN AUTOMATIC RENEWAL OR
+ CONTINUOUS SERVICE OFFER FOR AN INITIAL PAID TERM OF ONE YEAR OR LONGER,
+ PROVIDED THAT SUCH AUTOMATIC RENEWAL OR CONTINUOUS SERVICE RENEWS FOR  A
+ PAID  TERM  OF  SIX MONTHS OR LONGER, SHALL NOTIFY SUCH CONSUMER OF SUCH
+ UPCOMING AUTOMATIC RENEWAL OR CONTINUOUS SERVICE CHARGE TO SUCH  CONSUM-
+ ER'S  ACCOUNT AT LEAST FIFTEEN DAYS BEFORE, BUT NOT MORE THAN FORTY-FIVE
+ DAYS BEFORE, THE CANCELLATION DEADLINE FOR SUCH AUTOMATIC RENEWAL.  SUCH
+ NOTICE SHALL INCLUDE INSTRUCTIONS ON HOW TO CANCEL SUCH RENEWAL CHARGE.
+   C.  THE  PROVISIONS OF PARAGRAPH B OF THIS SUBDIVISION SHALL NOT APPLY
+ TO ANY BUSINESS, OR SUBSIDIARY OR AFFILIATE THEREOF,  REGULATED  BY  THE
+ PUBLIC SERVICE COMMISSION OR THE FEDERAL COMMUNICATIONS COMMISSION.
+   8. The following are exempt from the requirements of this article:
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD03135-08-3
+ S. 5941--B                          2
+ 
+   a.  any  service  provided by a business or its affiliate where either
+ the business or its affiliate is doing business pursuant to a  franchise
+ issued by a political subdivision of the state;
+   b.  any  entity,  OR SUBSIDIARY OR AFFILIATE THEREOF, regulated by the
+ department of financial services;
+   c. security system alarm operators;
+   d. banks, bank holding companies, or the subsidiary  or  affiliate  of
+ either, or credit unions or other financial institutions, licensed under
+ state or federal law; and
+   e. sellers and administrators of a service contract, as defined pursu-
+ ant to section seven thousand nine hundred two of the insurance law.
+   § 2. This act shall take effect immediately.
+```
