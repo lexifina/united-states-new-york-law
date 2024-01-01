@@ -1,5 +1,6 @@
 # Relates to equipment to be carried on certain vessels
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -76,3 +77,4 @@ S T A T E   O F   N E W   Y O R K
  AN ENGINE CUT-OFF SWITCH SHALL NOT BE REQUIRED WHEN THE OPERATOR IS IN A
  FULLY ENCLOSED CABIN.
    § 4. This act shall take effect January 1, 2024.
+```
