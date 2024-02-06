@@ -1,5 +1,6 @@
 # Requires religious dietary food options in prison commissaries and visitor's areas
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -50,3 +51,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD08752-05-3
+```
