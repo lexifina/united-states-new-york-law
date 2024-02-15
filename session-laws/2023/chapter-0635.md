@@ -1,5 +1,6 @@
 # Requires owners and agents of multiple residences and multiple dwellings to provide names and contact information of residents to emergency personnel
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -92,3 +93,4 @@ S T A T E   O F   N E W   Y O R K
  FOR ANY OTHER PURPOSES.
    § 3. This act shall take effect on the ninetieth day  after  it  shall
  have become a law.
+```
