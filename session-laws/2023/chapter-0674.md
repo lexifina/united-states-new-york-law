@@ -1,5 +1,6 @@
 # Requires the collection of certain demographic information by certain state agencies, boards and commissions
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -57,3 +58,4 @@ S T A T E   O F   N E W   Y O R K
  INTERNET WEB SITE, IN THE MANNER PRESCRIBED BY THIS SECTION.
    § 2. This act shall take effect on the one hundred twentieth day after
  it shall have become a law.
+```
