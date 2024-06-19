@@ -1,5 +1,6 @@
 # Authorizes utility corporations, telegraph and telephone corporations, and cable television corporations to provide notice of bills to third parties
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -98,3 +99,4 @@ S T A T E   O F   N E W   Y O R K
  CONTINUE TO RECEIVE SUCH NOTICES.
    § 4. This act shall take effect on the one hundred eightieth day after
  it shall have become a law.
+```
