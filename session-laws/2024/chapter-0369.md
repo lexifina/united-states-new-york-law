@@ -1,5 +1,6 @@
 # Relates to business interruption insurance
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -149,3 +150,4 @@ S T A T E   O F   N E W   Y O R K
  
    §  6. This act shall take effect on the thirtieth day after it shall have
  become a law.
+```
