@@ -1,5 +1,6 @@
 # Requires all advertisements for gambling and sports betting to include warnings about potential harmful and addictive effects of gambling
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -66,3 +67,4 @@ S T A T E   O F   N E W   Y O R K
  and/or repeal of any rule or regulation necessary for the implementation
  of this act on  its  effective  date  are  authorized  to  be  made  and
  completed on or before such effective date.
+```
