@@ -1,5 +1,6 @@
 # Relates to factors for consideration for applications for a license to operate a bank or storage facility
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -55,3 +56,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD02139-02-3
+```
