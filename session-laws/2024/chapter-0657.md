@@ -1,0 +1,95 @@
+# Relates to the collection of certain demographic information by certain state agencies, boards, departments and commissions
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  6584--C
+     Cal. No. 1115
+ 
+                        2023-2024 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                              April 27, 2023
+                                ___________
+ 
+ Introduced  by  Sens.  GIANARIS,  GONZALEZ,  GOUNARDES, STAVISKY -- read
+   twice and ordered printed, and when printed to  be  committed  to  the
+   Committee  on  Finance -- committee discharged and said bill committed
+   to the Committee on Rules -- ordered to a third reading,  amended  and
+   ordered  reprinted,  retaining its place in the order of third reading
+   -- recommitted to the Committee on Finance in accordance  with  Senate
+   Rule  6,  sec.  8  --  committee  discharged,  bill  amended,  ordered
+   reprinted as amended and recommitted to  said  committee  --  reported
+   favorably  from  said  committee,  ordered to first and second report,
+   ordered to a third reading, amended and ordered  reprinted,  retaining
+   its place in the order of third reading
+ 
+ AN  ACT  to  amend  the  executive law, in relation to the collection of
+   certain demographic information by  certain  state  agencies,  boards,
+   departments and commissions
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. The executive law is amended by adding a new section  170-h
+ to read as follows:
+   §  170-H.  ADDITIONAL COLLECTION OF DEMOGRAPHIC INFORMATION.  1. EVERY
+ STATE AGENCY, BOARD, DEPARTMENT, OR COMMISSION  THAT  DIRECTLY  COLLECTS
+ DEMOGRAPHIC DATA AS TO THE ANCESTRY OR ETHNIC ORIGIN OF RESIDENTS OF THE
+ STATE  OF  NEW  YORK  SHALL USE SEPARATE COLLECTION CATEGORIES AND TABU-
+ LATIONS FOR THE WHITE GROUP IN NEW YORK STATE, INCLUDING  THE  FOLLOWING
+ MIDDLE EASTERN OR NORTH AFRICAN GROUPS IN NEW YORK STATE:
+   (A)  EACH  MAJOR  NORTH AFRICAN (NA) GROUP, INCLUDING, BUT NOT LIMITED
+ TO, EGYPTIAN, MOROCCAN, ALGERIAN, TUNISIAN, AND LIBYAN; AND
+   (B) EACH MAJOR MIDDLE EASTERN (ME) GROUP, INCLUDING, BUT  NOT  LIMITED
+ TO,  YEMENI,  IRANIAN,  PALESTINIAN,  IRAQI,  LEBANESE, ISRAELI, SYRIAN,
+ ARMENIAN, AND SAUDI; AND
+
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD10311-08-4
+ S. 6584--C                          2
+ 
+   (C) OTHER MIDDLE EASTERN AND NORTH AFRICAN (MENA)  GROUPS,  INCLUDING,
+ BUT  NOT  LIMITED  TO,  TRANSNATIONAL  INDIGENOUS  MENA COMMUNITIES LIKE
+ AMAZIGH AND SYRIAC PEOPLE.
+   2.  EVERY STATE AGENCY, BOARD, DEPARTMENT, OR COMMISSION THAT DIRECTLY
+ COLLECTS DEMOGRAPHIC DATA AS TO THE ANCESTRY OR ETHNIC ORIGIN  OF  RESI-
+ DENTS  OF  THE STATE OF NEW YORK SHALL ALLOW MULTIPLE COLLECTION CATEGO-
+ RIES TO BE SELECTED.
+   3. THE DATA COLLECTED PURSUANT TO THE DIFFERENT COLLECTION  CATEGORIES
+ AND  TABULATIONS  DESCRIBED  IN  SUBDIVISION ONE OF THIS SECTION, TO THE
+ DEGREE THAT THE DATA QUALITY IS SUFFICIENT, SHALL BE INCLUDED  IN  EVERY
+ DEMOGRAPHIC  REPORT  ON  ANCESTRY  OR ETHNIC ORIGINS OF RESIDENTS OF THE
+ STATE OF NEW YORK BY THE STATE AGENCY, BOARD, DEPARTMENT, OR  COMMISSION
+ PUBLISHED  OR  RELEASED ON OR AFTER DECEMBER FIRST, TWO THOUSAND TWENTY-
+ FIVE; PROVIDED, HOWEVER, THAT FOR THE DEPARTMENT OF LABOR,  DIVISION  OF
+ CRIMINAL  JUSTICE SERVICES, OFFICE OF MENTAL HEALTH AND OFFICE OF TEMPO-
+ RARY AND DISABILITY ASSISTANCE SUCH REQUIREMENTS SHALL BE EFFECTIVE JULY
+ FIRST, TWO THOUSAND TWENTY-SIX. THE DATA SHALL BE MADE AVAILABLE TO  THE
+ PUBLIC  IN  ACCORDANCE  WITH  STATE AND FEDERAL LAW, EXCEPT FOR PERSONAL
+ IDENTIFYING INFORMATION, WHICH SHALL BE DEEMED CONFIDENTIAL, BY  POSTING
+ THE  DATA  ON THE INTERNET WEB SITE OF THE AGENCY, BOARD, DEPARTMENT, OR
+ COMMISSION ON OR BEFORE DECEMBER FIRST, TWO  THOUSAND  TWENTY-FIVE,  AND
+ ANNUALLY  THEREAFTER;  PROVIDED,  HOWEVER,  THAT  FOR  THE DEPARTMENT OF
+ LABOR, DIVISION OF CRIMINAL JUSTICE SERVICES, OFFICE  OF  MENTAL  HEALTH
+ AND  OFFICE  OF  TEMPORARY  AND  DISABILITY ASSISTANCE SUCH REQUIREMENTS
+ SHALL BE EFFECTIVE JULY FIRST, TWO  THOUSAND  TWENTY-SIX.  IF  THE  DATA
+ QUALITY IS DETERMINED TO BE INSUFFICIENT FOR PUBLICATION, AN EXPLANATION
+ OF  THE PROBLEM WITH THE DATA QUALITY SHALL BE INCLUDED IN ANY REPORT OR
+ PUBLICATION MADE AVAILABLE TO THE PUBLIC.  THIS SUBDIVISION SHALL NOT BE
+ CONSTRUED TO PREVENT ANY OTHER STATE AGENCY FROM POSTING DATA  COLLECTED
+ PURSUANT TO SUBDIVISION ONE OF THIS SECTION ON THE AGENCY'S INTERNET WEB
+ SITE, IN THE MANNER PRESCRIBED BY THIS SECTION.
+   4.  THE REQUIREMENTS OF THIS SECTION SHALL NOT APPLY TO THE DEPARTMENT
+ OF LABOR, THE DIVISION OF  CRIMINAL  JUSTICE  SERVICES,  THE  OFFICE  OF
+ MENTAL HEALTH OR THE OFFICE OF TEMPORARY AND DISABILITY ASSISTANCE UNTIL
+ TWO YEARS AFTER THIS SECTION SHALL HAVE BECOME A LAW.
+   § 2. This act shall take effect on the one hundred twentieth day after
+ it shall have become a law.  Effective immediately, the addition, amend-
+ ment and/or repeal of any rule or regulation necessary for the implemen-
+ tation  of  this act on its effective date are authorized to be made and
+ completed on or before such effective date.
+```
