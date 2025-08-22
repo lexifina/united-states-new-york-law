@@ -1,0 +1,65 @@
+# Provides for a license to sell liquor at retail for consumption on certain premises
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                   7578
+ 
+                        2025-2026 Regular Sessions
+ 
+                           I N  A S S E M B L Y
+ 
+                               April 1, 2025
+                                ___________
+ 
+ Introduced by M. of A. KAY -- read once and referred to the Committee on
+   Economic Development
+ 
+ AN  ACT  to  amend  the  alcoholic  beverage control law, in relation to
+   providing for a license to sell liquor at retail  for  consumption  on
+   certain premises
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. Subdivision 7 of  section  64  of  the  alcoholic  beverage
+ control  law  is  amended  by  adding  a new paragraph (e-17) to read as
+ follows:
+   (E-17)  NOTWITHSTANDING THE PROVISIONS OF PARAGRAPH (A) OF THIS SUBDI-
+ VISION, THE  AUTHORITY  MAY  ISSUE  A  RETAIL  LICENSE  FOR  ON-PREMISES
+ CONSUMPTION  FOR  A  PREMISES  WHICH SHALL BE LOCATED WITHIN TWO HUNDRED
+ FEET OF A BUILDING OCCUPIED AS A  SCHOOL,  CHURCH,  SYNAGOGUE  OR  OTHER
+ PLACE  OF  WORSHIP, PROVIDED SUCH PREMISES CONSTITUTE A PREMISES FOR THE
+ SALE OF FOOD OR BEVERAGES AT RETAIL  FOR  CONSUMPTION  ON  THE  PREMISES
+ LOCATED WHOLLY WITHIN THE BOUNDARIES OF THE COUNTY OF ORANGE IN THE CITY
+ OF MIDDLETOWN, BOUNDED AND DESCRIBED AS FOLLOWS:
+   ALL THAT CERTAIN PLOT, PIECE OR PARCEL OF LAND, WITH THE BUILDINGS AND
+ IMPROVEMENTS  THEREON  ERECTED,  SITUATE, LYING AND BEING IN THE CITY OF
+ MIDDLETOWN, COUNTY OF ORANGE AND STATE OF  NEW  YORK,  BEING  SHOWN  AND
+ DESIGNATED  AS  LOT NO. 10 ON A CERTAIN MAP ENTITLED, "LANDS OF FRANK M.
+ STRATTON," WHICH MAP WAS FILED ON JANUARY 2, 1896 IN THE  ORANGE  COUNTY
+ CLERK'S OFFICE AS FILED MAP NO. 222, BOUNDED AND DESCRIBED AS FOLLOWS:
+   BEGINNING  AT  A  POINT  IN  THE  WESTERLY LINE OF NORTH STREET AT THE
+ SOUTHEASTERLY CORNER OF LANDS OF 42 NORTH STREET LLC (LIBER  14773  PAGE
+ 760)  AND  ALSO  BEING  THE  NORTHEASTERLY  MOST  CORNER  OF  THE HEREIN
+ DESCRIBED PARCEL;
+   THENCE FROM THE SAID POINT OR PLACE OF BEGINNING AND  FOLLOWING  ALONG
+ THE  WESTERLY  LINE  OF  NORTH  STREET,  SOUTH  21 DEGREES 15 MINUTES 00
+ SECONDS WEST, 23.00 FEET TO A POINT;
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD10683-01-5
+ A. 7578                             2
+ 
+   THENCE ALONG THE LINE OF LANDS  OF  REHOBOTH  CHRISTIAN  CENTER,  INC.
+ (LIBER 4572 PAGE 146) AND ALONG A COMMON PARTY WALL, NORTH 68 DEGREES 45
+ MINUTES 00 SECONDS WEST, 100.25 FEET TO A POINT;
+   THENCE  ALONG  AN  ALLEY  WAY,  NORTH 20 DEGREES 45 MINUTES 06 SECONDS
+ EAST, 23.00 FEET TO POINT;
+   THENCE ALONG THE LANDS OF SAID 42 NORTH STREET LLC AND ALONG A  COMMON
+ PARTY  WALL, SOUTH 68 DEGREES 45 MINUTES 00 SECONDS EAST, 100.45 FEET TO
+ THE POINT OR PLACE OF BEGINNING.
+   § 2. This act shall take effect immediately.
+```
