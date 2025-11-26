@@ -1,5 +1,6 @@
 # Relates to adjudications and owner liability for a violation of traffic-control signal indications in the city of Peekskill
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -268,3 +269,4 @@ S T A T E   O F   N E W   Y O R K
  any  rule  or regulation necessary for the implementation of this act on
  its effective date are authorized to be made and completed on or  before
  such effective date.
+```
