@@ -1,0 +1,66 @@
+# Relates to mandating the development and approval of operational safety plans
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  7680--A
+ 
+                        2025-2026 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                              April 29, 2025
+                                ___________
+ 
+ Introduced  by  Sen. SERRANO -- read twice and ordered printed, and when
+   printed to be committed to the Committee on Cultural Affairs, Tourism,
+   Parks and Recreation -- committee discharged,  bill  amended,  ordered
+   reprinted as amended and recommitted to said committee
+ 
+ AN  ACT to amend the parks, recreation and historic preservation law, in
+   relation to mandating the  development  and  approval  of  operational
+   safety plans
+ 
+   THE  PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section 1. The parks, recreation  and  historic  preservation  law  is
+ amended by adding a new section 3.16 to read as follows:
+   §  3.16  OPERATIONAL  SAFETY  PLANS.   1. THE OFFICE SHALL DEVELOP AND
+ APPROVE OPERATIONAL SAFETY PLANS PRIOR TO THE DEPLOYMENT OF ANY EMPLOYEE
+ IN HAZARDOUS CONDITIONS. THE PLAN SHALL INCLUDE, BUT NOT BE LIMITED  TO,
+ A COMPREHENSIVE RISK ASSESSMENT IDENTIFYING POTENTIAL HAZARDS ASSOCIATED
+ WITH  THE  DEPLOYMENT,  MITIGATION MEASURES TO ADDRESS IDENTIFIED RISKS,
+ DETAILED INFORMATION ON TEAM COMPOSITION INCLUDING ROLES  AND  RESPONSI-
+ BILITIES, IDENTIFICATION OF AN ON-SITE AUTHORIZED PERSON RESPONSIBLE FOR
+ OVERSEEING  OPERATIONS,  A  CLEAR  CHAIN  OF COMMAND FOR DECISION-MAKING
+ DURING THE  DEPLOYMENT,  EMERGENCY  CONTACT  INFORMATION  FOR  ALL  TEAM
+ MEMBERS,  AND  EVACUATION PROCEDURES TAILORED TO THE SPECIFIC DEPLOYMENT
+ SCENARIO. THE COMMISSIONER OR THE COMMISSIONER'S DESIGNEE  SHALL  REVIEW
+ AND  APPROVE  ALL  OPERATIONAL  SAFETY  PLANS  TO ENSURE COMPLIANCE WITH
+ ESTABLISHED SAFETY STANDARDS, VERIFY THAT THE EMPLOYEES  BEING  DEPLOYED
+ ARE  ADEQUATELY  TRAINED FOR THEIR ROLES, AND CONFIRM THAT THE OPERATION
+ IS ESSENTIAL UNDER HAZARDOUS CONDITIONS.
+   2. FOR THE PURPOSES OF THIS SECTION:
+   (A) "HAZARDOUS CONDITIONS" SHALL  MEAN  ANY  SITUATION  THAT  POSES  A
+ SIGNIFICANT  RISK  TO  THE HEALTH AND SAFETY OF PERSONNEL, INCLUDING BUT
+ NOT LIMITED TO NATURAL DISASTERS, EXTREME WEATHER, AND  OTHER  EMERGENCY
+ SITUATIONS.
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD10348-02-5
+ S. 7680--A                          2
+ 
+   (B) "DEPLOYMENT" SHALL MEAN THE ORGANIZED ASSIGNMENT OF EMPLOYEES THAT
+ REQUIRES COORDINATION BEYOND THE SCOPE OF ROUTINE JOB DUTIES.
+   3. WHEN DEPLOYMENT OCCURS IN COORDINATION WITH ONE OR MORE OTHER ENTI-
+ TIES,  THE OFFICE SHALL MAKE REASONABLE EFFORTS TO ENSURE THAT EMPLOYEES
+ ARE PROVIDED WITH THE INFORMATION DESCRIBED IN SUBDIVISION ONE  OF  THIS
+ SECTION, TO THE EXTENT PRACTICABLE.
+   4.  NOTHING  IN  THIS SECTION SHALL BE CONSTRUED TO LIMIT OR DELAY THE
+ ABILITY OF EMPLOYEES TO PERFORM ROUTINE JOB DUTIES OR RESPOND  TO  IMMI-
+ NENT THREATS TO LIFE OR PROPERTY.
+   § 2. This act shall take effect immediately.
+```
