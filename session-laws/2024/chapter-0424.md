@@ -1,5 +1,6 @@
 # Requires certain insurance policies allow patients additional screenings for breast cancer when the provider deems such screening is necessary under nationally recognized clinical practice guidelines; repealer
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -180,3 +181,4 @@ S T A T E   O F   N E W   Y O R K
    § 7. This act shall take effect January 1, 2026   and shall  apply  to
  all policies and contracts issued, renewed, modified, altered or amended
  on or after such date.
+```
