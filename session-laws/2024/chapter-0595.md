@@ -1,0 +1,88 @@
+# Relates to the preservation of hair during chemotherapy
+
+```
+S T A T E   O F   N E W   Y O R K
+ ________________________________________________________________________
+ 
+                                  2063--A
+     Cal. No. 877
+ 
+                        2023-2024 Regular Sessions
+ 
+                             I N  S E N A T E
+ 
+                             January 18, 2023
+                                ___________
+ 
+ Introduced  by Sen. STAVISKY -- read twice and ordered printed, and when
+   printed to be committed to the Committee on Insurance  --  recommitted
+   to the Committee on Insurance in accordance with Senate Rule 6, sec. 8
+   -- reported favorably from said committee, ordered to first and second
+   report,  ordered  to  a  third reading, amended and ordered reprinted,
+   retaining its place in the order of third reading
+ 
+ AN ACT to amend the insurance  law,  in  relation  to  providing  health
+   insurance  coverage  for scalp cooling systems for the preservation of
+   hair during cancer chemotherapy treatment
+ 
+   THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-
+ BLY, DO ENACT AS FOLLOWS:
+ 
+   Section  1.  Subsection  (i)  of  section 3216 of the insurance law is
+ amended by adding a new paragraph 12-b to read as follows:
+   (12-B) (A) EVERY POLICY DELIVERED OR ISSUED FOR DELIVERY IN THIS STATE
+ THAT PROVIDES MEDICAL,  MAJOR  MEDICAL,  OR  SIMILAR  COMPREHENSIVE-TYPE
+ COVERAGE  AND  PROVIDES  COVERAGE  CANCER  CHEMOTHERAPY  TREATMENT SHALL
+ PROVIDE COVERAGE FOR SCALP  COOLING  SYSTEMS  USED  IN  CONNECTION  WITH
+ CANCER  CHEMOTHERAPY  TREATMENT.  COVERAGE PROVIDED UNDER THIS PARAGRAPH
+ MAY  BE SUBJECT  TO ANNUAL DEDUCTIBLES AND COINSURANCE, INCLUDING COPAY-
+ MENTS, AS MAY BE DEEMED APPROPRIATE BY THE SUPERINTENDENT AND   AS   ARE
+ CONSISTENT  WITH  THOSE  ESTABLISHED  FOR  OTHER BENEFITS WITHIN A GIVEN
+ POLICY.
+   (B) FOR THE PURPOSES OF THIS PARAGRAPH, "SCALP COOLING  SYSTEM"  MEANS
+ ANY  DEVICE  USED TO COOL THE HUMAN SCALP TO PREVENT OR REDUCE HAIR LOSS
+ DURING CANCER CHEMOTHERAPY  TREATMENT,  PROVIDED  THAT  SUCH  DEVICE  IS
+ DESIGNED  AND INTENDED FOR REPEATED USE AND IS PRIMARILY AND CUSTOMARILY
+ USED TO SERVE A MEDICAL PURPOSE.
+   § 2. Subsection (l) of section 3221 of the insurance law is amended by
+ adding a new paragraph 12-b to read as follows:
+   (12-B) (A) EVERY POLICY DELIVERED OR ISSUED FOR DELIVERY IN THIS STATE
+ THAT PROVIDES MEDICAL,  MAJOR  MEDICAL,  OR  SIMILAR  COMPREHENSIVE-TYPE
+ 
+  EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
+                       [ ] is old law to be omitted.
+                                                            LBD00009-05-4
+ S. 2063--A                          2
+ 
+ COVERAGE  AND  PROVIDES COVERAGE FOR CANCER CHEMOTHERAPY TREATMENT SHALL
+ PROVIDE COVERAGE FOR SCALP  COOLING  SYSTEMS  USED  IN  CONNECTION  WITH
+ CANCER  CHEMOTHERAPY  TREATMENT.  COVERAGE PROVIDED UNDER THIS PARAGRAPH
+ MAY  BE SUBJECT  TO ANNUAL DEDUCTIBLES AND COINSURANCE, INCLUDING COPAY-
+ MENTS,  AS  MAY BE DEEMED APPROPRIATE BY THE SUPERINTENDENT AND  AS  ARE
+ CONSISTENT WITH THOSE ESTABLISHED FOR  OTHER  BENEFITS  WITHIN  A  GIVEN
+ POLICY.
+   (B)  FOR  THE PURPOSES OF THIS PARAGRAPH, "SCALP COOLING SYSTEM" MEANS
+ ANY DEVICE USED TO COOL THE HUMAN SCALP TO PREVENT OR REDUCE  HAIR  LOSS
+ DURING  CANCER  CHEMOTHERAPY  TREATMENT,  PROVIDED  THAT  SUCH DEVICE IS
+ DESIGNED AND INTENDED FOR REPEATED USE AND IS PRIMARILY AND  CUSTOMARILY
+ USED TO SERVE A MEDICAL PURPOSE.
+   §  3.  Section  4303  of  the insurance law is amended by adding a new
+ subsection (q-2) to read as follows:
+   (Q-2) (1) EVERY POLICY DELIVERED OR ISSUED FOR DELIVERY IN THIS  STATE
+ THAT  PROVIDES  MEDICAL,  MAJOR  MEDICAL,  OR SIMILAR COMPREHENSIVE-TYPE
+ COVERAGE AND PROVIDES COVERAGE FOR CANCER CHEMOTHERAPY  TREATMENT  SHALL
+ PROVIDE  COVERAGE  FOR  SCALP  COOLING  SYSTEMS  USED IN CONNECTION WITH
+ CANCER CHEMOTHERAPY TREATMENT. COVERAGE PROVIDED UNDER  THIS  SUBSECTION
+ MAY  BE SUBJECT  TO ANNUAL DEDUCTIBLES AND COINSURANCE, INCLUDING COPAY-
+ MENTS,  AS  MAY BE DEEMED APPROPRIATE BY THE SUPERINTENDENT AND  AS  ARE
+ CONSISTENT WITH THOSE ESTABLISHED FOR  OTHER  BENEFITS  WITHIN  A  GIVEN
+ POLICY.
+   (2)  FOR THE PURPOSES OF THIS SUBSECTION, "SCALP COOLING SYSTEM" MEANS
+ ANY DEVICE USED TO COOL THE HUMAN SCALP TO PREVENT OR REDUCE  HAIR  LOSS
+ DURING  CANCER  CHEMOTHERAPY  TREATMENT,  PROVIDED  THAT  SUCH DEVICE IS
+ DESIGNED AND INTENDED FOR REPEATED USE AND IS PRIMARILY AND  CUSTOMARILY
+ USED TO SERVE A MEDICAL PURPOSE.
+   § 4. This act shall take effect January 1, 2026 and shall apply to any
+ policy  or contract issued, renewed, modified, altered, or amended on or
+ after such date.
+```
