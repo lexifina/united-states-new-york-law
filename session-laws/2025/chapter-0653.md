@@ -1,5 +1,6 @@
 # Extends DEC's authority to regulate management of crabs, and prohibits the taking of horseshoe crabs for commercial and biomedical purposes
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -90,3 +91,4 @@ S T A T E   O F   N E W   Y O R K
    § 3. This act shall take effect immediately; provided,  however,  that
  the  provisions  of section two of this act shall take effect January 1,
  2026.
+```
