@@ -1,5 +1,6 @@
 # Relates to establishing a state amyotrophic lateral sclerosis (ALS) and motor neuron disease (MND) registry
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -132,3 +133,4 @@ S T A T E   O F   N E W   Y O R K
  repeal of any rule or regulation necessary  for  the  implementation  of
  this  act  on its effective date are authorized to be made and completed
  on or before such effective date.
+```
