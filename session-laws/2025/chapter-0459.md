@@ -1,5 +1,6 @@
 # Relates to retail food store, food service establishment and food warehouse licensing
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -225,3 +226,4 @@ S T A T E   O F   N E W   Y O R K
  TO BE SEVERABLE.
    § 4. This act shall take effect on the one hundred twentieth day after
  it shall have become a law.
+```
