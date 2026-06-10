@@ -1,5 +1,6 @@
 # Requires employers to include an opioid antagonist where first aid kits are required by federal law
 
+```
 S T A T E   O F   N E W   Y O R K
  ________________________________________________________________________
  
@@ -42,3 +43,4 @@ S T A T E   O F   N E W   Y O R K
   EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets
                        [ ] is old law to be omitted.
                                                             LBD05773-02-5
+```
