@@ -1,0 +1,17 @@
+{
+  "corpus": "us/new-york/acts",
+  "path": "united-states/new-york/acts",
+  "name": "New York law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "New York law",
+  "language": "en",
+  "code": "US-NY",
+  "coverage": "20,732 dated versions of 70,152 files from 1985-07-01 to 2026-12-01: constitution 207 files; code 43,763 files; session laws 14,873 files, 1999-2026; administrative code 323 files; register 648 files, 2015-2026; court rules 307 files; city codes (11 cities) 10,031 files",
+  "history": "in-force",
+  "history_from": "1985-07-01",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "New York Department of State",
+  "future_branch": "future",
+  "record_note": "Publisher: New York Department of State. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. The New York City code (local/new-york-city/) was merged in on 2026-12-01 from lexifina/united-states-new-york-city-law (archived), by in-force date. 630 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
