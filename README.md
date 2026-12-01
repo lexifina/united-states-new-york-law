@@ -2,8 +2,9 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="data/effort-dark.svg">
-<img alt="New York law in this repository: what it holds, publication snapshot coverage by year, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
+<img alt="New York law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
+
 
 Official New York law texts published by the New York State Senate through Open Legislation.
 
