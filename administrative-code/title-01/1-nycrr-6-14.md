@@ -1,0 +1,3 @@
+# N.Y. Comp. Codes R. & Regs. Tit. 1 § 6.14 - Records
+
+Subsequent to testing a universal sample to determine the amount of a component therein, the tester shall ensure that a record is made reflecting the result of the test, the identification number of the dairy farmer from whose farm the universal sample tested was taken, the date the universal sample was taken, the date of the test, information that reflects the name of the tester and any other information required by the commissioner. Such record shall be immediately furnished to the milk dealer who receives the milk of such dairy farmer and a copy thereof shall be maintained for one year from the date the universal sample was tested, at the tester's place of employment.
