@@ -1,0 +1,3 @@
+# N.Y. Comp. Codes R. & Regs. Tit. 1 § 42.4 - Deposit
+
+The deposit on each milk case which is used to transport or deliver milk and milk products to wholesale customers in the State of New York or is furnished to another milk dealer or other person for sale or delivery, and which upon delivery remains on or at the premises or in the possession of the person who purchases or receives the milk or milk products for use or resale, shall be not less than $2, except that for the counties of Bronx, Kings, Manhattan, Nassau, Queens, Richmond, Suffolk and Westchester, the deposit shall be not less than 50 cents.
