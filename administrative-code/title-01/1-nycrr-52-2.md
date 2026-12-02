@@ -1,0 +1,3 @@
+# N.Y. Comp. Codes R. & Regs. Tit. 1 § 52.2 - Access to vehicles carrying domestic animals, feedstuffs or garbage
+
+The commissioner, each veterinarian, inspector and other authorized employees of the Department of Agriculture and Markets shall have full access to all vehicles, including motor vehicles, whether they be upon public or private lands, highways or waterways within the State of New York, whenever any such officer or employee has reasonable grounds to believe that such vehicles are being used to transport or hold domestic animals, including poultry, or feedstuffs therefor or to transport or hold garbage.
