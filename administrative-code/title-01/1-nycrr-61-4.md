@@ -1,0 +1,3 @@
+# N.Y. Comp. Codes R. & Regs. Tit. 1 § 61.4 - Official department record books
+
+Each permit holder will be furnished official record books by the Department of Agriculture and Markets. It shall be the duty of each permit holder to request additional official record books when needed. Each New York State Department of Agriculture and Markets record book is and shall remain the property of the New York State Department of Agriculture and Markets and the delivery of such a book into the care and possession of a permit holder shall be in the nature of a loan for his convenience. Permit holders will be expected to use reasonable care and diligence to preserve and protect the assigned record books.
