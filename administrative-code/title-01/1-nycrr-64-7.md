@@ -1,0 +1,25 @@
+# N.Y. Comp. Codes R. & Regs. Tit. 1 § 64.7 - Test requirements for transport
+
+(a) No horse or other equidae six months or more of age, unless exempted by the provisions of section 64.5 or 64.9 of this Part, shall be transported on any public highway within the State unless the custodian of such animal has in his possession during the period of such movement a report of a negative agar gel immunodiffusion test, a competitive ELISA test or other U.S.D.A. approved test for equine infectious anemia for such animal.
+
+(b) Said test shall have been conducted during the calendar year in which the movement takes place or in the preceding calendar year.
+
+(c) Said test shall have been conducted by a laboratory approved for the purpose by the United States Department of Agriculture and by the New York State Department of Agriculture and Markets.
+
+(d) Said test report shall include:
+
+(1) a complete description of the animal, including name, registration number if any, breed, brand, tattoo if any, sex, age, color and markings;
+
+(2) the name and address of the owner;
+
+(3) the date the test was conducted; and
+
+(4) the name and address of the laboratory that conducted the test.
+
+(e) Said test report shall be signed by:
+
+(1) a duly licensed veterinarian;
+
+(2) the director of the laboratory where the test was conducted; or
+
+(3) the chief livestock health official of the state or country of origin of such animal.
